@@ -60,6 +60,7 @@
     .replace(/(^|[\s\-.])(\p{L})/gu, (_, sep, ch) => sep + ch.toLocaleUpperCase("ro-RO"));
   const todayIso = isoDay(new Date());
   const dataAt = D.dataAt || D.generatedAt;
+  const SITE_NAME = "Delegări arbitri";
 
   const daysBetween = (a, b) => Math.round((parseDay(b) - parseDay(a)) / 864e5);
   function spanLabel(a, b) {
@@ -632,11 +633,11 @@
     };
     const now = new Date();
     const stamp = `${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}T${pad(now.getUTCHours())}${pad(now.getUTCMinutes())}${pad(now.getUTCSeconds())}Z`;
-    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Transparenta arbitri//RO", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Delegari arbitri//RO", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
       `X-WR-CALNAME:${esc(`Delegări ${o.name}`)}`];
     for (const d of up) {
       const m = d.m;
-      lines.push("BEGIN:VEVENT", `UID:${m.key}-${o.slug}@transparenta-arbitri`, `DTSTAMP:${stamp}`,
+      lines.push("BEGIN:VEVENT", `UID:${m.key}-${o.slug}@delegari-arbitri`, `DTSTAMP:${stamp}`,
         `DTSTART:${local(m.date)}`, `DTEND:${local(m.date, 120)}`,
         `SUMMARY:${esc(`${roleLabel(d.role)} · ${m.home.name} – ${m.away.name}`)}`,
         venueText(m) ? `LOCATION:${esc(venueText(m))}` : null,
@@ -795,7 +796,7 @@
 
   // ================= Acasă =================
   function viewHome() {
-    document.title = "Transparență arbitri — delegările oficialilor din fotbalul românesc";
+    document.title = `${SITE_NAME} — delegările oficialilor din fotbalul românesc`;
     const countyBox = h("div", { class: "hero-county" });
     const quickBox = h("div");
     const meBox = h("div");
@@ -1267,7 +1268,7 @@
       const ctx = { hlCounty: ci >= 0 && st.mod === "oficiali" ? ci : -1, hlWords: searchWords(st.q) };
       const p = PRESET[F.lig];
       const view = st.vedere || (phone && shown.length > 15 ? "lista" : "carduri");
-      document.title = `Delegări · ${p.label}${F.judet ? ` · ${F.judet}` : ""} — Transparență arbitri`;
+      document.title = `Delegări · ${p.label}${F.judet ? ` · ${F.judet}` : ""} — ${SITE_NAME}`;
 
       // Bara: căutare + județ, competiție, zi (pe ecran mare) + filtre avansate; apoi perioadele și zilele.
       const counts = {};
@@ -1410,7 +1411,7 @@
     function update() {
       setShared(F, "toate");
       replaceQuery("delegari/modificari", { lig: F.lig === "toate" ? "" : F.lig, judet: F.judet, tip: st.tip });
-      document.title = `Modificări de delegare${F.judet ? ` · ${F.judet}` : ""} — Transparență arbitri`;
+      document.title = `Modificări de delegare${F.judet ? ` · ${F.judet}` : ""} — ${SITE_NAME}`;
       const counts = {};
       for (const p of PRESETS) counts[p.key] = scope(p.key).length;
       rebuild(bar, () => [
@@ -1451,12 +1452,12 @@
   function viewMatch(q, [key]) {
     const m = matchByKey.get(key);
     if (!m) {
-      document.title = "Meci negăsit — Transparență arbitri";
+      document.title = `Meci negăsit — ${SITE_NAME}`;
       return h("div", { class: "empty" }, h("h1", { tabindex: "-1" }, "Nu am găsit acest meci."), h("a", { href: "#/delegari" }, "Înapoi la delegări"));
     }
     const title = `${m.home.name} – ${m.away.name}`;
     const when = `${cap(dfDayLong.format(parseDay(m.day)))} ${m.day.slice(0, 4)}, ora ${m.time}`;
-    document.title = `${title} · ${dfShort.format(parseDay(m.day))} — Transparență arbitri`;
+    document.title = `${title} · ${dfShort.format(parseDay(m.day))} — ${SITE_NAME}`;
     const venue = venueText(m);
     const central = centralOf(m);
     const shareText = () => [`${title} · ${when}`, compLabel(m.comp), ...m.dels.map((d) => `${roleLabel(d.role)}: ${d.o.name}`)].join("\n");
@@ -1518,7 +1519,7 @@
               crewEvents.map((e) => h("li", {}, h("span", { class: "muted small" }, `${dfShort.format(parseDay(e.at))} · `), changeBadge(e), " ", ...changeWhat(e))))
             : h("p", { class: "muted" }, "Nicio modificare detectată de la prima observare a brigăzii."),
           h("p", { class: "muted small" }, "Comparăm brigada la fiecare actualizare a datelor."))),
-      context.length ? section("context", "Context", "Doar din meciurile cu delegări publicate în acest sezon. Frecvența singură nu indică o problemă.",
+      context.length ? section("context", "Context", "Doar din meciurile cu delegări publicate în acest sezon.",
         h("ul", { class: "context-list" }, context)) : null);
   }
 
@@ -1794,7 +1795,7 @@
       const all = rowsFor(F.lig);
       const rows = st.activ ? all.filter(ACT_TEST[st.activ]) : all;
       const p = PRESET[F.lig];
-      document.title = `Oficiali · ${p.label}${F.rol ? ` · ${GROUP_LABEL[F.rol]}` : ""} — Transparență arbitri`;
+      document.title = `Oficiali · ${p.label}${F.rol ? ` · ${GROUP_LABEL[F.rol]}` : ""} — ${SITE_NAME}`;
 
       // „Foarte activ” = primii 10% din listă după delegările din ultimele 30 de zile (cel puțin 3).
       const recents = all.map((r) => r.recent).filter(Boolean).sort((a, b) => a - b);
@@ -1889,7 +1890,7 @@
   function viewProfile(q, [slug]) {
     const o = bySlug.get(slug);
     if (!o) {
-      document.title = "Oficial negăsit — Transparență arbitri";
+      document.title = `Oficial negăsit — ${SITE_NAME}`;
       return h("div", { class: "empty" }, h("h1", { tabindex: "-1" }, "Nu am găsit acest oficial."), h("a", { href: "#/oficiali" }, "Înapoi la listă"));
     }
     const F = readShared(q, "toate");
@@ -1954,7 +1955,7 @@
     function update() {
       setShared(F, "toate");
       replaceQuery(`arbitru/${o.slug}`, { ...sharedParams(F, "toate"), judet: "", tab: st.tab === "meciuri" ? "" : st.tab });
-      document.title = `${o.name} — Transparență arbitri`;
+      document.title = `${o.name} — ${SITE_NAME}`;
       const fd = filtered();
       rebuild(matrixBox, matrix);
       rebuild(kpiBox, () => h("div", { class: "kpi-row", role: "group", "aria-label": "Arată meciurile după rol" },
@@ -2055,7 +2056,7 @@
           }
         }
         panel.replaceChildren(
-          h("p", { class: "muted note" }, "De câte ori a fost delegat la meciurile fiecărei echipe, când echipa a jucat acasă și în deplasare. Frecvența singură nu indică o problemă: în ligile mici sunt puțini arbitri."),
+          h("p", { class: "muted note" }, "De câte ori a fost delegat la meciurile fiecărei echipe, când echipa a jucat acasă și în deplasare."),
           dataTable([
             { label: "Echipă", render: (r) => clubLink(r.c) },
             { label: "Meciuri", num: true, value: (r) => r.total },
@@ -2095,7 +2096,7 @@
   function viewTeam(q, [slug]) {
     const club = clubBySlug.get(slug);
     if (!club) {
-      document.title = "Echipă negăsită — Transparență arbitri";
+      document.title = `Echipă negăsită — ${SITE_NAME}`;
       return h("div", { class: "empty" }, h("h1", { tabindex: "-1" }, "Nu am găsit această echipă."), h("a", { href: "#/delegari" }, "Înapoi la delegări"));
     }
     const F = readShared(q, "toate");
@@ -2110,7 +2111,7 @@
     function update() {
       setShared(F, "toate");
       replaceQuery(`echipa/${club.slug}`, { lig: F.lig === "toate" ? "" : F.lig, tab: st.tab === "meciuri" ? "" : st.tab, rol: st.rol === "central" ? "" : st.rol });
-      document.title = `${club.name} — Transparență arbitri`;
+      document.title = `${club.name} — ${SITE_NAME}`;
       const counts = {};
       for (const p of PRESETS) counts[p.key] = club.matches.filter((m) => PRESET[p.key].set.has(m.comp.cat)).length;
       rebuild(bar, () => leagueChips(F.lig, (k) => { F.lig = k; update(); }, counts));
@@ -2152,7 +2153,7 @@
         }
         put(panel,
           segmented("Rol", "rol", st.rol, [["central", "Arbitru central"], ["toate", "Toate rolurile"]], (v) => { st.rol = v; update(); }),
-          h("p", { class: "muted note spaced" }, "Cei mai des delegați la meciurile echipei. Frecvența singură nu indică o problemă: în ligile mici sunt puțini arbitri."),
+          h("p", { class: "muted note spaced" }, "Cei mai des delegați la meciurile echipei."),
           dataTable([
             { label: "Oficial", render: (r) => officialLink(r.o) },
             { label: "Județ", opt: true, render: (r) => officialCounty(r.o) || "—" },
@@ -2224,7 +2225,7 @@
     function update() {
       setShared(F, "toate");
       replaceQuery("echipe", { lig: F.lig === "toate" ? "" : F.lig, q: st.q });
-      document.title = `Echipe · ${PRESET[F.lig].label} — Transparență arbitri`;
+      document.title = `Echipe · ${PRESET[F.lig].label} — ${SITE_NAME}`;
       const counts = {};
       for (const p of PRESETS) counts[p.key] = rowsFor(p.key).length;
       rebuild(bar, () => leagueChips(F.lig, (k) => { F.lig = k; st.limit = 100; update(); }, counts));
@@ -2253,7 +2254,7 @@
   function viewCounty(q, [slug]) {
     const ci = countyBySlug.has(slug) ? countyBySlug.get(slug) : -1;
     if (ci < 0) {
-      document.title = "Județ negăsit — Transparență arbitri";
+      document.title = `Județ negăsit — ${SITE_NAME}`;
       return h("div", { class: "empty" }, h("h1", { tabindex: "-1" }, "Nu am găsit acest județ."), h("a", { href: "#/statistici" }, "Înapoi la statistici"));
     }
     const county = D.counties[ci];
@@ -2267,7 +2268,7 @@
     function update() {
       setShared(F, "toate");
       replaceQuery(`judet/${slug}`, { lig: F.lig === "toate" ? "" : F.lig, rol: st.rol });
-      document.title = `${county} — Transparență arbitri`;
+      document.title = `${county} — ${SITE_NAME}`;
       const cats = PRESET[F.lig].set;
       const counts = {};
       for (const p of PRESETS) counts[p.key] = mine.reduce((s, o) => s + o.dels.filter((d) => PRESET[p.key].set.has(d.m.comp.cat)).length, 0);
@@ -2513,7 +2514,7 @@
             { label: "", bar: true, opt: true, value: (r) => r.v },
           ], rows.slice(3, 50), rows.length ? "Doar trei oficiali corespund filtrelor." : "Niciun oficial pentru aceste filtre.")),
         section("perechi", "Arbitru central – club: cele mai dese întâlniri",
-          "De câte ori a condus același arbitru meciuri ale aceluiași club. Frecvența singură nu indică o problemă (în ligile mici sunt puțini arbitri), dar e un punct de plecare pentru întrebări.",
+          "De câte ori a condus același arbitru meciuri ale aceluiași club, de la 3 meciuri în sus.",
           dataTable([
             { label: "Arbitru", render: (pr) => officialLink(pr.o) },
             { label: "Club", render: (pr) => clubLink(pr.club) },
@@ -2570,7 +2571,7 @@
         metric: tab === "clasament" && F.rol === "central" && st.metric !== "meciuri" ? st.metric : "",
         harta: tab === "judete" && st.harta !== "dels" ? st.harta : "",
       });
-      document.title = `Statistici · ${STAT_TABS.find(([k]) => k === tab)[1]} · ${p.label} — Transparență arbitri`;
+      document.title = `Statistici · ${STAT_TABS.find(([k]) => k === tab)[1]} · ${p.label} — ${SITE_NAME}`;
       const ms = matches.filter((m) => p.set.has(m.comp.cat));
       const allDels = ms.flatMap((m) => m.dels);
       const changes = changeEvents.filter((e) => p.set.has(e.m.comp.cat));
