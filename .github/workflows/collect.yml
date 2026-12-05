@@ -2,7 +2,8 @@ name: Colectează delegările
 
 on:
   schedule:
-    - cron: "17 5 * * *"  # zilnic, ~07:17-08:17 ora României (cron-ul e în UTC)
+    - cron: "17 5 * * *"   # dimineața, ~07:17-08:17 ora României (cron-ul e în UTC)
+    - cron: "17 16 * * *"  # seara, ~18:17-19:17: prinde delegările publicate în cursul zilei (vinerea, pentru weekend)
   workflow_dispatch:
     inputs:
       full:
