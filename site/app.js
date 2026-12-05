@@ -189,6 +189,7 @@
     const name = titleCase(`${last} ${first}`.trim());
     return {
       i, slug, name, normName: norm(name), last: norm(last), first: norm(first),
+      lastName: titleCase(last), firstName: titleCase(first),
       cja, county, town: titleCase(town), dels: [], byGroup: {},
     };
   });
@@ -205,6 +206,7 @@
   for (const o of officials) {
     o.dels.sort((a, b) => b.m.date.localeCompare(a.m.date));
     o.count = o.dels.length;
+    o.firstDay = o.count ? o.dels[o.count - 1].m.day : null;
     for (const d of o.dels) o.byGroup[d.group] = (o.byGroup[d.group] || 0) + 1;
   }
   const bySlug = new Map(officials.map((o) => [o.slug, o]));
@@ -216,9 +218,11 @@
   const townIfDifferent = (o) => (o.town && norm(o.town) !== norm(officialCounty(o)) ? o.town : null);
 
   // Schimbările din brigadă: retras + adăugat la același rol în aceeași zi = înlocuire; același oficial = rol schimbat.
-  // Un nume corectat (același nume de familie, prenume prelungit, același județ) e aceeași persoană, nu o schimbare.
-  const samePerson = (a, b) => a.county === b.county && a.last === b.last && a.first && b.first
-    && (a.first.startsWith(b.first) || b.first.startsWith(a.first));
+  // Un nume corectat (același nume de familie, prenume prelungit, același județ) e aceeași persoană, nu o schimbare;
+  // la fel aceleași nume în altă ordine sau cu alt județ (CJA schimbat în sursă).
+  const nameKey = (o) => `${o.last} ${o.first}`.split(/[\s-]+/).filter(Boolean).sort().join(" ");
+  const samePerson = (a, b) => nameKey(a) === nameKey(b) || (a.county === b.county && a.last === b.last && a.first && b.first
+    && (a.first.startsWith(b.first) || b.first.startsWith(a.first)));
   for (const m of matches) {
     const added = m.dels.filter((d) => d.addedAt);
     const used = new Set();
@@ -260,6 +264,32 @@
     return null;
   }
   const nextMatch = (c) => c.matches.find((m) => m.day >= todayIso && upcomingStatus(m)) || null;
+  const shortName = (o) => (o.firstName ? `${o.lastName} ${o.firstName.charAt(0)}.` : o.lastName || o.name);
+
+  // ================= activitate (relativ la azi) =================
+  const ACTIVE_DAYS = 30;
+  const IDLE_DAYS = 45;
+  const SPARK_WEEKS = 16;
+  const ago = (n) => isoDay(addDays(parseDay(todayIso), -n));
+  const thisMonday = isoDay(mondayOf(parseDay(todayIso)));
+  function relDay(day) {
+    const n = daysBetween(day, todayIso);
+    if (n === 0) return "azi";
+    if (n === 1) return "ieri";
+    if (n > 1 && n < 7) return `acum ${n} zile`;
+    return dfShort.format(parseDay(day));
+  }
+  // Delegări pe săptămână (luni–duminică), ultima valoare = săptămâna curentă.
+  function weeklyCounts(dels) {
+    const out = new Array(SPARK_WEEKS).fill(0);
+    for (const d of dels) {
+      const k = Math.floor(daysBetween(thisMonday, d.m.day) / 7);
+      if (k <= 0 && k > -SPARK_WEEKS) out[SPARK_WEEKS - 1 + k] += 1;
+    }
+    return out;
+  }
+  const sparkLabel = (weeks) => `${fmt(weeks.reduce((s, v) => s + v, 0))} delegări în ultimele ${SPARK_WEEKS} săptămâni, ${fmt(weeks[weeks.length - 1])} în săptămâna curentă`;
+  const mainGroup = (counts) => Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0] || "alt";
 
   // ================= preferințe (doar în acest browser, fără cont) =================
   const PREF_KEY = "rt.prefs.v1";
@@ -363,12 +393,55 @@
       }, label, h("span", { "aria-hidden": "true" }, " ×"))),
       h("button", { type: "button", class: "btn ghost small", "data-focus": "reset", onclick: onReset }, "Resetează filtrele"));
   }
-  // Pe telefon, filtrele secundare stau într-un panou care se deschide la cerere.
-  function moreFilters(st, activeCount, ...controls) {
-    return h("details", {
-      class: "more-filters", open: st.moreOpen,
-      ontoggle: (e) => { st.moreOpen = e.target.open; },
-    }, h("summary", {}, activeCount ? `Filtre (${activeCount})` : "Filtre"), h("div", { class: "filter-row" }, controls));
+  // Panou lateral (ecran mare) sau de jos (telefon) pentru filtre avansate și previzualizări.
+  let drawerSeq = 0;
+  function makeDrawer(title, { onReset = null, cls = "" } = {}) {
+    const id = `drawer-${++drawerSeq}`;
+    const titleEl = h("h2", { id }, title);
+    const body = h("div", { class: "sheet-body" });
+    const foot = h("div", { class: "sheet-foot" });
+    const el = h("dialog", {
+      class: `sheet drawer ${cls}`.trim(), "aria-labelledby": id,
+      onclick: (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); },
+    },
+    h("div", { class: "sheet-head" }, titleEl,
+      onReset ? h("button", { type: "button", class: "btn ghost small", onclick: onReset }, "Resetează") : null,
+      h("button", { type: "button", class: "btn icon ghost", "aria-label": "Închide", onclick: () => el.close() }, icon("x"))),
+    body, foot);
+    return { el, titleEl, body, foot, open: () => el.showModal(), close: () => el.close() };
+  }
+  // Câmp compact pentru bara de unelte: eticheta rămâne pentru cititoarele de ecran, vizual apare o pictogramă.
+  function asTool(field, ic) {
+    field.classList.add("tool");
+    field.querySelector(".field-label")?.classList.add("sr-only");
+    if (ic) field.prepend(icon(ic, "ic tool-icon"));
+    return field;
+  }
+  function viewSwitch(name, value, options, onChange) {
+    return h("div", { class: "seg seg-icons", role: "group", "aria-label": "Afișare" }, options.map(([v, label, ic]) => h("button", {
+      type: "button", "data-focus": `${name}:${v}`, "aria-pressed": String(v === value), title: label, onclick: () => onChange(v),
+    }, icon(ic), h("span", { class: "seg-label" }, label))));
+  }
+  function trendChip(cur, prev, vs) {
+    const diff = cur - prev;
+    const sign = diff > 0 ? "+" : "−";
+    const text = !diff ? "=" : prev >= 10 ? `${sign}${Math.round((Math.abs(diff) * 100) / prev)}%` : `${sign}${fmt(Math.abs(diff))}`;
+    return h("span", { class: `trend ${diff > 0 ? "up" : diff < 0 ? "down" : "flat"}`, title: `${fmt(prev)} ${vs}` },
+      h("span", { "aria-hidden": "true" }, diff > 0 ? "▲ " : diff < 0 ? "▼ " : ""), text,
+      h("span", { class: "sr-only" }, ` (${fmt(prev)} ${vs})`));
+  }
+  // Cifră-cheie cu pictogramă; cu `prev` arată și tendința față de perioada de comparație.
+  function statTile({ ic, label, value, prev = null, vs = "", sub = null, tone = "", onClick = null, pressed = null, title = null }) {
+    const kids = [
+      h("span", { class: "stat-icon", "aria-hidden": "true" }, icon(ic)),
+      h("span", { class: "stat-value" }, fmt(value)),
+      h("span", { class: "stat-label" }, label),
+      prev != null ? trendChip(value, prev, vs) : sub ? h("span", { class: "stat-sub" }, sub) : null,
+    ];
+    const cls = ["stat", tone ? `tone-${tone}` : "", onClick ? "tile-btn" : ""].filter(Boolean).join(" ");
+    return onClick
+      ? h("button", { type: "button", class: cls, title, "aria-pressed": pressed == null ? null : String(pressed), onclick: onClick }, kids)
+      : h("div", { class: cls, title }, kids);
   }
   const countyOptions = [["", "Toate județele"], ...D.counties.map((c) => [c, c])];
   const roleOptions = [["", "Toate rolurile"], ...ROLE_GROUPS.filter(([k]) => k !== "alt")];
@@ -482,6 +555,55 @@
     h("span", { class: "num" }, `${fmt(sg.value)} · ${pf.format(sg.value / total)}`))));
   const roleSegments = (dels) => ROLE_GROUPS.map(([g, label]) => ({ label, value: dels.filter((d) => d.group === g).length, cls: `rg-${g}` }));
 
+  // Pictograme (24×24, contur), mereu decorative: textul alăturat poartă sensul.
+  const ICONS = {
+    search: "M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-4.2-4.2",
+    calendar: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
+    pin: "M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21zM12 12.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+    pitch: "M3 5h18v14H3zM12 5v14M12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h3v6H3M21 9h-3v6h3",
+    whistle: "M8.5 19a5 5 0 1 1 0-10H21v4h-7.5M8.5 14h.01M10 6 9 3.5",
+    users: "M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.4 3.5 5.2",
+    userPlus: "M10 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM3 21c1-4 3.5-6 7-6 1.5 0 2.8.3 3.9 1M18 14v6M15 17h6",
+    pulse: "M3 12h4l3-7 4 14 3-7h4",
+    swap: "M4 8h14l-3.5-3.5M20 16H6l3.5 3.5",
+    sliders: "M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4",
+    grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
+    list: "M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01",
+    clock: "M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM12 7v5l3.5 2",
+    table: "M4 5h16v14H4zM4 10h16M4 15h16M10 5v14",
+    chev: "M9 6l6 6-6 6",
+    x: "M6 6l12 12M18 6 6 18",
+    eye: "M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z",
+  };
+  const icon = (name, cls = "ic") => svg("svg", {
+    class: cls, viewBox: "0 0 24 24", width: 16, height: 16, fill: "none", stroke: "currentColor", "stroke-width": 2,
+    "stroke-linecap": "round", "stroke-linejoin": "round", "aria-hidden": "true", focusable: "false",
+  }, svg("path", { d: ICONS[name] }));
+
+  // Bare mici pe săptămâni; ultima bară (săptămâna curentă) e accentuată.
+  function spark(values, label, big = false) {
+    const bw = big ? 12 : 5;
+    const gap = big ? 4 : 2;
+    const H = big ? 40 : 24;
+    const W = values.length * (bw + gap) - gap;
+    const max = Math.max(1, ...values);
+    return svg("svg", { class: "spark", viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: "img", "aria-label": label },
+      values.map((v, i) => {
+        const bh = v ? Math.max(3, (H * v) / max) : 1.5;
+        return svg("rect", { x: i * (bw + gap), y: H - bh, width: bw, height: bh, rx: 1, class: !v ? "spark-zero" : i === values.length - 1 ? "spark-now" : "spark-bar" });
+      }));
+  }
+  const GROUP_ABBR = { central: "Arb", asistent: "Asist", var: "VAR", rezerva: "Rez", observator: "Obs", delegat: "Del", alt: "Alt" };
+  const initials = (o) => `${o.lastName.charAt(0)}${o.firstName.charAt(0)}`.toLocaleUpperCase("ro-RO") || "?";
+  const avatar = (o, g, size = "") => h("span", { class: `avatar av-${g} ${size}`.trim(), "aria-hidden": "true" }, initials(o));
+  // Distribuția pe roluri: bară stivuită plus primele trei roluri cu cifra exactă.
+  function roleMix(counts, total) {
+    const segs = ROLE_GROUPS.map(([g, label]) => ({ g, label, value: counts[g] || 0, cls: `rg-${g}` })).filter((s) => s.value);
+    return h("div", { class: "rolemix" }, stackedBar(segs, total),
+      h("span", { class: "rolemix-text" }, [...segs].sort((a, b) => b.value - a.value).slice(0, 3).map((s) => h("span", { class: "rm-item", title: s.label },
+        h("i", { class: `dot rg-${s.g}`, "aria-hidden": "true" }), `${GROUP_ABBR[s.g]} ${fmt(s.value)}`))));
+  }
+
   // ================= calendar (.ics) cu delegările viitoare =================
   function icsFor(o) {
     const up = o.dels.filter((d) => d.m.day >= todayIso && upcomingStatus(d.m)).reverse();
@@ -541,25 +663,54 @@
     }, "Adaugă în calendar");
   }
 
-  const isHl = (d, { hlCounty = -1, hlOfficial = null } = {}) => (hlCounty >= 0 && d.o.county === hlCounty) || d.o === hlOfficial;
+  const isHl = (d, { hlCounty = -1, hlOfficial = null, hlWords = null } = {}) => (hlCounty >= 0 && d.o.county === hlCounty)
+    || d.o === hlOfficial || (!!hlWords && hlWords.length > 0 && hlWords.every((w) => d.o.normName.includes(w)));
   // Pe telefon, cardul arată arbitrii de teren și oficialii evidențiați; ceilalți se deschid cu „+N”.
   const foldable = (d, ctx) => !PRIMARY_GROUPS.has(d.group) && !isHl(d, ctx);
-  function crewList(m, ctx = {}) {
-    return h("dl", { class: "crew" }, m.dels.map((d) => {
-      const fold = foldable(d, ctx) ? "extra" : null;
-      const county = officialCounty(d.o);
-      return [
-        h("dt", { class: fold }, h("span", { class: "role-long" }, roleLabel(d.role)),
-          h("span", { class: "role-short", "aria-hidden": "true" }, roleAbbr(d.role))),
-        h("dd", { class: [fold, isHl(d, ctx) ? "hl" : null].filter(Boolean).join(" ") || null },
-          officialLink(d.o), county ? h("abbr", { class: "cc", title: county }, plateOf(d.o) || county) : null),
-      ];
-    }));
-  }
   const CHANGE_KIND = {
     inlocuit: ["Înlocuit", "warn"], retras: ["Retras", "bad"], adaugat: ["Adăugat", "ok"],
     rol: ["Rol schimbat", "warn"], corectie: ["Nume corectat", ""],
   };
+  const liveChanges = (m) => m.changes.filter((e) => e.kind !== "corectie");
+  function changeTitle(e) {
+    const when = dfDM.format(parseDay(e.at));
+    if (e.kind === "inlocuit") return `În locul lui ${e.from.name}, ${when}`;
+    if (e.kind === "rol") return `${roleLabel(e.fromRole)} → ${roleLabel(e.role)}, ${when}`;
+    return `${CHANGE_KIND[e.kind][0]} ${when}`;
+  }
+  const changeMark = (e) => h("span", { class: `cmark ${CHANGE_KIND[e.kind][1]}`.trim(), title: changeTitle(e) }, CHANGE_KIND[e.kind][0]);
+  // Tipurile de modificare ale unui meci, câte o etichetă colorată pentru fiecare.
+  function changeFlags(m) {
+    const kinds = [...new Set(liveChanges(m).map((e) => e.kind))];
+    return kinds.length ? h("span", { class: "flags" }, kinds.map((k) => h("span", { class: `badge ${CHANGE_KIND[k][1]}`.trim() }, CHANGE_KIND[k][0]))) : null;
+  }
+  // Brigada, cu modificările marcate pe rând: cine a fost adăugat sau înlocuit și cine a fost retras (tăiat).
+  function crewList(m, ctx = {}) {
+    const marks = new Map(liveChanges(m).filter((e) => e.to).map((e) => [e.to, e]));
+    const roleCell = (role, cls) => h("dt", { class: cls }, h("span", { class: "role-long" }, roleLabel(role)),
+      h("span", { class: "role-short", "aria-hidden": "true" }, roleAbbr(role)));
+    const plate = (o) => {
+      const county = officialCounty(o);
+      return county ? h("abbr", { class: "cc", title: county }, plateOf(o) || county) : null;
+    };
+    return h("dl", { class: "crew" },
+      m.dels.map((d) => {
+        const fold = foldable(d, ctx) ? "extra" : null;
+        const e = marks.get(d.o);
+        return [roleCell(d.role, fold),
+          h("dd", { class: [fold, isHl(d, ctx) ? "hl" : null].filter(Boolean).join(" ") || null },
+            h("span", { class: "crew-name" }, officialLink(d.o), e ? changeMark(e) : null), plate(d.o))];
+      }),
+      liveChanges(m).filter((e) => e.kind === "retras").map((e) => [roleCell(e.role, "gone"),
+        h("dd", { class: "gone" }, h("span", { class: "crew-name" }, h("s", {}, officialLink(e.from)), changeMark(e)), plate(e.from))]));
+  }
+  // Brigada pe un rând: „Arb Ioniță E. · A1 Dobre V. · A2 Anghel L.”, cu oficialii evidențiați marcați.
+  function crewInline(m, ctx = {}, { all = false, links = false } = {}) {
+    const list = all ? m.dels : m.dels.filter((d) => PRIMARY_GROUPS.has(d.group) || isHl(d, ctx));
+    return h("span", { class: "crew-inline" }, list.map((d, k) => [k ? " · " : "",
+      h("span", { class: isHl(d, ctx) ? "ci hl" : "ci" }, h("span", { class: "ci-role" }, roleAbbr(d.role)), " ",
+        links ? h("a", { href: officialHref(d.o) }, shortName(d.o)) : shortName(d.o))]));
+  }
   const changeBadge = (e) => h("span", { class: `badge ${CHANGE_KIND[e.kind][1]}`.trim() }, CHANGE_KIND[e.kind][0]);
   function changeWhat(e) {
     if (e.kind === "rol") return [officialLink(e.to), `: ${roleLabel(e.fromRole)} → ${roleLabel(e.role)}`];
@@ -568,7 +719,7 @@
     return [`${roleLabel(e.role)}: `, officialLink(e.from), " → ", officialLink(e.to)];
   }
   const changesNote = (m) => (m.changed ? h("div", { class: "changes" }, h("strong", {}, "Brigadă modificată după publicare: "),
-    m.changes.filter((e) => e.kind !== "corectie").map((e, k) => [k ? "; " : "", `${CHANGE_KIND[e.kind][0].toLowerCase()} `,
+    liveChanges(m).map((e, k) => [k ? "; " : "", `${CHANGE_KIND[e.kind][0].toLowerCase()} `,
       ...changeWhat(e), ` (${dfDM.format(parseDay(e.at))})`])) : null);
   const involves = (e, ci) => [e.from, e.to].some((o) => o && o.county === ci) || e.m.dels.some((d) => d.o.county === ci);
   function changeItem(e, withMatch = true) {
@@ -579,36 +730,49 @@
         ` · ${dfDM.format(parseDay(e.m.day))}, ${e.m.time} · detectat ${dfDM.format(parseDay(e.at))}`) : null);
   }
 
+  // Golurile pe echipă, doar pentru meciurile terminate (0–0 la AJF = scor neînregistrat, afișat „—”).
+  function goals(m) {
+    if (m.status !== 3 || m.hg == null) return null;
+    return scoreText(m) === "—" ? ["—", "—"] : [m.hg, m.ag];
+  }
+  // Ierarhia cardului: meciul (echipele) > competiție și oră > brigadă > stadion.
   function matchCard(m, ctx = {}) {
     const venue = venueText(m);
     const folded = m.dels.filter((d) => foldable(d, ctx));
-    return h("article", { class: "card" },
-      h("div", { class: "match-head" },
-        h("span", { class: "time" }, m.time), catBadge(m.comp.cat), h("span", {}, compLabel(m.comp)),
-        m.changed ? h("span", { class: "badge warn" }, "Modificată") : null),
-      h("div", { class: "teams" },
-        clubLink(m.home), h("span", { class: "score", title: scoreTitle(m) }, scoreText(m)), clubLink(m.away)),
-      venue ? h("div", { class: "venue muted" }, venue) : null,
+    const g = goals(m);
+    const lead = g && typeof g[0] === "number" ? Math.sign(g[0] - g[1]) : 0;
+    const team = (c, n, won) => h("div", { class: `mc-team${won ? " won" : ""}` }, clubLink(c),
+      g ? h("span", { class: "mc-goals", title: scoreTitle(m) }, String(n)) : null);
+    return h("article", { class: ["card", "mcard", m.changed ? "changed" : "", m.status === 5 ? "cancelled" : ""].filter(Boolean).join(" ") },
+      h("div", { class: "mc-top" },
+        h("span", { class: "mc-time" }, m.time),
+        catBadge(m.comp.cat),
+        h("a", { class: "mc-comp", href: compHref(m.comp), title: [compLabel(m.comp), m.series].filter(Boolean).join(" · ") },
+          [compLabel(m.comp), m.series].filter(Boolean).join(" · ")),
+        m.status === 5 ? h("span", { class: "badge bad" }, "Anulat / amânat") : null,
+        changeFlags(m)),
+      h("div", { class: "mc-teams" }, team(m.home, g && g[0], lead > 0), team(m.away, g && g[1], lead < 0)),
       crewList(m, ctx),
       changesNote(m),
-      h("div", { class: "card-foot" },
+      h("div", { class: "mc-foot" },
+        h("span", { class: "mc-venue", title: venue || null }, venue ? [icon("pin"), h("span", {}, venue)] : null),
         folded.length ? h("button", {
           type: "button", class: "btn ghost small crew-more", "aria-expanded": "false",
           onclick: (e) => e.currentTarget.setAttribute("aria-expanded", String(e.currentTarget.closest(".card").classList.toggle("show-all"))),
         }, `+${folded.length} ${[...new Set(folded.map((d) => roleAbbr(d.role)))].join(", ")}`) : null,
-        h("a", { class: "match-link", href: matchHref(m) }, "Pagina meciului ›")));
+        h("a", { class: "match-link", href: matchHref(m), "aria-label": `Pagina meciului ${m.home.name} – ${m.away.name}` }, "Meci", icon("chev"))));
   }
   // Rând compact care se deschide cu brigada completă.
   function matchRow(m, { lead, extra, ctx = {} }) {
     const venue = venueText(m);
-    return h("li", { class: "mrow" }, h("details", {},
+    return h("li", { class: `mrow${m.changed ? " changed" : ""}` }, h("details", {},
       h("summary", {},
         h("span", { class: "mrow-lead" }, lead),
         catBadge(m.comp.cat),
         h("span", { class: "mrow-teams" }, `${m.home.name} – ${m.away.name}`),
         h("span", { class: "score", title: scoreTitle(m) }, scoreText(m)),
         h("span", { class: "mrow-extra" }, extra || ""),
-        m.changed ? h("span", { class: "badge warn" }, "Modificată") : null),
+        changeFlags(m)),
       h("div", { class: "mrow-body" },
         h("div", { class: "muted small" }, h("a", { href: compHref(m.comp) }, compLabel(m.comp)),
           ` · ${cap(dfDayLong.format(parseDay(m.day)))}, ${m.time}`, venue ? ` · ${venue}` : ""),
@@ -788,27 +952,38 @@
   }
 
   // ================= Delegări =================
+  const DAY_VIEWS = [["carduri", "Carduri", "grid"], ["lista", "Listă", "list"], ["cronologic", "Cronologic", "clock"]];
+  const QUICK_PERIODS = ["azi", "maine", "weekend", "sapt", "sapt1"];
+  // Text normalizat pentru căutarea în delegări: echipe, competiție, stadion, localitate și brigadă.
+  const matchText = (m) => (m.text ??= [m.home.norm, m.away.norm, norm(compLabel(m.comp)), norm(m.stadium), norm(m.town),
+    ...m.dels.map((d) => d.o.normName)].join(" | "));
+  const searchWords = (s) => norm(s).trim().split(/\s+/).filter(Boolean);
+
   function viewDelegations(q) {
     const F = readShared(q);
+    const savedView = DAY_VIEWS.some(([k]) => k === prefs.vedere) ? prefs.vedere : null;
     const st = {
+      q: q.get("q") || "",
       comp: competitions[q.get("comp")] ? q.get("comp") : "",
       mod: q.get("mod") === "loc" ? "loc" : "oficiali",
-      vedere: ["lista", "carduri", "cronologic"].includes(q.get("vedere")) ? q.get("vedere") : null,
+      vedere: DAY_VIEWS.some(([k]) => k === q.get("vedere")) ? q.get("vedere") : savedView,
       modif: q.get("modif") === "1",
-      from: "", to: "", zi: "all", interval: false, openGroups: {},
+      from: "", to: "", zi: "all", openGroups: {},
     };
     if (st.comp && !PRESET[F.lig].set.has(competitions[st.comp].cat)) F.lig = presetForCat(competitions[st.comp].cat);
     const phone = isPhone();
     const isIso = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
 
-    // Toate meciurile care trec de filtre, fără restricția de perioadă.
+    // Toate meciurile care trec de filtre (inclusiv căutarea), fără restricția de perioadă.
     function scope(lig = F.lig) {
       const cats = PRESET[lig].set;
       const ci = D.counties.indexOf(F.judet);
+      const words = searchWords(st.q);
       return matches.filter((m) => cats.has(m.comp.cat)
         && (!st.comp || String(m.comp.i) === st.comp)
         && (ci < 0 || (st.mod === "loc" ? m.county === ci : m.dels.some((d) => d.o.county === ci)))
-        && (!st.modif || m.changed));
+        && (!st.modif || m.changed)
+        && (!words.length || words.every((w) => matchText(m).includes(w))));
     }
     const within = (list, a, b) => list.filter((m) => m.day >= a && m.day < b);
     const inWindow = (list) => (st.zi === "all" ? within(list, st.from, st.to) : list.filter((m) => m.day === st.zi));
@@ -833,7 +1008,6 @@
     function pickPeriod(key) {
       const [a, b] = periodRange(key);
       setRange(a, b, "all");
-      st.interval = false;
     }
     const qz = q.get("zi");
     if (periodRange(q.get("p"))) pickPeriod(q.get("p"));
@@ -858,89 +1032,120 @@
       const [a, b] = periodRange(p.key);
       return a === st.from && b === st.to;
     }) || {}).key || "";
+    const spanOf = () => spanLabel(parseDay(st.from), addDays(parseDay(st.to), -1));
     function rangeLabel() {
       const u = unit();
       const f = parseDay(st.from);
       if (u === "zi") return cap(dfDayLong.format(f));
       if (u === "luna") return cap(dfMonth.format(f));
-      return `${u === "weekend" ? "Weekend " : ""}${spanLabel(f, addDays(parseDay(st.to), -1))}`;
+      return `${u === "weekend" ? "Weekend " : ""}${spanOf()}`;
+    }
+    // Perioada de aceeași lungime, înainte (dir = 1) sau înapoi (dir = -1); weekendul sare o săptămână.
+    function stepRange(dir) {
+      const f = parseDay(st.from);
+      const u = unit();
+      if (u === "luna") return [isoDay(new Date(f.getFullYear(), f.getMonth() + dir, 1)), isoDay(new Date(f.getFullYear(), f.getMonth() + dir + 1, 1))];
+      const step = u === "weekend" ? 7 : daysBetween(st.from, st.to);
+      return [isoDay(addDays(f, dir * step)), isoDay(addDays(parseDay(st.to), dir * step))];
     }
     function shift(dir, list) {
-      const u = unit();
-      const f = parseDay(st.from);
-      let from;
-      let to;
-      if (u === "luna") {
-        from = new Date(f.getFullYear(), f.getMonth() + dir, 1);
-        to = new Date(f.getFullYear(), f.getMonth() + dir + 1, 1);
-      } else {
-        const step = u === "weekend" ? 7 : daysBetween(st.from, st.to);
-        from = addDays(f, dir * step);
-        to = addDays(parseDay(st.to), dir * step);
-      }
-      const first = within(list, isoDay(from), isoDay(to))[0];
-      setRange(isoDay(from), isoDay(to), st.zi === "all" || !first ? "all" : first.day);
+      const [from, to] = stepRange(dir);
+      const first = within(list, from, to)[0];
+      setRange(from, to, st.zi === "all" || !first ? "all" : first.day);
       update();
     }
+    // Comparația pentru tendințe: o zi se compară cu aceeași zi de săptămâna trecută, restul cu perioada anterioară.
+    function prevWindow() {
+      if (st.zi !== "all") {
+        const d = addDays(parseDay(st.zi), -7);
+        return [isoDay(d), isoDay(addDays(d, 1))];
+      }
+      return stepRange(-1);
+    }
+    const windowText = ([a, b]) => (daysBetween(a, b) === 1 ? dfDM.format(parseDay(a))
+      : `${dfDM.format(parseDay(a))} – ${dfDM.format(addDays(parseDay(b), -1))}`);
     function resetFilters() {
       F.lig = LIST_DEFAULT_LIG;
       F.judet = "";
       st.comp = "";
+      st.mod = "oficiali";
       st.modif = false;
+      st.q = "";
+      searchInput.value = "";
       update();
     }
 
-    const viewBox = h("div");
-    const qbar = h("div", { class: "qbar" });
-    const extras = h("div", { class: "filterbar" });
+    // Bara lipită: căutarea rămâne același element (nu se reconstruiește), ca tastarea să nu fie întreruptă.
+    let typing = 0;
+    const searchInput = h("input", {
+      type: "search", value: st.q, autocomplete: "off", "aria-label": "Caută în delegări",
+      placeholder: phone ? "Caută echipă, arbitru…" : "Caută echipă, arbitru, competiție sau stadion",
+      oninput: (e) => { st.q = e.target.value; clearTimeout(typing); typing = setTimeout(update, 150); },
+    });
+    const toolFields = h("div", { class: "tool-fields" });
+    const filtersLabel = h("span");
+    const filtersBtn = h("button", { type: "button", class: "btn tool-btn", "aria-haspopup": "dialog", onclick: () => drawer.open() },
+      icon("sliders"), filtersLabel);
+    const periodRow = h("div", { class: "chips periods", role: "group", "aria-label": "Perioadă" });
+    const dayRow = h("div", { class: "dayrow" });
+    const qbar = h("div", { class: "qbar" },
+      h("div", { class: "toolbar" }, h("label", { class: "tsearch" }, icon("search"), searchInput), toolFields, filtersBtn),
+      periodRow, dayRow);
     const activeBox = h("div", { class: "active-line" });
-    const tiles = h("div", { class: "tiles tiles-4", "aria-live": "polite" });
-    const results = h("div");
-    const sheetBody = h("div", { class: "sheet-body" });
-    const sheetGo = h("button", { type: "button", class: "btn primary", onclick: () => sheet.close() });
-    const sheet = h("dialog", { class: "sheet", "aria-labelledby": "filters-title" },
-      h("div", { class: "sheet-head" }, h("h2", { id: "filters-title" }, "Filtre"),
-        h("button", { type: "button", class: "btn ghost small", onclick: resetFilters }, "Resetează"),
-        h("button", { type: "button", class: "btn ghost small", onclick: () => sheet.close() }, "Închide")),
-      sheetBody, h("div", { class: "sheet-foot" }, sheetGo));
+    const overview = h("div", { class: "overview" });
+    const aside = h("aside", { class: "dl-aside", "aria-label": "Pe scurt" });
+    const resultsHead = h("div", { class: "results-head" });
+    const results = h("div", { class: "results" });
+    const drawer = makeDrawer("Filtre avansate", { onReset: resetFilters });
+    const drawerGo = h("button", { type: "button", class: "btn primary", onclick: () => drawer.close() });
+    drawer.foot.append(drawerGo);
 
     function groupIsOpen(cat) {
       if (cat in st.openGroups) return st.openGroups[cat];
       const p = PRESET[F.lig];
       return !((cat === "judetean" || cat === "juniori") && p.cats.some((c) => SENIOR.includes(c)));
     }
-    function categoryGroups(ms, hl, view) {
+    function categoryGroups(ms, ctx, view) {
       const byCat = new Map();
       for (const m of ms) {
         if (!byCat.has(m.comp.cat)) byCat.set(m.comp.cat, []);
         byCat.get(m.comp.cat).push(m);
       }
+      const body = (list) => (view === "carduri"
+        ? h("div", { class: "cards" }, list.map((m) => matchCard(m, ctx)))
+        : h("ul", { class: "mlist dense" }, list.map((m) => matchRow(m, { lead: m.time, extra: crewInline(m, ctx), ctx }))));
+      // O singură categorie în zi: antetul de grup n-ar adăuga nimic, insigna e deja pe fiecare meci.
+      if (byCat.size === 1) return [body(ms)];
       return [...byCat].sort((a, b) => CAT[a[0]].order - CAT[b[0]].order).map(([cat, list]) => h("details", {
         class: "group", open: groupIsOpen(cat), ontoggle: (e) => { st.openGroups[cat] = e.target.open; },
       },
       h("summary", {}, catBadge(cat), h("span", { class: "group-title" }, CAT[cat].label),
-        h("span", { class: "muted" }, `${fmt(list.length)} ${list.length === 1 ? "meci" : "meciuri"}`)),
-      view === "carduri"
-        ? h("div", { class: "cards" }, list.map((m) => matchCard(m, { hlCounty: hl })))
-        : h("ul", { class: "mlist" }, list.map((m) => matchRow(m, {
-          lead: m.time, extra: centralOf(m) ? centralOf(m).o.name : "", ctx: { hlCounty: hl },
-        })))));
+        h("span", { class: "muted" }, `${fmt(list.length)} ${list.length === 1 ? "meci" : "meciuri"}`),
+        list.some((m) => m.changed) ? h("span", { class: "badge warn" }, `${fmt(list.filter((m) => m.changed).length)} modificate`) : null),
+      body(list)));
     }
-    // Cronologic: meciurile zilei pe ore de start; arată încărcarea pe intervale și suprapunerile.
-    function timeline(ms, hl) {
+    // Cronologic: o axă verticală pe ore de start; arată încărcarea pe intervale și suprapunerile.
+    function timeline(ms, ctx) {
       const slots = new Map();
       const sorted = [...ms].sort((a, b) => a.time.localeCompare(b.time) || CAT[a.comp.cat].order - CAT[b.comp.cat].order);
       for (const m of sorted) {
         if (!slots.has(m.time)) slots.set(m.time, []);
         slots.get(m.time).push(m);
       }
+      const item = (m) => {
+        const g = goals(m);
+        return h("li", { class: `tl-item${m.changed ? " changed" : ""}` },
+          h("div", { class: "tl-head" }, catBadge(m.comp.cat),
+            h("a", { class: "tl-teams", href: matchHref(m) }, `${m.home.name} – ${m.away.name}`),
+            g ? h("span", { class: "score" }, `${g[0]}–${g[1]}`) : null, changeFlags(m)),
+          h("div", { class: "tl-meta" }, [compLabel(m.comp), m.town].filter(Boolean).join(" · ")),
+          crewInline(m, ctx, { all: true, links: true }));
+      };
       return h("ol", { class: "timeline" }, [...slots].map(([time, list]) => h("li", { class: "slot" },
         h("div", { class: "slot-time" }, h("strong", {}, time), h("span", { class: "muted small" }, `${fmt(list.length)} ${list.length === 1 ? "meci" : "meciuri"}`)),
-        h("ul", { class: "mlist" }, list.map((m) => matchRow(m, {
-          lead: m.time, extra: centralOf(m) ? centralOf(m).o.name : "", ctx: { hlCounty: hl },
-        }))))));
+        h("ul", { class: "tl-list" }, list.map(item)))));
     }
-    const dayBody = (ms, hl, view) => (view === "cronologic" ? [timeline(ms, hl)] : categoryGroups(ms, hl, view));
+    const dayBody = (ms, ctx, view) => (view === "cronologic" ? [timeline(ms, ctx)] : categoryGroups(ms, ctx, view));
     function intervalForm() {
       const de = h("input", { type: "date", "data-focus": "de", value: st.from, required: true });
       const pana = h("input", { type: "date", "data-focus": "pana", value: isoDay(addDays(parseDay(st.to), -1)), required: true });
@@ -951,45 +1156,102 @@
           if (!isIso(de.value) || !isIso(pana.value)) return;
           const [a, b] = [de.value, pana.value].sort();
           setRange(a, isoDay(addDays(parseDay(b), 1)), "all");
-          st.interval = false;
           update();
         },
       }, h("label", { class: "field" }, h("span", { class: "field-label" }, "De la"), de),
       h("label", { class: "field" }, h("span", { class: "field-label" }, "Până la"), pana),
-      h("button", { type: "submit", class: "btn primary" }, "Aplică"));
+      h("button", { type: "submit", class: "btn" }, "Aplică"));
     }
-    // Navigarea pe perioadă (‹ ›) și zilele ei, fiecare cu numărul de meciuri.
+    // ‹ zilele perioadei, fiecare cu numărul de meciuri › — sau doar eticheta, pentru o zi sau o perioadă lungă.
     function rangeNav(list, inRange) {
       const minDay = list.length ? list[0].day : st.from;
       const maxDay = list.length ? list[list.length - 1].day : st.from;
       const n = daysBetween(st.from, st.to);
       const days = n > 1 && n <= 31 ? Array.from({ length: n }, (_, k) => addDays(parseDay(st.from), k)) : [];
-      return h("div", { class: "daynav" },
-        h("div", { class: "weeknav" },
-          h("button", { type: "button", class: "btn icon", "data-focus": "prev", "aria-label": "Perioada anterioară", disabled: st.from <= minDay, onclick: () => shift(-1, list) }, "‹"),
-          h("strong", { class: "week-label" }, rangeLabel()),
-          h("button", { type: "button", class: "btn icon", "data-focus": "next", "aria-label": "Perioada următoare", disabled: st.to > maxDay, onclick: () => shift(1, list) }, "›")),
-        days.length ? h("div", { class: "daystrip", role: "group", "aria-label": "Ziua" },
-          h("button", { type: "button", class: "day-btn", "data-focus": "zi:all", "aria-pressed": String(st.zi === "all"), onclick: () => { st.zi = "all"; update(); } },
-            h("span", { class: "day-name" }, "Toate"), h("span", { class: "day-count" }, fmt(inRange.length))),
-          days.map((d) => {
-            const iso = isoDay(d);
-            const cnt = inRange.filter((m) => m.day === iso).length;
-            return h("button", {
-              type: "button", class: `day-btn${iso === todayIso ? " today" : ""}`, "data-focus": `zi:${iso}`,
-              "aria-pressed": String(st.zi === iso), disabled: !cnt, "aria-label": `${cap(dfDayLong.format(d))}, ${cnt} meciuri`,
-              onclick: () => { st.zi = iso; update(); },
-            }, h("span", { class: "day-name" }, `${WD[d.getDay()]} ${d.getDate()}`), h("span", { class: "day-count" }, cnt ? fmt(cnt) : "–"));
-          })) : null);
+      const tab = (key, name, cnt, extra = {}) => h("button", {
+        type: "button", class: `dtab${key === todayIso ? " today" : ""}`, "data-focus": `zi:${key}`,
+        "aria-pressed": String(st.zi === key), onclick: () => { st.zi = key; update(); }, ...extra,
+      }, h("span", { class: "dtab-name" }, name), h("span", { class: "dtab-count" }, cnt ? fmt(cnt) : "–"));
+      return [
+        h("button", { type: "button", class: "btn icon ghost", "data-focus": "prev", "aria-label": "Perioada anterioară", disabled: st.from <= minDay, onclick: () => shift(-1, list) }, "‹"),
+        days.length
+          ? h("div", { class: "daytabs", role: "group", "aria-label": "Ziua" }, tab("all", "Toate", inRange.length),
+            days.map((d) => {
+              const iso = isoDay(d);
+              const cnt = inRange.filter((m) => m.day === iso).length;
+              return tab(iso, `${WD[d.getDay()]} ${d.getDate()}`, cnt, { disabled: !cnt, "aria-label": `${cap(dfDayLong.format(d))}, ${cnt} meciuri` });
+            }))
+          : h("strong", { class: "range-label" }, rangeLabel()),
+        h("button", { type: "button", class: "btn icon ghost", "data-focus": "next", "aria-label": "Perioada următoare", disabled: st.to > maxDay, onclick: () => shift(1, list) }, "›"),
+      ];
     }
+    const sidePanel = (title, count, tone, content) => h("details", { class: "panel side", open: !phone },
+      h("summary", {}, h("h2", {}, title), h("span", { class: `side-count${count && tone ? ` ${tone}` : ""}` }, fmt(count))), content);
+    // Oficialii din județ delegați în perioadă: cine, pe ce rol și când, fără să deschizi fiecare meci.
+    function countyCrewPanel(shown, ci) {
+      const per = new Map();
+      for (const m of shown) {
+        for (const d of m.dels) {
+          if (d.o.county !== ci) continue;
+          if (!per.has(d.o)) per.set(d.o, []);
+          per.get(d.o).push(d);
+        }
+      }
+      if (!per.size) return null;
+      const rows = [...per].sort((a, b) => b[1].length - a[1].length || a[0].name.localeCompare(b[0].name, "ro"));
+      const item = ([o, ds]) => h("li", {},
+        h("div", { class: "cl-name" }, officialLink(o), ds.length > 1 ? h("span", { class: "muted small" }, `${fmt(ds.length)} meciuri`) : null),
+        h("div", { class: "cl-dels" }, [...ds].sort((a, b) => a.m.date.localeCompare(b.m.date)).map((d) => h("a", {
+          class: "cl-del", href: matchHref(d.m), title: `${d.m.home.name} – ${d.m.away.name}`,
+        }, h("b", {}, roleAbbr(d.role)), ` ${WD[parseDay(d.m.day).getDay()]} ${parseDay(d.m.day).getDate()}, ${d.m.time}`))));
+      return sidePanel(`Oficiali din ${F.judet}`, rows.length, "", [
+        h("ul", { class: "crewlist" }, rows.slice(0, 12).map(item)),
+        rows.length > 12 ? h("details", { class: "more-list" }, h("summary", {}, `Încă ${fmt(rows.length - 12)} oficiali`),
+          h("ul", { class: "crewlist" }, rows.slice(12).map(item))) : null,
+      ]);
+    }
+    function changesPanel(ci) {
+      const since = isoDay(addDays(parseDay(dataAt), -7));
+      const cats = PRESET[F.lig].set;
+      const words = searchWords(st.q);
+      const list = changeEvents.filter((e) => e.at.slice(0, 10) > since && cats.has(e.m.comp.cat)
+        && (!st.comp || String(e.m.comp.i) === st.comp)
+        && (ci < 0 || (st.mod === "loc" ? e.m.county === ci : involves(e, ci)))
+        && (!words.length || words.every((w) => matchText(e.m).includes(w))));
+      return sidePanel("Modificări · ultimele 7 zile", list.length, "warn", [
+        list.length ? h("ul", { class: "feed compact" }, list.slice(0, 6).map((e) => changeItem(e)))
+          : h("p", { class: "muted small" }, "Nicio brigadă modificată în ultimele 7 zile pentru aceste filtre."),
+        h("a", { class: "btn ghost small", href: hashFor("delegari/modificari", { lig: F.lig === "toate" ? "" : F.lig, judet: F.judet }) },
+          list.length > 6 ? `Toate cele ${fmt(list.length)} modificări ›` : "Istoricul modificărilor ›"),
+      ]);
+    }
+    function countyCard(shown, ci) {
+      const own = shown.flatMap((m) => m.dels).filter((d) => d.o.county === ci);
+      const distinct = (g) => new Set(own.filter((d) => !g || d.group === g).map((d) => d.o)).size;
+      const changed = shown.filter((m) => m.changed).length;
+      const item = (v, label, tone = "") => h("span", { class: `cc-item${v && tone ? ` ${tone}` : ""}` }, h("b", {}, fmt(v)), h("span", {}, label));
+      return h("section", { class: "county-card", "aria-label": `Rezumat ${F.judet}` },
+        h("div", { class: "cc-title" }, icon("pin"), h("a", { href: countyHref(F.judet) }, F.judet), icon("chev", "ic cc-go")),
+        h("div", { class: "cc-sub" }, `${st.mod === "loc" ? `Meciuri jucate în ${F.judet}` : `Oficiali din CJA ${F.judet}`} · ${pkLabel()}`),
+        h("div", { class: "cc-items" },
+          item(shown.length, shown.length === 1 ? "meci" : "meciuri"),
+          item(distinct(null), "oficiali delegați"),
+          item(distinct("observator"), "observatori"),
+          item(changed, changed === 1 ? "modificat" : "modificate", "warn")));
+    }
+    const pkLabel = () => {
+      const pk = activePeriod();
+      if (st.zi !== "all") return cap(dfDayLong.format(parseDay(st.zi)));
+      return pk ? PERIOD_LABEL[pk] : rangeLabel();
+    };
 
     function update() {
       setShared(F);
       const pk = activePeriod();
       const dayParam = daysBetween(st.from, st.to) > 1 && st.zi !== "all" ? st.zi : "";
       const params = {
-        ...sharedParams(F), rol: "", comp: st.comp, mod: F.judet && st.mod === "loc" ? "loc" : "",
-        vedere: st.vedere || "", modif: st.modif ? "1" : "",
+        ...sharedParams(F), rol: "", q: st.q.trim(), comp: st.comp, mod: F.judet && st.mod === "loc" ? "loc" : "",
+        vedere: st.vedere && st.vedere !== savedView ? st.vedere : "", modif: st.modif ? "1" : "",
       };
       if (pk) Object.assign(params, { p: pk, zi: dayParam });
       else if (unit() === "sapt") Object.assign(params, st.zi === "all" ? { sapt: st.from } : { zi: st.zi });
@@ -999,77 +1261,103 @@
       const list = scope();
       const inRange = within(list, st.from, st.to);
       const shown = st.zi === "all" ? inRange : inRange.filter((m) => m.day === st.zi);
+      const prevSpan = prevWindow();
+      const prev = within(list, ...prevSpan);
       const ci = D.counties.indexOf(F.judet);
-      const hl = ci >= 0 && st.mod === "oficiali" ? ci : -1;
+      const ctx = { hlCounty: ci >= 0 && st.mod === "oficiali" ? ci : -1, hlWords: searchWords(st.q) };
       const p = PRESET[F.lig];
       const view = st.vedere || (phone && shown.length > 15 ? "lista" : "carduri");
       document.title = `Delegări · ${p.label}${F.judet ? ` · ${F.judet}` : ""} — Transparență arbitri`;
 
-      // Filtre: ligă (cu numărul de meciuri din perioada afișată), județ, competiție.
+      // Bara: căutare + județ, competiție, zi (pe ecran mare) + filtre avansate; apoi perioadele și zilele.
       const counts = {};
       for (const pr of PRESETS) counts[pr.key] = inWindow(scope(pr.key)).length;
-      const compOptions = [["", "Toate competițiile"], ...CATS.filter((c) => p.set.has(c.key)).map((c) => ({
-        group: c.label,
-        options: competitions.filter((x) => x.cat === c.key).sort((a, b) => a.name.localeCompare(b.name, "ro"))
-          .map((x) => [String(x.i), compLabel(x)]),
-      })).filter((g) => g.options.length)];
-      const league = () => leagueChips(F.lig, (k) => {
-        F.lig = k;
-        if (st.comp && !PRESET[k].set.has(competitions[st.comp].cat)) st.comp = "";
-        update();
-      }, counts);
-      const modeSeg = () => (F.judet ? segmented("Ce înseamnă județul", "mod", st.mod,
+      const countySel = () => selectField("Județ (CJA)", "judet", F.judet, countyOptions, (v) => { F.judet = v; update(); });
+      const compSel = () => selectField("Competiție", "comp", st.comp, compOptionsFor(p), (v) => { st.comp = v; update(); });
+      const dayInput = () => h("label", { class: "field" }, h("span", { class: "field-label" }, "Mergi la ziua"),
+        h("input", {
+          type: "date", "data-focus": "goto", value: st.zi !== "all" ? st.zi : "",
+          onchange: (e) => { if (isIso(e.target.value)) { setWeekOf(e.target.value, e.target.value); update(); } },
+        }));
+      const modeSeg = () => (F.judet ? segmented("Județul înseamnă", "mod", st.mod,
         [["oficiali", `Oficiali din ${F.judet}`], ["loc", `Meciuri în ${F.judet}`]], (v) => { st.mod = v; update(); }) : null);
-      const compSel = () => selectField("Competiție", "comp", st.comp, compOptions, (v) => { st.comp = v; update(); });
       const modifBox = () => h("label", { class: "check" }, h("input", {
         type: "checkbox", "data-focus": "modif", checked: st.modif, onchange: (e) => { st.modif = e.target.checked; update(); },
-      }), ` Doar delegări modificate (${fmt(changedCount)})`);
-      const extraCount = (F.lig !== LIST_DEFAULT_LIG ? 1 : 0) + (st.comp ? 1 : 0) + (st.modif ? 1 : 0) + (F.judet && st.mod === "loc" ? 1 : 0);
-      const customInterval = !pk && unit() === "interval";
+      }), ` Doar delegări modificate după publicare (${fmt(changedCount)})`);
+      const advanced = (F.lig !== LIST_DEFAULT_LIG ? 1 : 0) + (st.modif ? 1 : 0) + (F.judet && st.mod === "loc" ? 1 : 0)
+        + (phone ? (F.judet ? 1 : 0) + (st.comp ? 1 : 0) : 0);
+      filtersLabel.textContent = `${phone ? "Filtre" : "Filtre avansate"}${advanced ? ` (${advanced})` : ""}`;
+      if (phone) toolFields.replaceChildren();
+      else rebuild(toolFields, () => [asTool(countySel(), "pin"), asTool(compSel(), null), asTool(dayInput(), "calendar")]);
 
-      rebuild(viewBox, () => segmented("Afișare", "vedere", view, [["carduri", "Carduri"], ["lista", "Listă"], ["cronologic", "Cronologic"]], (v) => { st.vedere = v; update(); }));
-      rebuild(qbar, () => [
-        h("div", { class: "qbar-row" },
-          selectField("Județ", "judet", F.judet, countyOptions, (v) => { F.judet = v; update(); }),
-          phone
-            ? h("button", { type: "button", class: "btn filters-btn", "data-focus": "filters", "aria-haspopup": "dialog", onclick: () => sheet.showModal() },
-              extraCount ? `Filtre (${extraCount})` : "Filtre")
-            : [modeSeg(), compSel()]),
-        h("div", { class: "chips periods", role: "group", "aria-label": "Perioadă" },
-          PERIODS.map((pr) => h("button", {
-            type: "button", class: "chip", "data-focus": `p:${pr.key}`, "aria-pressed": String(pk === pr.key), title: pr.label,
-            onclick: () => { pickPeriod(pr.key); update(); },
-          }, pr.short || pr.label, h("span", { class: "chip-count" }, fmt(within(list, ...periodRange(pr.key)).length)))),
-          h("button", {
-            type: "button", class: `chip${customInterval ? " on" : ""}`, "data-focus": "p:interval", "aria-expanded": String(st.interval),
-            onclick: () => { st.interval = !st.interval; update(); },
-          }, "Interval…")),
-        st.interval ? intervalForm() : null,
-        rangeNav(list, inRange),
+      const customLabel = pk === "luna" ? PERIOD_LABEL.luna : unit() === "luna" || unit() === "interval" ? rangeLabel() : "";
+      rebuild(periodRow, () => [
+        QUICK_PERIODS.map((k) => {
+          const n = within(list, ...periodRange(k)).length;
+          const pr = PERIODS.find((x) => x.key === k);
+          return h("button", {
+            type: "button", class: `chip${n ? "" : " zero"}`, "data-focus": `p:${k}`, "aria-pressed": String(pk === k), title: pr.label,
+            onclick: () => { pickPeriod(k); update(); },
+          }, pr.short || pr.label, h("span", { class: "chip-count" }, fmt(n)));
+        }),
+        customLabel ? h("button", { type: "button", class: "chip on", "data-focus": "p:custom", onclick: () => drawer.open() },
+          icon("calendar"), customLabel) : null,
       ]);
-      if (phone) rebuild(sheetBody, () => [league(), modeSeg(), compSel(), modifBox()]);
-      else rebuild(extras, () => [league(), modifBox()]);
+      rebuild(dayRow, () => rangeNav(list, inRange));
+
+      rebuild(drawer.body, () => [
+        phone ? [countySel(), modeSeg(), compSel(), dayInput()] : modeSeg(),
+        h("div", { class: "field" }, h("span", { class: "field-label" }, "Ligă"), leagueChips(F.lig, (k) => {
+          F.lig = k;
+          if (st.comp && !PRESET[k].set.has(competitions[st.comp].cat)) st.comp = "";
+          update();
+        }, counts)),
+        h("div", { class: "field" }, h("span", { class: "field-label" }, "Altă perioadă"),
+          h("div", { class: "chips" }, h("button", {
+            type: "button", class: "chip", "data-focus": "p:luna", "aria-pressed": String(pk === "luna"), onclick: () => { pickPeriod("luna"); update(); },
+          }, PERIOD_LABEL.luna, h("span", { class: "chip-count" }, fmt(within(list, ...periodRange("luna")).length)))),
+          intervalForm()),
+        modifBox(),
+      ]);
+      drawerGo.textContent = `Arată ${fmt(shown.length)} ${shown.length === 1 ? "meci" : "meciuri"}`;
 
       const active = [];
-      if (F.lig !== LIST_DEFAULT_LIG) active.push([`Ligă: ${p.label}`, () => { F.lig = LIST_DEFAULT_LIG; st.comp = ""; update(); }, "lig"]);
+      if (st.q.trim()) active.push([`Caută: „${st.q.trim()}”`, () => { st.q = ""; searchInput.value = ""; update(); }, "q"]);
       if (F.judet) active.push([st.mod === "loc" ? `Meciuri în ${F.judet}` : `Oficiali din ${F.judet}`, () => { F.judet = ""; update(); }, "judet"]);
       if (st.comp) active.push([compLabel(competitions[st.comp]), () => { st.comp = ""; update(); }, "comp"]);
+      if (F.lig !== LIST_DEFAULT_LIG) active.push([`Ligă: ${p.label}`, () => { F.lig = LIST_DEFAULT_LIG; st.comp = ""; update(); }, "lig"]);
       if (st.modif) active.push(["Doar modificate", () => { st.modif = false; update(); }, "modif"]);
-      rebuild(activeBox, () => [activeChips(active, resetFilters),
-        hl >= 0 && shown.length ? h("p", { class: "muted small hl-note" }, `Evidențiați: oficialii din ${F.judet}.`) : null]);
+      rebuild(activeBox, () => activeChips(active, resetFilters));
 
-      sheetGo.textContent = `Arată ${fmt(shown.length)} ${shown.length === 1 ? "meci" : "meciuri"}`;
-      put(tiles,
-        tile("Meciuri", fmt(shown.length)),
-        tile("Delegări", fmt(shown.reduce((s, m) => s + m.dels.length, 0))),
-        tile("Oficiali", fmt(new Set(shown.flatMap((m) => m.dels.map((d) => d.o))).size)),
-        h("button", {
-          type: "button", class: "tile tile-btn", "aria-pressed": String(st.modif), title: "Arată doar meciurile cu delegări modificate",
-          onclick: () => { st.modif = !st.modif; update(); },
-        }, h("div", { class: "tile-label" }, "Modificate"), h("div", { class: "tile-value" }, fmt(shown.filter((m) => m.changed).length))));
+      // Rezumat cu tendință față de perioada de comparație, plus cardul județului ales.
+      const delsOf = (ms) => ms.reduce((s, m) => s + m.dels.length, 0);
+      const offOf = (ms) => new Set(ms.flatMap((m) => m.dels.map((d) => d.o))).size;
+      const chgOf = (ms) => ms.filter((m) => m.changed).length;
+      const vs = `față de ${windowText(prevSpan)}`;
+      put(overview,
+        h("div", { class: "stats" },
+          statTile({ ic: "pitch", label: "Meciuri", value: shown.length, prev: prev.length, vs }),
+          statTile({ ic: "whistle", label: "Delegări", value: delsOf(shown), prev: delsOf(prev), vs }),
+          statTile({ ic: "users", label: "Oficiali", value: offOf(shown), prev: offOf(prev), vs }),
+          statTile({
+            ic: "swap", label: "Modificate", value: chgOf(shown), prev: chgOf(prev), vs, tone: "warn", pressed: st.modif,
+            title: "Arată doar meciurile cu brigada modificată după publicare", onClick: () => { st.modif = !st.modif; update(); },
+          })),
+        ci >= 0 ? countyCard(shown, ci) : null);
+      put(aside, ci >= 0 && st.mod === "oficiali" ? countyCrewPanel(shown, ci) : null, changesPanel(ci));
+
+      const oneDay = daysBetween(st.from, st.to) === 1;
+      const title = st.zi !== "all"
+        ? `${oneDay && pk ? `${PERIOD_LABEL[pk]} · ` : ""}${cap(dfDayLong.format(parseDay(st.zi)))}`
+        : pk ? `${PERIOD_LABEL[pk]} · ${unit() === "luna" ? cap(dfMonth.format(parseDay(st.from))) : spanOf()}` : rangeLabel();
+      rebuild(resultsHead, () => [
+        h("h2", { class: "results-title" }, title,
+          h("span", { class: "results-count", "aria-live": "polite" }, `${fmt(shown.length)} ${shown.length === 1 ? "meci" : "meciuri"}`)),
+        viewSwitch("vedere", view, DAY_VIEWS, (v) => { st.vedere = v; setPref("vedere", v); update(); }),
+      ]);
 
       requestAnimationFrame(() => {
-        const btn = qbar.querySelector('.day-btn[aria-pressed="true"]');
+        const btn = dayRow.querySelector('.dtab[aria-pressed="true"]');
         const strip = btn && btn.parentElement;
         if (strip && strip.scrollWidth > strip.clientWidth) {
           strip.scrollLeft = btn.offsetLeft - strip.offsetLeft - (strip.clientWidth - btn.offsetWidth) / 2;
@@ -1087,14 +1375,21 @@
         const days = new Map();
         for (const m of shown) { if (!days.has(m.day)) days.set(m.day, []); days.get(m.day).push(m); }
         results.replaceChildren(...[...days].map(([day, ms]) => h("section", { class: "day" },
-          h("h2", { class: "day-title" }, cap(dfDayLong.format(parseDay(day)))), dayBody(ms, hl, view))));
+          h("h3", { class: "day-title" }, cap(dfDayLong.format(parseDay(day))),
+            h("span", { class: "day-count" }, `${fmt(ms.length)} ${ms.length === 1 ? "meci" : "meciuri"}`)),
+          dayBody(ms, ctx, view))));
       } else {
-        results.replaceChildren(h("h2", { class: "day-title" }, cap(dfDayLong.format(parseDay(st.zi)))), ...dayBody(shown, hl, view));
+        results.replaceChildren(...dayBody(shown, ctx, view));
       }
     }
 
     update();
-    return h("div", {}, h("div", { class: "head-row" }, pageHead("Delegări"), viewBox), qbar, extras, activeBox, tiles, results, sheet);
+    return h("div", { class: "dl-page" },
+      h("div", { class: "head-row compact" }, pageHead("Delegări"),
+        h("p", { class: "muted small" }, `Actualizat ${dfShort.format(parseDay(dataAt))}, ${dataAt.slice(11, 16)}`)),
+      qbar, activeBox, overview,
+      h("div", { class: "dl-layout" }, aside, h("div", { class: "dl-main" }, resultsHead, results)),
+      drawer.el);
   }
 
   // ================= Modificări =================
@@ -1228,44 +1523,200 @@
   }
 
   // ================= Oficiali =================
+  const OFF_SORTS = [["activ", "Cele mai active"], ["recent", "Delegați recent"], ["total", "Cele mai multe meciuri"],
+    ["central", "Cei mai mulți ca central"], ["asistent", "Cei mai mulți ca asistent"], ["nume", "Nume A–Z"]];
+  const OFF_VIEWS = [["randuri", "Rânduri", "list"], ["carduri", "Carduri", "grid"], ["tabel", "Tabel", "table"]];
+  const ACTIVITY = [["", "Oficiali cu delegări", "users"], ["sapt", "Activi săptămâna aceasta", "calendar"],
+    ["30", `Activi în ultimele ${ACTIVE_DAYS} de zile`, "pulse"], ["nou", `Noi în ultimele ${ACTIVE_DAYS} de zile`, "userPlus"]];
+  const OFF_PAGE = 100;
+
   function viewOfficials(q) {
     const F = readShared(q);
+    const phone = isPhone();
+    const savedView = OFF_VIEWS.some(([k]) => k === prefs.oficialiVedere) ? prefs.oficialiVedere : "randuri";
     const st = {
       q: q.get("q") || "",
       def: q.get("defalcare") === "rol" ? "rol" : "categorie",
-      sort: q.get("sort") || "total",
+      sort: OFF_SORTS.some(([k]) => k === q.get("sort")) ? q.get("sort") : q.get("sort") === "ultima" ? "recent" : "activ",
+      col: q.get("col") || "total",
       dir: q.get("dir") === "asc" ? "asc" : q.get("dir") === "desc" ? "desc" : null,
-      limit: 150, moreOpen: !isPhone(),
+      vedere: OFF_VIEWS.some(([k]) => k === q.get("vedere")) ? q.get("vedere") : savedView,
+      activ: ACTIVITY.some(([k]) => k && k === q.get("activ")) ? q.get("activ") : "",
+      limit: OFF_PAGE,
     };
-    const bar = h("div", { class: "filterbar" });
-    const summary = h("p", { class: "summary", "aria-live": "polite" });
-    const results = h("div");
-    const search = h("input", {
-      type: "search", value: st.q, placeholder: "Caută după nume", autocomplete: "off", "aria-label": "Caută oficial după nume",
-      oninput: (e) => { st.q = e.target.value; st.limit = 150; update(); },
-    });
+    const since = ago(ACTIVE_DAYS);
+    const idleBefore = ago(IDLE_DAYS);
+    const [weekA, weekB] = periodRange("sapt");
 
+    let typing = 0;
+    const search = h("input", {
+      type: "search", value: st.q, placeholder: "Caută oficial după nume", autocomplete: "off", "aria-label": "Caută oficial după nume",
+      oninput: (e) => { st.q = e.target.value; st.limit = OFF_PAGE; clearTimeout(typing); typing = setTimeout(update, 120); },
+    });
+    const toolFields = h("div", { class: "tool-fields" });
+    const filtersLabel = h("span");
+    const filtersBtn = phone ? h("button", { type: "button", class: "btn tool-btn", "aria-haspopup": "dialog", onclick: () => drawer.open() },
+      icon("sliders"), filtersLabel) : null;
+    const leagueRow = h("div");
+    const qbar = h("div", { class: "qbar" },
+      h("div", { class: "toolbar" }, h("label", { class: "tsearch" }, icon("search"), search), toolFields, filtersBtn), leagueRow);
+    const overview = h("div", { class: "overview" });
+    const activeBox = h("div", { class: "active-line" });
+    const resultsHead = h("div", { class: "results-head" });
+    const controls = h("div", { class: "list-controls" });
+    const results = h("div");
+    const drawer = makeDrawer("Filtre", { onReset: () => resetFilters() });
+    const drawerGo = h("button", { type: "button", class: "btn primary", onclick: () => drawer.close() });
+    drawer.foot.append(drawerGo);
+    const peek = makeDrawer("Oficial", { cls: "peek" });
+
+    function resetFilters() {
+      F.lig = LIST_DEFAULT_LIG;
+      F.rol = "";
+      F.judet = "";
+      st.activ = "";
+      st.q = "";
+      search.value = "";
+      st.limit = OFF_PAGE;
+      update();
+    }
+
+    // Câte un rând pe oficial, cu cifrele după filtrele de ligă și rol (căutarea și județul restrâng lista).
     function rowsFor(lig) {
       const cats = PRESET[lig].set;
       const ci = D.counties.indexOf(F.judet);
-      const needle = norm(st.q).trim();
+      const words = searchWords(st.q);
       const rows = [];
       for (const o of officials) {
         if (ci >= 0 && o.county !== ci) continue;
-        if (needle && !o.normName.includes(needle)) continue;
-        const r = { o, total: 0, cat: {}, role: {}, latest: null, seniori: 0 };
+        if (words.length && !words.every((w) => o.normName.includes(w))) continue;
+        const r = { o, total: 0, cat: {}, role: {}, latest: null, seniori: 0, last: null, next: null, recent: 0, week: 0 };
         for (const d of o.dels) {
           if (!cats.has(d.m.comp.cat) || (F.rol && d.group !== F.rol)) continue;
+          const day = d.m.day;
           r.total += 1;
-          if (!r.latest) r.latest = d.m.day;
+          if (!r.latest) r.latest = day;
           r.cat[d.m.comp.cat] = (r.cat[d.m.comp.cat] || 0) + 1;
           r.role[d.group] = (r.role[d.group] || 0) + 1;
           if (SENIOR.includes(d.m.comp.cat)) r.seniori += 1;
+          // o.dels e descrescător: ultima delegare trecută e prima întâlnită, următoarea viitoare e ultima.
+          if (day >= todayIso && upcomingStatus(d.m)) r.next = d;
+          if (day <= todayIso && d.m.status !== 5 && !r.last) r.last = d;
+          if (day > since && day <= todayIso) r.recent += 1;
+          if (day >= weekA && day < weekB) r.week += 1;
         }
         if (r.total) rows.push(r);
       }
       return rows;
     }
+    const isNew = (r) => !!r.o.firstDay && r.o.firstDay > since;
+    const isIdle = (r) => !r.next && (!r.last || r.last.m.day <= idleBefore);
+    const ACT_TEST = { sapt: (r) => r.week > 0, 30: (r) => r.recent > 0, nou: isNew };
+    const byName = (a, b) => a.o.name.localeCompare(b.o.name, "ro");
+    const lastDay = (r) => (r.last ? r.last.m.day : "");
+    const SORT_FN = {
+      activ: (a, b) => b.recent - a.recent || b.week - a.week || b.total - a.total || byName(a, b),
+      recent: (a, b) => lastDay(b).localeCompare(lastDay(a)) || b.recent - a.recent || byName(a, b),
+      total: (a, b) => b.total - a.total || byName(a, b),
+      central: (a, b) => (b.role.central || 0) - (a.role.central || 0) || b.total - a.total || byName(a, b),
+      asistent: (a, b) => (b.role.asistent || 0) - (a.role.asistent || 0) || b.total - a.total || byName(a, b),
+      nume: byName,
+    };
+    const inFilter = (d) => PRESET[F.lig].set.has(d.m.comp.cat) && (!F.rol || d.group === F.rol);
+
+    // Semnale: delegare viitoare, foarte activ (primii 10% din listă în ultimele 30 de zile), nou, inactiv.
+    function signals(r, hot) {
+      const out = [];
+      if (r.next) {
+        out.push(h("span", { class: "badge ok", title: `${roleLabel(r.next.role)} · ${r.next.m.home.name} – ${r.next.m.away.name}` },
+          `Delegat ${dfDM.format(parseDay(r.next.m.day))}`));
+      }
+      if (r.recent >= hot) out.push(h("span", { class: "badge hot", title: `${fmt(r.recent)} delegări în ultimele ${ACTIVE_DAYS} de zile: printre cei mai activi 10% din listă` }, "Foarte activ"));
+      if (isNew(r)) out.push(h("span", { class: "badge new", title: `Prima delegare din sezon în ultimele ${ACTIVE_DAYS} de zile` }, "Nou"));
+      if (isIdle(r)) out.push(h("span", { class: "badge idle", title: `Nicio delegare în ultimele ${IDLE_DAYS} de zile (pentru filtrele alese)` }, "Inactiv"));
+      return out.length ? h("span", { class: "badges" }, out) : null;
+    }
+    const tier = (r, hot) => (r.recent >= hot ? "hot" : isIdle(r) ? "idle" : "");
+    const lastText = (r) => (r.last ? [
+      h("span", { class: daysBetween(r.last.m.day, todayIso) < 7 ? "fresh" : null }, relDay(r.last.m.day)),
+      h("span", { class: "sub" }, `${roleAbbr(r.last.role)} · ${CAT[r.last.m.comp.cat].short}`),
+    ] : h("span", { class: "muted" }, "—"));
+    const openPeek = (o) => (e) => { if (!e.target.closest("a, button")) preview(o); };
+    const peekBtn = (o) => h("button", { type: "button", class: "btn icon ghost peek-btn", "aria-label": `Previzualizare ${o.name}`, title: "Previzualizare", onclick: () => preview(o) }, icon("eye"));
+
+    function orow(r, hot) {
+      const o = r.o;
+      const weeks = weeklyCounts(o.dels.filter(inFilter));
+      return h("li", { class: `orow${tier(r, hot) ? ` is-${tier(r, hot)}` : ""}`, onclick: openPeek(o) },
+        avatar(o, mainGroup(r.role)),
+        h("div", { class: "orow-who" },
+          h("div", { class: "orow-name" }, h("a", { href: officialHref(o) }, o.name), signals(r, hot)),
+          h("div", { class: "orow-sub" }, plateOf(o) ? h("abbr", { class: "cc", title: officialCounty(o) }, plateOf(o)) : null,
+            [officialCounty(o) || "—", townIfDifferent(o)].filter(Boolean).join(" · "))),
+        h("div", { class: "orow-total" }, h("b", {}, fmt(r.total)), h("span", {}, `${fmt(r.recent)} în ${ACTIVE_DAYS} zile`)),
+        h("div", { class: "orow-roles" }, roleMix(r.role, r.total)),
+        h("div", { class: "orow-spark" }, spark(weeks, sparkLabel(weeks))),
+        h("div", { class: "orow-last" }, lastText(r)),
+        peekBtn(o));
+    }
+    function ocard(r, hot) {
+      const o = r.o;
+      const weeks = weeklyCounts(o.dels.filter(inFilter));
+      return h("article", { class: `ocard${tier(r, hot) ? ` is-${tier(r, hot)}` : ""}`, onclick: openPeek(o) },
+        h("div", { class: "ocard-top" }, avatar(o, mainGroup(r.role), "lg"),
+          h("div", { class: "ocard-id" }, h("a", { class: "ocard-name", href: officialHref(o) }, o.name),
+            h("div", { class: "muted small" }, [officialCounty(o) || "—", townIfDifferent(o)].filter(Boolean).join(" · "))),
+          peekBtn(o)),
+        signals(r, hot),
+        h("div", { class: "ocard-stats" },
+          h("div", {}, h("b", {}, fmt(r.total)), h("span", {}, "meciuri")),
+          h("div", {}, h("b", {}, fmt(r.recent)), h("span", {}, `în ${ACTIVE_DAYS} zile`)),
+          spark(weeks, sparkLabel(weeks))),
+        roleMix(r.role, r.total),
+        h("div", { class: "ocard-last" }, h("span", { class: "kicker" }, "Ultimul meci"),
+          r.last ? [h("a", { href: matchHref(r.last.m) }, `${r.last.m.home.name} – ${r.last.m.away.name}`),
+            h("span", { class: "muted small" }, `${relDay(r.last.m.day)} · ${roleLabel(r.last.role)} · ${CAT[r.last.m.comp.cat].label}`)]
+            : h("span", { class: "muted" }, "—")));
+    }
+
+    // Previzualizare rapidă: tot sezonul oficialului, fără să părăsești lista.
+    function preview(o) {
+      const next = nextDelegation(o);
+      const recent = o.dels.filter((d) => d.m.day > since && d.m.day <= todayIso).length;
+      const past = o.dels.filter((d) => d.m.day <= todayIso && d.m.status !== 5).slice(0, 5);
+      const byComp = new Map();
+      for (const d of o.dels) byComp.set(d.m.comp, (byComp.get(d.m.comp) || 0) + 1);
+      const comps = [...byComp].sort((a, b) => b[1] - a[1]);
+      const segs = roleSegments(o.dels);
+      const weeks = weeklyCounts(o.dels);
+      const mini = (v, label) => h("div", { class: "mini" }, h("b", {}, fmt(v)), h("span", {}, label));
+      peek.titleEl.textContent = o.name;
+      put(peek.body,
+        h("div", { class: "peek-id" }, avatar(o, mainGroup(o.byGroup), "lg"),
+          h("div", {}, h("div", {}, [o.cja ? `CJA ${o.cja}` : officialCounty(o), townIfDifferent(o)].filter(Boolean).join(" · ") || "—"),
+            h("div", { class: "muted small" }, last30Text(recent)))),
+        h("div", { class: "peek-stats" },
+          mini(o.count, "meciuri în sezon"), mini(o.byGroup.central || 0, "ca arbitru central"), mini(o.byGroup.asistent || 0, "ca asistent")),
+        next ? h("a", { class: "peek-next", href: matchHref(next.m) }, h("span", { class: "kicker" }, "Următoarea delegare"),
+          h("strong", {}, `${next.m.home.name} – ${next.m.away.name}`),
+          h("span", { class: "small" }, `${cap(dfDayLong.format(parseDay(next.m.day)))}, ${next.m.time} · ${roleLabel(next.role)}`)) : null,
+        h("h3", { class: "sub-title" }, `Activitate · ultimele ${SPARK_WEEKS} săptămâni`), spark(weeks, sparkLabel(weeks), true),
+        h("h3", { class: "sub-title" }, "Roluri"), stackedBar(segs, o.count), legend(segs, o.count),
+        h("h3", { class: "sub-title" }, "Competiții"),
+        h("ul", { class: "peek-comps" }, comps.slice(0, 5).map(([c, n]) => h("li", {}, catBadge(c.cat), h("span", {}, compLabel(c)), h("span", { class: "num" }, fmt(n))))),
+        comps.length > 5 ? h("p", { class: "muted small" }, `și încă ${fmt(comps.length - 5)} competiții`) : null,
+        h("h3", { class: "sub-title" }, "Ultimele delegări"),
+        past.length ? h("ul", { class: "peek-last" }, past.map((d) => h("li", {},
+          h("span", { class: "pl-date" }, dfDM.format(parseDay(d.m.day))),
+          h("span", { class: "pl-role", title: roleLabel(d.role) }, roleAbbr(d.role)),
+          h("a", { href: matchHref(d.m) }, `${d.m.home.name} – ${d.m.away.name}`),
+          catBadge(d.m.comp.cat)))) : h("p", { class: "muted" }, "Nicio delegare jucată încă."));
+      put(peek.foot, h("a", { class: "btn primary block", href: officialHref(o) }, "Deschide profilul complet"));
+      peek.open();
+    }
+    const last30Text = (n) => (n ? `${fmt(n)} ${n === 1 ? "delegare" : "delegări"} în ultimele ${ACTIVE_DAYS} de zile` : `Nicio delegare în ultimele ${ACTIVE_DAYS} de zile`);
+
+    // Tabelul detaliat (pentru cine vrea cifrele pe ligă sau pe rol), cu sortare pe coloane.
     const value = (r, key) => {
       if (key === "total") return r.total;
       if (key === "seniori") return r.seniori;
@@ -1291,68 +1742,36 @@
       return [{ key: "nume", label: "Nume" }, { key: null, label: "Județ (CJA)", opt: true },
         { key: "total", label: "Total" }, ...extra, { key: "ultima", label: "Ultima delegare", opt: true }];
     }
-
-    function update() {
-      setShared(F);
-      const rows = rowsFor(F.lig);
+    function tableView(rows) {
       const cols = columns(rows);
-      if (!cols.some((c) => c.key === st.sort)) { st.sort = "total"; st.dir = null; }
-      const dir = st.dir || (st.sort === "nume" ? "asc" : "desc");
+      if (!cols.some((c) => c.key === st.col)) { st.col = "total"; st.dir = null; }
+      const dir = st.dir || (st.col === "nume" ? "asc" : "desc");
       const mul = dir === "asc" ? 1 : -1;
-      const byName = (a, b) => a.o.name.localeCompare(b.o.name, "ro");
       rows.sort((a, b) => {
-        if (st.sort === "nume") return mul * byName(a, b);
-        if (st.sort === "ultima") return mul * (a.latest || "").localeCompare(b.latest || "") || byName(a, b);
-        return mul * (value(a, st.sort) - value(b, st.sort)) || byName(a, b);
+        if (st.col === "nume") return mul * byName(a, b);
+        if (st.col === "ultima") return mul * (a.latest || "").localeCompare(b.latest || "") || byName(a, b);
+        return mul * (value(a, st.col) - value(b, st.col)) || byName(a, b);
       });
-      replaceQuery("oficiali", {
-        ...sharedParams(F), q: st.q, defalcare: st.def === "rol" ? "rol" : "",
-        sort: st.sort === "total" ? "" : st.sort, dir: st.dir || "",
-      });
-      const p = PRESET[F.lig];
-      document.title = `Oficiali · ${p.label}${F.rol ? ` · ${GROUP_LABEL[F.rol]}` : ""} — Transparență arbitri`;
-
-      const counts = {};
-      for (const pr of PRESETS) counts[pr.key] = rowsFor(pr.key).length;
-      const active = [];
-      if (F.lig !== LIST_DEFAULT_LIG) active.push([p.label, () => { F.lig = LIST_DEFAULT_LIG; update(); }, "lig"]);
-      if (F.rol) active.push([GROUP_LABEL[F.rol], () => { F.rol = ""; update(); }, "rol"]);
-      if (F.judet) active.push([F.judet, () => { F.judet = ""; update(); }, "judet"]);
-      rebuild(bar, () => [
-        leagueChips(F.lig, (k) => { F.lig = k; st.limit = 150; update(); }, counts),
-        moreFilters(st, (F.rol ? 1 : 0) + (F.judet ? 1 : 0),
-          selectField("Rol", "rol", F.rol, roleOptions, (v) => { F.rol = v; st.limit = 150; update(); }),
-          selectField("Județ (CJA)", "judet", F.judet, countyOptions, (v) => { F.judet = v; st.limit = 150; update(); }),
-          segmented("Coloane", "def", st.def, [["categorie", "Pe ligă"], ["rol", "Pe rol"]], (v) => { st.def = v; update(); })),
-        activeChips(active, () => { F.lig = LIST_DEFAULT_LIG; F.rol = ""; F.judet = ""; update(); }),
-      ]);
-
-      summary.textContent = `${fmt(rows.length)} oficiali · ${p.label}${F.rol ? ` · ${GROUP_LABEL[F.rol]}` : ""}${F.judet ? ` · ${F.judet}` : ""}`;
-      if (!rows.length) {
-        results.replaceChildren(h("p", { class: "muted empty" }, "Niciun oficial nu corespunde filtrelor."));
-        return;
-      }
-      const shown = rows.slice(0, st.limit);
       const thead = h("thead", {}, h("tr", {}, cols.map((c) => {
         const isNum = c.key !== "nume" && c.key !== null;
         return h("th", {
           scope: "col", class: [isNum ? "num" : "", c.opt ? "opt" : ""].filter(Boolean).join(" ") || null, title: c.title || null,
-          "aria-sort": c.key && c.key === st.sort ? (dir === "asc" ? "ascending" : "descending") : null,
+          "aria-sort": c.key && c.key === st.col ? (dir === "asc" ? "ascending" : "descending") : null,
         }, c.key ? h("button", {
           type: "button", class: "sort", "data-focus": `sort:${c.key}`,
           onclick: () => {
-            if (st.sort === c.key) st.dir = dir === "asc" ? "desc" : "asc";
-            else { st.sort = c.key; st.dir = null; }
+            if (st.col === c.key) st.dir = dir === "asc" ? "desc" : "asc";
+            else { st.col = c.key; st.dir = null; }
             update();
           },
-        }, c.label, c.key === st.sort ? h("span", { "aria-hidden": "true" }, dir === "asc" ? " ↑" : " ↓") : null) : c.label);
+        }, c.label, c.key === st.col ? h("span", { "aria-hidden": "true" }, dir === "asc" ? " ↑" : " ↓") : null) : c.label);
       })));
-      const tbody = h("tbody", {}, shown.map((r) => {
+      const tbody = h("tbody", {}, rows.slice(0, st.limit).map((r) => {
         const href = officialHref(r.o);
         return h("tr", { class: "clickable", onclick: (e) => { if (!e.target.closest("a")) location.hash = href; } },
           cols.map((c) => {
             if (c.key === "nume") {
-              const nd = nextDelegation(r.o);
+              const nd = r.next;
               return h("td", {}, h("a", { href }, r.o.name),
                 nd ? h("span", { class: "badge ok pill-next", title: `${roleLabel(nd.role)} · ${nd.m.home.name} – ${nd.m.away.name}` }, `delegat ${dfDM.format(parseDay(nd.m.day))}`) : null,
                 h("div", { class: "mobile-only muted small" }, officialCounty(r.o) || ""));
@@ -1363,19 +1782,93 @@
             return h("td", { class: [c.key === "total" ? "num strong" : "num", c.opt ? "opt" : ""].join(" ") }, v ? fmt(v) : "·");
           }));
       }));
-      rebuild(results, () => [
+      return [
         h("div", { class: "table-wrap" }, h("table", { class: "data officials" }, thead, tbody)),
-        rows.length > shown.length ? h("button", {
-          type: "button", class: "btn more", "data-focus": "more", onclick: () => { st.limit += 150; update(); },
-        }, `Arată încă ${fmt(Math.min(150, rows.length - shown.length))} (din ${fmt(rows.length)})`) : null,
         h("p", { class: "muted small note-bottom" }, "„Seniori” = Liga 1 + Liga 2 + Liga 3 + Cupa României. La juniorii cu doi arbitri, „Arbitru 1” e numărat ca arbitru central."),
+      ];
+    }
+
+    function update() {
+      setShared(F);
+      if (F.rol && (st.sort === "central" || st.sort === "asistent")) st.sort = "activ";
+      const all = rowsFor(F.lig);
+      const rows = st.activ ? all.filter(ACT_TEST[st.activ]) : all;
+      const p = PRESET[F.lig];
+      document.title = `Oficiali · ${p.label}${F.rol ? ` · ${GROUP_LABEL[F.rol]}` : ""} — Transparență arbitri`;
+
+      // „Foarte activ” = primii 10% din listă după delegările din ultimele 30 de zile (cel puțin 3).
+      const recents = all.map((r) => r.recent).filter(Boolean).sort((a, b) => a - b);
+      const hot = recents.length ? Math.max(3, recents[Math.min(recents.length - 1, Math.floor(recents.length * 0.9))]) : Infinity;
+      const actCount = { "": all.length, sapt: all.filter(ACT_TEST.sapt).length, 30: all.filter(ACT_TEST[30]).length, nou: all.filter(isNew).length };
+      put(overview, h("div", { class: "stats stats-wrap" }, ACTIVITY.map(([k, label, ic]) => statTile({
+        ic, label, value: actCount[k], pressed: st.activ === k,
+        sub: k ? `${pf.format(all.length ? actCount[k] / all.length : 0)} din listă` : `${p.label}${F.judet ? ` · ${F.judet}` : ""}`,
+        title: k ? "Arată doar acești oficiali" : "Arată toți oficialii",
+        onClick: () => { st.activ = st.activ === k ? "" : k; st.limit = OFF_PAGE; update(); },
+      }))));
+
+      const counts = {};
+      for (const pr of PRESETS) counts[pr.key] = (st.activ ? rowsFor(pr.key).filter(ACT_TEST[st.activ]) : rowsFor(pr.key)).length;
+      const roleSel = () => selectField("Rol", "rol", F.rol, roleOptions, (v) => { F.rol = v; st.limit = OFF_PAGE; update(); });
+      const countySel = () => selectField("Județ (CJA)", "judet", F.judet, countyOptions, (v) => { F.judet = v; st.limit = OFF_PAGE; update(); });
+      if (phone) {
+        filtersLabel.textContent = `Filtre${(F.rol ? 1 : 0) + (F.judet ? 1 : 0) ? ` (${(F.rol ? 1 : 0) + (F.judet ? 1 : 0)})` : ""}`;
+        rebuild(drawer.body, () => [countySel(), roleSel()]);
+        drawerGo.textContent = `Arată ${fmt(rows.length)} oficiali`;
+      } else rebuild(toolFields, () => [asTool(countySel(), "pin"), asTool(roleSel(), "whistle")]);
+      rebuild(leagueRow, () => leagueChips(F.lig, (k) => { F.lig = k; st.limit = OFF_PAGE; update(); }, counts));
+
+      const active = [];
+      if (st.q.trim()) active.push([`Caută: „${st.q.trim()}”`, () => { st.q = ""; search.value = ""; update(); }, "q"]);
+      if (st.activ) active.push([ACTIVITY.find(([k]) => k === st.activ)[1], () => { st.activ = ""; update(); }, "activ"]);
+      if (F.judet) active.push([F.judet, () => { F.judet = ""; update(); }, "judet"]);
+      if (F.rol) active.push([GROUP_LABEL[F.rol], () => { F.rol = ""; update(); }, "rol"]);
+      if (F.lig !== LIST_DEFAULT_LIG) active.push([p.label, () => { F.lig = LIST_DEFAULT_LIG; update(); }, "lig"]);
+      rebuild(activeBox, () => activeChips(active, resetFilters));
+
+      rebuild(resultsHead, () => [
+        h("h2", { class: "results-title" }, `${fmt(rows.length)} oficiali`,
+          h("span", { class: "results-count", "aria-live": "polite" }, [p.label, F.rol ? GROUP_LABEL[F.rol] : null, F.judet].filter(Boolean).join(" · "))),
+        viewSwitch("vedere", st.vedere, OFF_VIEWS, (v) => { st.vedere = v; setPref("oficialiVedere", v); update(); }),
       ]);
+      rebuild(controls, () => (st.vedere === "tabel"
+        ? segmented("Coloane", "def", st.def, [["categorie", "Pe ligă"], ["rol", "Pe rol"]], (v) => { st.def = v; update(); })
+        : h("div", { class: "chips sorts", role: "group", "aria-label": "Sortează după" },
+          OFF_SORTS.filter(([k]) => !F.rol || (k !== "central" && k !== "asistent")).map(([k, label]) => h("button", {
+            type: "button", class: "chip", "data-focus": `sort:${k}`, "aria-pressed": String(st.sort === k), onclick: () => { st.sort = k; update(); },
+          }, label)))));
+
+      const more = (n) => (n > st.limit ? h("button", {
+        type: "button", class: "btn more", "data-focus": "more", onclick: () => { st.limit += OFF_PAGE; update(); },
+      }, `Arată încă ${fmt(Math.min(OFF_PAGE, n - st.limit))} (din ${fmt(n)})`) : null);
+      if (!rows.length) results.replaceChildren(h("p", { class: "muted empty" }, "Niciun oficial nu corespunde filtrelor."));
+      else if (st.vedere === "tabel") rebuild(results, () => [tableView(rows), more(rows.length)]);
+      else {
+        rows.sort(SORT_FN[st.sort]);
+        const shown = rows.slice(0, st.limit);
+        rebuild(results, () => [
+          st.vedere === "carduri"
+            ? h("div", { class: "ocards" }, shown.map((r) => ocard(r, hot)))
+            : [h("div", { class: "olist-head", "aria-hidden": "true" }, h("span"), h("span", {}, "Oficial"), h("span", {}, "Delegări"),
+              h("span", { class: "h-roles" }, "Roluri"), h("span", {}, `Ultimele ${SPARK_WEEKS} săpt.`), h("span", {}, "Ultima delegare"), h("span")),
+            h("ul", { class: "olist" }, shown.map((r) => orow(r, hot)))],
+          more(rows.length),
+          h("p", { class: "muted small note-bottom" }, `Activitatea se socotește pentru filtrele alese. „Foarte activ”: primii 10% din listă după delegările din ultimele ${ACTIVE_DAYS} de zile. „Inactiv”: nicio delegare în ultimele ${IDLE_DAYS} de zile și nicio delegare viitoare publicată. Apasă pe un rând pentru previzualizare.`),
+        ]);
+      }
+
+      replaceQuery("oficiali", {
+        ...sharedParams(F), q: st.q.trim(), activ: st.activ, sort: st.sort === "activ" ? "" : st.sort,
+        vedere: st.vedere === savedView ? "" : st.vedere,
+        col: st.vedere === "tabel" && st.col !== "total" ? st.col : "", dir: st.vedere === "tabel" ? st.dir || "" : "",
+        defalcare: st.vedere === "tabel" && st.def === "rol" ? "rol" : "",
+      });
     }
 
     update();
-    return h("div", {},
-      pageHead("Oficiali", "Arbitri, asistenți, observatori și delegați de joc, cu numărul de meciuri pe ligă și rol."),
-      h("div", { class: "searchline" }, search), bar, summary, results);
+    return h("div", { class: "off-page" },
+      pageHead("Oficiali", "Arbitri, asistenți, observatori și delegați de joc: cine e activ, unde și pe ce rol."),
+      overview, qbar, activeBox, resultsHead, controls, results, phone ? drawer.el : null, peek.el);
   }
 
   // ================= Profil oficial =================
