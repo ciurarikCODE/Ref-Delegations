@@ -1,0 +1,2666 @@
+[
+  {
+    "stageId": "180ae287-01db-4cd8-953f-8b62dfda1f21",
+    "competitionId": "e8908fa0-a720-4aec-aca7-1f1fba90709a",
+    "name": "Play off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "11d5db76-8eb3-4fd9-b8d5-e584cc9d9ee1",
+    "competitionId": "e8908fa0-a720-4aec-aca7-1f1fba90709a",
+    "name": "PLAY OUT",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b9abccc2-2e6f-4ab9-b7cf-63dd243e3ec2",
+    "competitionId": "4cc1d8c3-882e-415f-9112-3ab0ac15cbd9",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "466771d4-87f1-4893-b4dd-4811eed02269",
+    "competitionId": "ce518cf0-ec5b-4829-be2f-3650a138b035",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "1966a30c-8a54-4db0-a366-3bfe2db4b5ab",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a95425f4-241e-4baa-9501-f0e0f46190d8",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "58cd4e46-c555-4f85-b52a-c5abf48b9c37",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5cddf825-798e-4fa4-80fc-5e6e28039537",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f9503519-90b0-4e16-96be-feed87ed0735",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3b8323cc-8dd4-4dde-b817-529760e507c0",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3c254429-7ff6-4126-bed6-01173b6212d4",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Faza: Liga Elitelor U17 Feminin- Finala Mare",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7af87f92-b73e-4355-ada4-0e423e757966",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": "Liga Elitelor U15 Feminin- Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "332e0c6f-ff59-4c3b-a90e-896013524474",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Faza Grupelor",
+    "isCurrent": true
+  },
+  {
+    "stageId": "094ed55f-7f56-4a8d-aacc-c925d1c07bf3",
+    "competitionId": "db90091c-0f04-40a2-9611-9abcc7078517",
+    "name": "Baraj Promovare Liga 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8616b07f-18e2-4ac6-9ab7-01f6c4f136c3",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Sferturi de finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "dd4ba63f-226a-4267-a68f-337ee1c50909",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d0b65451-61c0-435a-9b98-ff587b778aeb",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4cdaa1d6-506f-4ad5-a968-78b25b683c7b",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4390729a-01de-4f25-839c-5f2a32a88e41",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "24cfa996-1240-48ac-b652-04bffc612cad",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Faza: Liga Elitelor U17 Feminin- Finala Mică",
+    "isCurrent": false
+  },
+  {
+    "stageId": "208bf959-767e-4d03-aaf8-32185813ba92",
+    "competitionId": "51ab9781-8165-4c96-b81d-67ba1e3cb28a",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "804ced3f-0612-4412-89ea-17d6d833c152",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": "Liga Elitelor U15 Feminin- Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "cdba4fb0-691e-4f7b-b6b6-885467e9f8a5",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7fc5a9c8-7424-4601-b0ca-7e80e0b49ca9",
+    "competitionId": "25d17d16-fb7b-4740-b053-55e88504039c",
+    "name": "Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "79a69401-6c9b-4be6-838f-1abc7325f58b",
+    "competitionId": "2d054910-c34b-42dc-9e7f-7732be0920a5",
+    "name": "Finale Baraj Liga 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "dada5e29-ed5e-475f-a12c-bd69a8dbef9b",
+    "competitionId": "b12357e2-e659-4c9c-912b-28493a7f8798",
+    "name": "Turneu Final - Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "51e77c05-130e-41c6-b47d-d9fd68c2537c",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Grupele Principale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9f4e6fc4-f218-49a5-8fc4-54687c85a0fb",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5f576402-4567-4a20-a108-5a1b831fa4b6",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7e081ce1-b573-44fc-9cc5-c5d8ba672889",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "cf002e4b-3fd4-4064-ad49-b35568b927f0",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "447e723c-9703-4d5b-ac2f-9691d9db9c08",
+    "competitionId": "51ab9781-8165-4c96-b81d-67ba1e3cb28a",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2b2b96ad-4282-4a1d-a71d-7430b24c99be",
+    "competitionId": "812981c6-c4c7-482a-a661-837d09883c7c",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "318ddaf2-8f4d-4f95-9a19-f9ac14101732",
+    "competitionId": "4dba441d-e870-497d-8a63-32783fae6934",
+    "name": "Baraj Liga 2 Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "99096549-2691-4d49-a3f7-aeb6b634d9ca",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": " Liga Elitelor U15 Feminin- Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f702c20b-bc4f-4145-9482-14d31ca027e9",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Liga Elitelor U17 Feminin- Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "e287a989-c02d-42e9-adee-79f0da823fe7",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Turul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d63f492a-bd56-41be-911b-e7fc9cb90de7",
+    "competitionId": "25d17d16-fb7b-4740-b053-55e88504039c",
+    "name": "Turneu Final",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b0e3c932-fc53-4c4a-bd7c-0fb408190dec",
+    "competitionId": "c82d5d3b-4d2c-42fd-97bd-67abf4f19927",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "84c85863-5e81-46a8-91cc-472586b0749b",
+    "competitionId": "6a4bde02-92a5-4fe0-b2fb-ee3a789cafb9",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c950a608-36b2-4033-88ae-9a9ca0c9893a",
+    "competitionId": "2d054910-c34b-42dc-9e7f-7732be0920a5",
+    "name": "Semifinale Baraj Liga 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "293f9ebc-d6d5-4d32-849b-1af804fe311e",
+    "competitionId": "f7b5f1bd-1d07-4113-89dd-db4ee22bfc0a",
+    "name": "Baraj evitarea retrogradării",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1c8db7ce-4b30-4cbd-93f4-051142347e51",
+    "competitionId": "5ee6760d-481c-4b4d-9884-e291b58b1ba1",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2a94a127-3682-471f-adf3-5ab7f873fa2b",
+    "competitionId": "b2650dbe-ada3-4eaf-8a73-236051cd0faf",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9a0dfb1a-ea26-4941-b703-478893e62af6",
+    "competitionId": "db90091c-0f04-40a2-9611-9abcc7078517",
+    "name": "Baraj",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b0341be9-0d48-4511-a1cf-bbc09c4404ad",
+    "competitionId": "c5303e64-2e9a-426e-9ef4-0c6d23a3bda7",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3a0bb4c5-f592-4bd1-a02e-8b9c00f7be09",
+    "competitionId": "0efabcbb-4cc3-485c-868d-aa64180cb382",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b92bbe21-ce2c-412e-8d4f-6846fc1e0ef1",
+    "competitionId": "51cc839d-c21b-490c-846e-ad1803e2b7c6",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2d61a4e7-e584-4cbd-b69b-f2ec47f1026e",
+    "competitionId": "3ca56c3a-7921-443d-8399-6ed2d0b0a0b3",
+    "name": "Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c8f123b0-555d-4c12-8522-fdc7b514df10",
+    "competitionId": "9d485b95-65d9-464e-8263-d9bf9d7786ae",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "64a6a0d0-b05e-4efc-b451-433930a3062c",
+    "competitionId": "4ba8af4a-988d-4397-98fd-44cb4d14ee90",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2438ac02-48d5-4991-8df9-cc942aa5bb1b",
+    "competitionId": "b12357e2-e659-4c9c-912b-28493a7f8798",
+    "name": "Turneu Final-Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a4efc490-153c-4cb9-83c0-c71438948a59",
+    "competitionId": "682d77bd-4941-4ad8-b3e4-a09887de6265",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3e56d9f8-9841-426f-ac59-e3f27602ee62",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "e838b744-8bad-445d-a4b2-8cfe46211467",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Sezon Regular ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2ecb92d3-5fce-4767-bec9-9a196ad41112",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d67e877a-74e9-484d-b80f-6cf8e07a608d",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a4fc8500-0bee-41c8-8d7c-0b67957e7e45",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4184bc93-7df8-4b97-921b-50ebce219076",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "30da5c28-55e6-4a5d-bd4a-e17a45fc39ab",
+    "competitionId": "51ab9781-8165-4c96-b81d-67ba1e3cb28a",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "001f55e2-1229-4cd8-ad3b-378d9ff0595e",
+    "competitionId": "812981c6-c4c7-482a-a661-837d09883c7c",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b6e86602-7e2b-4e17-8204-6dfe09710f5a",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Faza 3: Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "93180ed8-c990-40a9-95a3-3a0262df1ec3",
+    "competitionId": "36459d63-72df-421d-8262-0405f6a9c8a9",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "eedf0a1d-827b-4fa1-bbda-b8a9fc233dc8",
+    "competitionId": "1afe68c0-28ab-4780-85f2-e6aaf29ba3bf",
+    "name": "Baraj evitare retrogradare",
+    "isCurrent": false
+  },
+  {
+    "stageId": "16a1c5a8-fd9a-4543-bbcd-a87c4b369682",
+    "competitionId": "55eeacd2-cae5-4cc5-8555-ae7beeaa383a",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "0cd117ce-6fff-4fbc-bbdc-e53a51a202db",
+    "competitionId": "cdff188d-94a6-44fb-9da3-884f061fc036",
+    "name": "Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "99cdd11a-2f1d-44da-9d7a-b472ed4f9bc7",
+    "competitionId": "fc29eea3-140f-4662-8319-791d88957a18",
+    "name": "Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9606c0b7-fbcb-4e2f-bcc8-6c91c92b7bd0",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": "Faza 2: Liga Elitelor U15 Feminin- tur suplimentar",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2cf2e1e5-1bd8-48ac-9e13-fb02d343f648",
+    "competitionId": "4dba441d-e870-497d-8a63-32783fae6934",
+    "name": "Baraj Liga 2 Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9a07f3ec-638e-4823-8109-e7dbfb57644e",
+    "competitionId": "ad043d96-ec7c-48c2-9493-f657c74eba1c",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3c11a433-a007-4e80-a36a-82480dc675fa",
+    "competitionId": "c2efaae6-711b-4108-90aa-c449fa6de5c5",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "425acc74-0c22-48d8-b44d-216a7042003b",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9ad9fbf3-a066-4003-be84-0d627bc5ad6c",
+    "competitionId": "3ae56c11-d603-45ed-b597-415ab0c7d5eb",
+    "name": "Turul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "bee38695-a680-4b0f-8117-1ea8c822b491",
+    "competitionId": "3ca56c3a-7921-443d-8399-6ed2d0b0a0b3",
+    "name": "Sferturi finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "78f10736-bec2-48b5-aa1c-b9db6caba0d8",
+    "competitionId": "b2650dbe-ada3-4eaf-8a73-236051cd0faf",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8a140946-e2d2-4cc0-bbb7-d0bc233493f5",
+    "competitionId": "5ee6760d-481c-4b4d-9884-e291b58b1ba1",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "682f94f0-338d-4780-84ac-7a0ed38b6025",
+    "competitionId": "6a4bde02-92a5-4fe0-b2fb-ee3a789cafb9",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d0983371-0163-4d6a-aecf-f73ae5957fe7",
+    "competitionId": "c5303e64-2e9a-426e-9ef4-0c6d23a3bda7",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "09d76a54-5769-41b3-a614-925b964d6d1e",
+    "competitionId": "c82d5d3b-4d2c-42fd-97bd-67abf4f19927",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "989026d0-e59e-46b8-b159-5f0d93a7bb7f",
+    "competitionId": "db90091c-0f04-40a2-9611-9abcc7078517",
+    "name": "Tur suplimentar",
+    "isCurrent": false
+  },
+  {
+    "stageId": "909db411-18aa-4902-8927-49316d076035",
+    "competitionId": "f7b5f1bd-1d07-4113-89dd-db4ee22bfc0a",
+    "name": "Play-out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "662ad2bc-020c-47e0-a310-884331c912ae",
+    "competitionId": "682d77bd-4941-4ad8-b3e4-a09887de6265",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b84d26d8-b012-46ce-b848-12134435a6fd",
+    "competitionId": "0efabcbb-4cc3-485c-868d-aa64180cb382",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "63345f53-0ec2-48b7-91cc-efaae4e5440a",
+    "competitionId": "9d485b95-65d9-464e-8263-d9bf9d7786ae",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "38086398-e6b5-4a71-871e-177c58759fa4",
+    "competitionId": "4ba8af4a-988d-4397-98fd-44cb4d14ee90",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f3019216-cf7e-43f5-a8d3-22db753c1c86",
+    "competitionId": "25d17d16-fb7b-4740-b053-55e88504039c",
+    "name": "Menţinere/ Retrogradare",
+    "isCurrent": false
+  },
+  {
+    "stageId": "30133085-4a62-4388-8085-b0a00fab1a7f",
+    "competitionId": "51cc839d-c21b-490c-846e-ad1803e2b7c6",
+    "name": "Semifinale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "competitionId": "2d054910-c34b-42dc-9e7f-7732be0920a5",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b2f6eba8-0a57-4dd4-861a-ef5caaa37045",
+    "competitionId": "19449d6e-5870-4557-acc1-5045d422e2ca",
+    "name": "Turneu Final",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b35ae577-1501-4e2f-b450-4aab095ebbf8",
+    "competitionId": "b5705d54-0c92-4f73-9839-535be6c27822",
+    "name": "Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "08a6c98d-127b-4f06-995d-607a6a48de56",
+    "competitionId": "b12357e2-e659-4c9c-912b-28493a7f8798",
+    "name": "Turneu Final - Fază Eliminatorie",
+    "isCurrent": false
+  },
+  {
+    "stageId": "053d326b-d2eb-4430-bb20-3f297e880076",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Turul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "dbb33feb-16e2-44d0-93d7-181d210aa2de",
+    "competitionId": "51ab9781-8165-4c96-b81d-67ba1e3cb28a",
+    "name": "Turul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f41fec28-753b-4b3a-9760-5a2dfa6b4f20",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Șaisprezecimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f5f67254-6213-4caa-bb79-2d8106357814",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Șaisprezecimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6c541f45-b438-462d-ba9f-d87e4a18d3a4",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Șaisprezecimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "342df66c-12ea-436b-a6ef-ff10bc2bc1db",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Șaisprezecimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7bb49c82-06f9-4be7-b31d-4d3383666b72",
+    "competitionId": "ad043d96-ec7c-48c2-9493-f657c74eba1c",
+    "name": "Semifinale Cupă",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6168e8f8-7fcd-499c-aa73-81b8c005c766",
+    "competitionId": "c2efaae6-711b-4108-90aa-c449fa6de5c5",
+    "name": "Semifinale Cupă",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2670b194-4382-4843-b715-909e053993f4",
+    "competitionId": "36459d63-72df-421d-8262-0405f6a9c8a9",
+    "name": "Semifinale Cupă",
+    "isCurrent": false
+  },
+  {
+    "stageId": "44f8a212-66c9-47ab-a46b-0bf2799ce82c",
+    "competitionId": "55eeacd2-cae5-4cc5-8555-ae7beeaa383a",
+    "name": "Semifinale Cupă",
+    "isCurrent": false
+  },
+  {
+    "stageId": "868c7b22-072b-4d51-836c-c42253309730",
+    "competitionId": "812981c6-c4c7-482a-a661-837d09883c7c",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1e20cc25-9c8a-4f95-891b-30cfc1399ae3",
+    "competitionId": "1afe68c0-28ab-4780-85f2-e6aaf29ba3bf",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "eef0574e-6c94-43e4-a873-4fecc421b095",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Faza 2- Campionatul Naţional Junioare U17",
+    "isCurrent": false
+  },
+  {
+    "stageId": "937018b2-9870-4e4b-8afa-aa42017e7c6e",
+    "competitionId": "5af245b9-7c3b-4b00-9768-19dc52520d6d",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3f3fa60b-4fe6-4a8c-9216-324c32a322be",
+    "competitionId": "4b7dafc0-1bdd-4594-bd8a-0abb19adfdeb",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1949ae74-7135-4e66-bb81-3a98ed378c5c",
+    "competitionId": "cdff188d-94a6-44fb-9da3-884f061fc036",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a6ab1250-122a-4eae-83c3-50f0462b95bb",
+    "competitionId": "fc29eea3-140f-4662-8319-791d88957a18",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "competitionId": "4dba441d-e870-497d-8a63-32783fae6934",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": "Faza 2- Campionatul Național Junioare U15 ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "996b1f02-e23f-42f6-b757-5edffce7f897",
+    "competitionId": "fc283d4b-b5e8-4223-b897-bee0aba5474e",
+    "name": "Play-out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "98e7bdcc-7ff6-4a1f-a9f4-07d72720a9f6",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a5211411-ded7-441c-85c1-4f1d62027505",
+    "competitionId": "3ae56c11-d603-45ed-b597-415ab0c7d5eb",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "db4c351e-7ebe-464d-928d-0128813d8d40",
+    "competitionId": "d9f3455c-2b87-457b-a621-61769b65cdfd",
+    "name": "Play-Out",
+    "isCurrent": true
+  },
+  {
+    "stageId": "8f822609-ed21-4972-8c38-ccdaece3cf73",
+    "competitionId": "e67e680f-de3b-46d3-a2d4-3a0ba4e6ba9a",
+    "name": "Play-Out",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7056a62e-ff21-4ab4-9c10-1c7cfb7e90be",
+    "competitionId": "2c8f730d-3ac1-4582-a24d-3360d1f17afd",
+    "name": "Play-Out",
+    "isCurrent": true
+  },
+  {
+    "stageId": "141438b2-c156-437e-9c1b-d87d7822fe1a",
+    "competitionId": "656a17af-2c41-4071-9d09-833ca60ab842",
+    "name": "Play-Out",
+    "isCurrent": true
+  },
+  {
+    "stageId": "0214449a-6249-44cd-aefa-bc8a68f226cb",
+    "competitionId": "b2650dbe-ada3-4eaf-8a73-236051cd0faf",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8ec9c187-3e50-4e1c-be18-d7a84fd622e2",
+    "competitionId": "c5303e64-2e9a-426e-9ef4-0c6d23a3bda7",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fef58b64-5906-445f-b91a-1f67de929f58",
+    "competitionId": "5ee6760d-481c-4b4d-9884-e291b58b1ba1",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "cf69f578-7733-4e9d-aa81-252c03e106b2",
+    "competitionId": "6a4bde02-92a5-4fe0-b2fb-ee3a789cafb9",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "61d6b0ab-a6b8-4059-9e51-c19ef6e8257f",
+    "competitionId": "4ba8af4a-988d-4397-98fd-44cb4d14ee90",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "cda28587-2d55-4fe8-8a33-61cb46b1fe64",
+    "competitionId": "0efabcbb-4cc3-485c-868d-aa64180cb382",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "abfb205c-f031-45d1-a80e-adc72e28456e",
+    "competitionId": "51cc839d-c21b-490c-846e-ad1803e2b7c6",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4ab3cfe8-0e75-465b-a1d9-9a3e195d6ebc",
+    "competitionId": "9d485b95-65d9-464e-8263-d9bf9d7786ae",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "48c709b0-4198-401e-8c70-ce4f59f90038",
+    "competitionId": "c82d5d3b-4d2c-42fd-97bd-67abf4f19927",
+    "name": "Sferturi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "970ea04b-fb98-42d2-9c4d-66218621a9bf",
+    "competitionId": "db90091c-0f04-40a2-9611-9abcc7078517",
+    "name": "Tur suplimentar",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fa55c910-7037-4b63-8d91-6a28f3efdb2e",
+    "competitionId": "25d17d16-fb7b-4740-b053-55e88504039c",
+    "name": "Calificare Turneu Final",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b025c572-4ab2-4fca-8b69-07eb2d2e1002",
+    "competitionId": "62b8870c-ea42-49be-a5ff-d6917aae3a50",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1601fb24-abc9-4318-979a-0cd34a7fa96c",
+    "competitionId": "e1ae8b84-29cb-4937-9373-936abfdc9c5c",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d7efdae7-aaf7-4041-8787-3a7ce039d751",
+    "competitionId": "3ca56c3a-7921-443d-8399-6ed2d0b0a0b3",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "943aca43-128a-44d3-8328-af2dc0d538c6",
+    "competitionId": "b5705d54-0c92-4f73-9839-535be6c27822",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "competitionId": "2d054910-c34b-42dc-9e7f-7732be0920a5",
+    "name": "Playoff",
+    "isCurrent": false
+  },
+  {
+    "stageId": "84eecb1b-c446-41ae-9fa9-d756c835cbb3",
+    "competitionId": "f7b5f1bd-1d07-4113-89dd-db4ee22bfc0a",
+    "name": "Play-off de promovare",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5c7a732f-dd9a-4397-b4b5-a4dcb6859a44",
+    "competitionId": "b12357e2-e659-4c9c-912b-28493a7f8798",
+    "name": "Baraj",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "competitionId": "19449d6e-5870-4557-acc1-5045d422e2ca",
+    "name": "Tur-retur suplimentar",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6174c0d6-4378-4ac9-9544-31d330a6f3dd",
+    "competitionId": "682d77bd-4941-4ad8-b3e4-a09887de6265",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2d1cd5d1-01af-417c-83c4-682c547ff09b",
+    "competitionId": "386def2d-4113-43d6-a0de-da0f9fe7276b",
+    "name": "Play-out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2c552586-34ba-4a7f-8bfa-ea6208f51a73",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6b3930c5-d854-4193-8d40-304d5b2aba59",
+    "competitionId": "7bc010a0-f63c-424a-984e-633396ee4d32",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "0153b241-188e-4f32-acf8-9a574220fe87",
+    "competitionId": "51ab9781-8165-4c96-b81d-67ba1e3cb28a",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a02390fa-2696-4535-8f77-cec8faaf45f7",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Etapa Eliminatorie 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "42332f3f-648f-4f72-b2d0-e34cf52834d8",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Etapa Eliminatorie 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a12e7228-a010-4d44-9e2f-5751f6edc78d",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Etapa Eliminatorie 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "e5c8d078-5773-4115-96c1-46b32784ad8a",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Etapa Eliminatorie 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1c0dd024-7ed6-4aeb-9ac1-b7bdc7625404",
+    "competitionId": "ad043d96-ec7c-48c2-9493-f657c74eba1c",
+    "name": "Semifinale Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "51fe5cd2-b611-4950-9fb0-5d586953e450",
+    "competitionId": "c2efaae6-711b-4108-90aa-c449fa6de5c5",
+    "name": "Semifinale Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "682b2156-ff15-494f-b886-c0f3b2addc72",
+    "competitionId": "55eeacd2-cae5-4cc5-8555-ae7beeaa383a",
+    "name": "Semifinale Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9e466b4a-7dfc-4baf-afea-2ff95e6288d4",
+    "competitionId": "36459d63-72df-421d-8262-0405f6a9c8a9",
+    "name": "Semifinale Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "717cd27c-1170-4f09-be75-f0d15f722365",
+    "competitionId": "812981c6-c4c7-482a-a661-837d09883c7c",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "67b22138-80e4-4ced-9f07-08a43991e9dc",
+    "competitionId": "54a757df-1682-498e-be40-075b9896d5c7",
+    "name": "Faza 2- Liga Elitelor U17 Feminin",
+    "isCurrent": false
+  },
+  {
+    "stageId": "243a7c67-d6b2-44a1-ae67-745ae6ef2ee0",
+    "competitionId": "5af245b9-7c3b-4b00-9768-19dc52520d6d",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f8bce955-fb32-427b-a473-aba8b8de1629",
+    "competitionId": "4b7dafc0-1bdd-4594-bd8a-0abb19adfdeb",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b2f3f199-1c6e-4297-bbdd-737513527850",
+    "competitionId": "1afe68c0-28ab-4780-85f2-e6aaf29ba3bf",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "42eb2734-c2dd-47cd-9859-d10e927c205a",
+    "competitionId": "cdff188d-94a6-44fb-9da3-884f061fc036",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "866afa19-eddb-4b91-bbe8-ba94967a829d",
+    "competitionId": "fc29eea3-140f-4662-8319-791d88957a18",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c1e9f11a-3837-4d3f-9c62-a4d1975758e8",
+    "competitionId": "4dba441d-e870-497d-8a63-32783fae6934",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f1c06204-08c8-4d01-a733-28aa9c8841a6",
+    "competitionId": "fc283d4b-b5e8-4223-b897-bee0aba5474e",
+    "name": "Play-off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4016772e-c1b7-4de6-a984-2545112b38d4",
+    "competitionId": "80ef87b7-2b96-4ee1-9951-c9dfa02dd331",
+    "name": "Faza2 test",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c269a2fb-17cd-4658-9e8f-4ece6772245e",
+    "competitionId": "0715a300-90bb-411e-a6c1-0e46023838b7",
+    "name": "Baraj SuperLiga",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f5c529c4-1ae4-4cdc-90f1-130d90f24d83",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": "Faza 2- Liga Elitelor U15 Feminin",
+    "isCurrent": false
+  },
+  {
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Faza Regională - Finale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "794e1d0f-1578-45b7-81a7-bf2fc70757e9",
+    "competitionId": "7f4609b6-967a-4e99-a0df-3693668be6a7",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1c1b2eaa-662f-4847-a264-c5e91d74bf80",
+    "competitionId": "3ae56c11-d603-45ed-b597-415ab0c7d5eb",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "33f8263a-843e-46e8-9467-b49c0982c2dd",
+    "competitionId": "ca0e80e5-c378-46a8-8ccc-3cce794ac050",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a5d0cba6-a0f0-4c55-9780-efd20f777e64",
+    "competitionId": "b9694c86-c9c3-4999-b844-af39be2ef026",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "706d37b1-88f7-4962-ae72-1b724a5ed7ce",
+    "competitionId": "44185309-c1a1-4503-8d9e-47b9ed3b3d4c",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f91a78f6-9c21-4f6a-a4e6-dd8f5488b813",
+    "competitionId": "d9f3455c-2b87-457b-a621-61769b65cdfd",
+    "name": "Play-Off",
+    "isCurrent": true
+  },
+  {
+    "stageId": "be03824b-9ef7-4d94-a0c4-eabdc4b1b436",
+    "competitionId": "e67e680f-de3b-46d3-a2d4-3a0ba4e6ba9a",
+    "name": "Play-Off",
+    "isCurrent": true
+  },
+  {
+    "stageId": "5859ad93-b071-4a92-aba1-1b7aa9f9013d",
+    "competitionId": "2c8f730d-3ac1-4582-a24d-3360d1f17afd",
+    "name": "Play-Off",
+    "isCurrent": true
+  },
+  {
+    "stageId": "0ca601ec-6ec2-4e4e-ba73-6216f73d6a66",
+    "competitionId": "656a17af-2c41-4071-9d09-833ca60ab842",
+    "name": "Play-Off",
+    "isCurrent": true
+  },
+  {
+    "stageId": "5aedc0e8-c06b-4f9d-8437-d895c6ce0a64",
+    "competitionId": "c82d5d3b-4d2c-42fd-97bd-67abf4f19927",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "09733f98-3845-4ef8-8379-cfdb8484a62c",
+    "competitionId": "c5303e64-2e9a-426e-9ef4-0c6d23a3bda7",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "aacc835b-0a85-4f4f-b6d9-f0c71583bc2d",
+    "competitionId": "b2650dbe-ada3-4eaf-8a73-236051cd0faf",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "competitionId": "5ee6760d-481c-4b4d-9884-e291b58b1ba1",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "competitionId": "6a4bde02-92a5-4fe0-b2fb-ee3a789cafb9",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5adb28c8-ebf6-4120-a6e7-e22c63166d99",
+    "competitionId": "682d77bd-4941-4ad8-b3e4-a09887de6265",
+    "name": "Tururi principale",
+    "isCurrent": false
+  },
+  {
+    "stageId": "97e5c5e3-6577-49e2-90bf-64be373f69bd",
+    "competitionId": "0efabcbb-4cc3-485c-868d-aa64180cb382",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fc172e40-aa51-4837-84f7-5fcc1fa1a69d",
+    "competitionId": "51cc839d-c21b-490c-846e-ad1803e2b7c6",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "35518e96-98fb-4903-b826-7bebe9b74bb3",
+    "competitionId": "9d485b95-65d9-464e-8263-d9bf9d7786ae",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c28ffbe2-eb12-4353-95e2-3296bbb094ff",
+    "competitionId": "4ba8af4a-988d-4397-98fd-44cb4d14ee90",
+    "name": "Optimi",
+    "isCurrent": false
+  },
+  {
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "competitionId": "19449d6e-5870-4557-acc1-5045d422e2ca",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4a351f1a-4334-43c6-a144-badc21712eff",
+    "competitionId": "f483f540-299b-49c9-bc13-190c58d3fa06",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "competitionId": "2d054910-c34b-42dc-9e7f-7732be0920a5",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b5791b04-e761-4a83-b418-019b680b3caa",
+    "competitionId": "f7b5f1bd-1d07-4113-89dd-db4ee22bfc0a",
+    "name": "Sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "competitionId": "b12357e2-e659-4c9c-912b-28493a7f8798",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "05839501-56f8-408d-be15-d4426d64ea42",
+    "competitionId": "62b8870c-ea42-49be-a5ff-d6917aae3a50",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "42824fe4-2492-4852-b577-99179266e64c",
+    "competitionId": "e1ae8b84-29cb-4937-9373-936abfdc9c5c",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "80c98c0e-a183-4ec0-a583-262205a14c6d",
+    "competitionId": "3ca56c3a-7921-443d-8399-6ed2d0b0a0b3",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f53c05c9-c652-4a21-b20b-9034fc39cedb",
+    "competitionId": "b5705d54-0c92-4f73-9839-535be6c27822",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "competitionId": "638363c8-f82d-4776-b0f7-d573d0a36ebb",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5b9bbfc6-1a89-471b-bf9f-9ca3b7af749a",
+    "competitionId": "db90091c-0f04-40a2-9611-9abcc7078517",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "469b1efc-56e2-4904-a96c-f585c0900d9c",
+    "competitionId": "d0b9ab70-ba65-404a-9946-fc8dd8041ee8",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7eed4133-4c23-4aa9-b40e-9a24f5139c10",
+    "competitionId": "46517c41-a875-4a5f-bfb2-2d477e90dfaf",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "competitionId": "6b675121-04ef-4fe8-99ac-f949559f3200",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "competitionId": "3d5a7864-d699-4e8e-94e7-cf1d1681e850",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "competitionId": "5d1578b1-0f6e-442f-b007-20b761236b98",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "competitionId": "65f4f51a-9e63-4811-a3f7-6270291550b9",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4a710c45-a74e-4fa3-8ad2-54f7cc64243c",
+    "competitionId": "a7c9964a-5a0b-4db5-abec-4a931a446308",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "79bcd1ec-6737-41ae-bde1-619e8ba04f23",
+    "competitionId": "5e21bab4-39e5-4232-b315-7017bdc5ffad",
+    "name": "Finală",
+    "isCurrent": false
+  },
+  {
+    "stageId": "44b0bd45-1ff3-4c4a-99e1-c9472a8a9225",
+    "competitionId": "6681ea2f-a894-4728-a1f6-288e535d4313",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "07f2aac4-76f7-45fd-869a-8032fda1fe82",
+    "competitionId": "25d17d16-fb7b-4740-b053-55e88504039c",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4b3f45b2-6ae8-41a7-8a0c-7833c3cdb2a4",
+    "competitionId": "386def2d-4113-43d6-a0de-da0f9fe7276b",
+    "name": "Play-off ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2c052f49-0cd6-4edc-9d03-f66bdef4581a",
+    "competitionId": "16907990-d07f-4e32-9a2b-ef24daa019f2",
+    "name": "SuperCupa",
+    "isCurrent": false
+  },
+  {
+    "stageId": "e76bd8c8-ea76-416c-a546-129ef47efca8",
+    "competitionId": "51ab9781-8165-4c96-b81d-67ba1e3cb28a",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "de399455-b25f-4d48-ab4a-d78e4f0fa65f",
+    "competitionId": "dd5a641a-62ac-40a8-926e-108c380996ad",
+    "name": "Etapa Eliminatorie 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "0b3a40ea-92d2-4f94-8eaa-87e31ab1c73c",
+    "competitionId": "193931da-3158-457b-930c-d81b128fcde8",
+    "name": "Etapa Eliminatorie 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "56097f52-50ac-458b-9fab-958dd936303d",
+    "competitionId": "3cbb7172-45a7-4c7f-85bd-284bec93f1f2",
+    "name": "Etapa Eliminatorie 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f946b19a-72fd-46a2-865f-b32c1c63fa2f",
+    "competitionId": "a2c074e9-abd1-4cae-be03-35ffad051ab9",
+    "name": "Etapa Eliminatorie 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5bbfa065-91c7-419c-aa16-bba13feb7728",
+    "competitionId": "cdff188d-94a6-44fb-9da3-884f061fc036",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "28aa10d1-fc84-496a-bf87-a78d0a865225",
+    "competitionId": "fc29eea3-140f-4662-8319-791d88957a18",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "0032970f-d229-464a-8759-9b47c6ac980b",
+    "competitionId": "5af245b9-7c3b-4b00-9768-19dc52520d6d",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c4c4cda7-7c71-46e6-acac-f014a020a76f",
+    "competitionId": "4b7dafc0-1bdd-4594-bd8a-0abb19adfdeb",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "competitionId": "b76d2b66-400e-4450-bafe-f3fa7df4b9f3",
+    "name": "Sezon Regular ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "29aef6e1-f874-476e-9b74-1992e7bb828c",
+    "competitionId": "fc283d4b-b5e8-4223-b897-bee0aba5474e",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1856d7c6-091e-421d-83bd-1006423c453e",
+    "competitionId": "812981c6-c4c7-482a-a661-837d09883c7c",
+    "name": "Sezon Regular ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "155747a9-ef14-4e85-a38b-5be8698c4220",
+    "competitionId": "55eeacd2-cae5-4cc5-8555-ae7beeaa383a",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b9e8b29b-35dc-421b-bb39-3b423c0950dc",
+    "competitionId": "36459d63-72df-421d-8262-0405f6a9c8a9",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "competitionId": "ad043d96-ec7c-48c2-9493-f657c74eba1c",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "competitionId": "c2efaae6-711b-4108-90aa-c449fa6de5c5",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "44c5b26c-c8fa-4ffc-bce6-131388888cb9",
+    "competitionId": "1afe68c0-28ab-4780-85f2-e6aaf29ba3bf",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "competitionId": "4dba441d-e870-497d-8a63-32783fae6934",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a3c39cbb-7d7e-4d1c-ae78-c51cc4884953",
+    "competitionId": "80ef87b7-2b96-4ee1-9951-c9dfa02dd331",
+    "name": "Faza 1 test",
+    "isCurrent": false
+  },
+  {
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "competitionId": "98c45760-abe4-4056-9405-4d0fde389691",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c8bb9310-420f-4de5-8f32-41c1c551742f",
+    "competitionId": "b0c6063e-831d-4dab-a254-397506a2f69e",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2c04daf6-53aa-4314-8c46-0a81003f01f1",
+    "competitionId": "61d156e0-9e8c-4a52-9844-a86d31d570a6",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "competitionId": "8e3bb28a-d3ec-44fb-8e63-bda7eaf8e67a",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "competitionId": "3671d8ee-565e-465a-bb2b-9d8a95ee98dc",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "competitionId": "c7e2b209-e7a0-48ab-88d0-0a8ff6acc9d9",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "competitionId": "a0e2c41d-8dfe-4411-8fbf-ca9e2ca58832",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fbda1f79-247d-451d-ab4e-ee86cb9f8f09",
+    "competitionId": "187a2964-3040-44c9-b557-388426d9997e",
+    "name": "Faza de test 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "aead0ce9-6af6-4091-b92f-161c14f7d153",
+    "competitionId": "82ad7274-65cf-4a85-af19-63a7a81582ac",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b1542685-ab95-4381-8394-bfba4c66a5d5",
+    "competitionId": "9d4da653-dc5f-44c0-a15d-754b815d6c0d",
+    "name": "Baraj promovare SuperScore Liga 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "578bfbd2-037c-4a50-ab73-ae8efd3aa3b2",
+    "competitionId": "bf6ef2b8-6725-4007-be89-24272cf90cc9",
+    "name": "Sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "321afa27-a8dc-42c1-9fa3-bf34807a135e",
+    "competitionId": "676167c4-7191-46c3-9765-b6ea916d97b6",
+    "name": "Faza sezon regular test",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9c1a8a5a-59ad-4158-a422-dc8449425fef",
+    "competitionId": "ec5577d7-2b99-49a7-b8dc-78c94f595e50",
+    "name": "Test sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "bbef3c0c-812d-43ce-94fc-2cf15a5064d3",
+    "competitionId": "01139fba-b3cf-4ffa-93fc-26257359ef50",
+    "name": "Sezon regular test",
+    "isCurrent": false
+  },
+  {
+    "stageId": "19785b29-de9f-490a-af29-d81aa641e22c",
+    "competitionId": "d546aa27-e649-4c73-ae92-7fd7dd34ddec",
+    "name": "Sezon regular test",
+    "isCurrent": false
+  },
+  {
+    "stageId": "41ea5673-d4b5-4835-a843-2facdae6aee6",
+    "competitionId": "cda94f09-d401-4f64-b539-67870a6b1b49",
+    "name": "Sezon Regular ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8b3d5c4b-b51b-4a63-ad2f-22cb54726e00",
+    "competitionId": "fb87155b-7086-4213-9d30-791709ca2b7b",
+    "name": "Sezon Regular ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6a6b5564-b4d3-4512-a645-c190bbfa9bc4",
+    "competitionId": "e9106a7c-3090-4519-8044-df314e88b546",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "competitionId": "a162e3a6-f253-4d5c-a4d9-c71e2553be72",
+    "name": "Faza Regională - Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b8ab7b76-22bd-45a4-a215-b8307b8628c0",
+    "competitionId": "39a753b2-be21-4290-b1cd-5e1f13105bd0",
+    "name": "Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c950c1df-a4fb-4b08-9fac-3eae640a616b",
+    "competitionId": "35ca98f0-be87-4e86-a131-eb67a89402d0",
+    "name": "faza costel",
+    "isCurrent": false
+  },
+  {
+    "stageId": "54125040-51e5-4c65-ad31-31b328deb0db",
+    "competitionId": "c0f0c9a5-22b5-4cb3-bb95-d583cdfe35bd",
+    "name": "Sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9150da14-891a-4a33-a2f9-8557ffa756e2",
+    "competitionId": "8e2f518e-ebce-40f8-8584-d8ff8ae2e095",
+    "name": "SuperCupa României",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2ca5ad3d-dec7-49fa-a5f2-bd722627fa41",
+    "competitionId": "3bb93e7b-9f97-4858-b438-675e22f4132a",
+    "name": "Sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4efdc0fa-6cb2-4850-921b-5ed8b158fbb5",
+    "competitionId": "7f4609b6-967a-4e99-a0df-3693668be6a7",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7d669a8c-dd38-4215-b97a-5e65c4b573e6",
+    "competitionId": "ca0e80e5-c378-46a8-8ccc-3cce794ac050",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "af5f00bd-cea2-4ed6-9e6e-ada7a5417a97",
+    "competitionId": "44185309-c1a1-4503-8d9e-47b9ed3b3d4c",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d18900da-4e68-45dc-a557-bafa1db73289",
+    "competitionId": "b9694c86-c9c3-4999-b844-af39be2ef026",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "96475f71-f63d-4c32-b2a1-ebfc2a102f74",
+    "competitionId": "3ae56c11-d603-45ed-b597-415ab0c7d5eb",
+    "name": "Baraj",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6095e554-5d51-48dc-8a6e-017f9c5f7e6a",
+    "competitionId": "2c8f730d-3ac1-4582-a24d-3360d1f17afd",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "687cd4e5-474b-4dd8-9ab5-737a53fc956e",
+    "competitionId": "656a17af-2c41-4071-9d09-833ca60ab842",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fd99d8d0-72af-4ea1-bed8-38e1eb6b791d",
+    "competitionId": "d9f3455c-2b87-457b-a621-61769b65cdfd",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1fd80d94-ba0c-49fc-9084-da9eaa4d7f49",
+    "competitionId": "e67e680f-de3b-46d3-a2d4-3a0ba4e6ba9a",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "competitionId": "c18f5c9f-8b8b-43dd-8632-b75abee9f522",
+    "name": "Faza 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e1fb89ed-0645-4d52-a35b-cddb98674d96",
+    "competitionId": "3c3b9040-5320-44cd-8869-9acb48a68cfa",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "cfa9ce23-dc7f-4571-b4bc-f35b4e36c238",
+    "competitionId": "3a8cc7ad-df74-498a-8628-bdaba4aa3ae1",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "8984b272-d58c-47d9-8c53-6f24c4a627ac",
+    "competitionId": "217758d0-869d-482c-a89a-936438e73105",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "competitionId": "f20327ce-69fe-4503-91c9-a3426ded2aac",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "competitionId": "856180e0-f606-4ddb-9994-dbb74d05f95d",
+    "name": "Grupe",
+    "isCurrent": true
+  },
+  {
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "competitionId": "a6860e0f-2f02-4fd4-a5f5-3153b202667f",
+    "name": "Grupe",
+    "isCurrent": true
+  },
+  {
+    "stageId": "175b14df-56c2-45c9-b9f7-598f2bacd4c1",
+    "competitionId": "94d34272-4f0c-4329-a21d-6a46e397f84f",
+    "name": "Grupe",
+    "isCurrent": true
+  },
+  {
+    "stageId": "96726c7b-68a8-4855-981e-a45c0836c27b",
+    "competitionId": "70b7a480-a41c-49b6-8a9b-79ca0ce59706",
+    "name": "Grupe",
+    "isCurrent": true
+  },
+  {
+    "stageId": "2f33ba11-f06e-4feb-9bef-d270629a1ea6",
+    "competitionId": "0d8bb884-4d5b-403c-968d-ef0d0066c40e",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "1d618df3-568b-4e10-9c02-a7b3448918ea",
+    "competitionId": "5f6ab5ec-c257-443a-bc34-d6c984175d09",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "competitionId": "73b994af-fd1a-499f-a64d-d41d3a5e7223",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "9361322d-2506-461d-a3c7-3adf1245c84c",
+    "competitionId": "066194ee-2294-4faf-9ed4-488c1e547ac0",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "competitionId": "39124552-c7f1-466f-a7bb-b0ae1d9110c3",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "competitionId": "7768a9cf-beb2-4a1b-8b85-28f5a913a941",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "4b68de23-88e0-4578-9a06-faa9e2442b73",
+    "competitionId": "cd89aa47-1a47-4996-bf50-e75ff2424187",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "competitionId": "8a436a4e-aa02-44f6-b9c5-e2581696187a",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "competitionId": "1e05e983-a38e-4cec-88be-003796caff54",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "competitionId": "79a8beca-e29d-428e-8bb9-3314351d9eb0",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "competitionId": "a498d114-f050-4a98-a750-5846851b92ff",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "438568ab-1b74-4a24-a45a-80c352552de2",
+    "competitionId": "45ce4d3e-2161-48ae-bb6c-35374c2f3b0b",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "competitionId": "a0018450-c5ee-484f-a194-3851572187e9",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "competitionId": "9b03ca94-0eb0-4eeb-96db-cfd089428cc9",
+    "name": "Sezon Regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "89438a1a-ddd8-4674-9767-5e6ad65354c6",
+    "competitionId": "6b9a4120-6c4c-42b2-a7f6-0ea26cfe1228",
+    "name": "Baraj SuperLiga",
+    "isCurrent": false
+  },
+  {
+    "stageId": "607a8d1a-8286-4d5e-ade5-7e0d6659f859",
+    "competitionId": "57b7438d-87a5-4f5d-9756-81fe8208c985",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f0129fbb-b0de-4dc8-9bb2-b4287f1f162e",
+    "competitionId": "14a500ca-5e60-4ccc-969c-ba519314ca2d",
+    "name": "Play-Out",
+    "isCurrent": false
+  },
+  {
+    "stageId": "09ebc1a7-52a2-446d-ac6c-88a791cb861a",
+    "competitionId": "14a500ca-5e60-4ccc-969c-ba519314ca2d",
+    "name": "Play-Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "ca344f5c-fa27-4017-9ab1-781fc9771410",
+    "competitionId": "31168610-207d-42e8-b774-3aae796f879e",
+    "name": " Sezon Regular Seria Sibiu ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a18ac872-3b56-4a92-9175-c76093b273f3",
+    "competitionId": "9343ee8a-73b6-40f7-9b1b-394ec61ab0e7",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b2ccc0fb-d8a1-4f98-9183-6bdc0d4a7388",
+    "competitionId": "31168610-207d-42e8-b774-3aae796f879e",
+    "name": "Sezon Regular Seria Medias",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f7c8f70f-1fee-48a1-9c94-5c4704b6b821",
+    "competitionId": "21600f9c-8cb9-48f0-8c7f-f88edcd01113",
+    "name": "Faza 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "db8a2eb7-157a-43ef-9e44-a82b2e8d23a1",
+    "competitionId": "14a500ca-5e60-4ccc-969c-ba519314ca2d",
+    "name": "Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3134dd36-b9cf-4e4f-b285-f1007395f407",
+    "competitionId": "da38cbe7-c2fc-4849-8fb0-afa5a443b06f",
+    "name": "Campionat Tur-Retur",
+    "isCurrent": false
+  },
+  {
+    "stageId": "cb6e3107-e2d5-452d-9bc0-c64b6c513b91",
+    "competitionId": "bc1de7cf-5ca1-4540-beda-6b9f76980359",
+    "name": "Sezon Regular Tur-Retur",
+    "isCurrent": false
+  },
+  {
+    "stageId": "881a6d17-1a7f-4c25-8e63-47fee15799bb",
+    "competitionId": "102f3892-784e-4f02-a292-2991ebc20b66",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "9b5032b3-1fa3-49b6-be50-b6ea5f5b0bb1",
+    "competitionId": "cfd8b1f8-36ae-4f3a-9f09-7ecbba5143a8",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "dfe756fd-f8d0-43ad-9edf-e8cb2fdc2d6f",
+    "competitionId": "12b9c7c3-fb45-4dcc-b6a6-e20c772d30ff",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "27cf30a8-fd59-4f70-942c-2db03beb0474",
+    "competitionId": "addb2ff5-4973-4ec9-9e23-32bd986a4a3f",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "competitionId": "73643d19-4ee6-4e53-8281-752ab9d933c1",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "24d0d577-0276-40be-8cf5-166968e466ca",
+    "competitionId": "c5a22eff-342e-4ea7-8731-0a2f78a6d218",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "479af5f5-ed01-468a-a788-cbd0f6727aea",
+    "competitionId": "f000907a-bda2-48aa-a4c5-4f37e739bc11",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "93803ef6-a110-48ed-b0da-38bdbed92959",
+    "competitionId": "caef6972-ab3f-47f7-9ae9-dd96932178bf",
+    "name": "Turneul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4e5b038a-e5db-40b7-8ea6-6a1556bc1a4e",
+    "competitionId": "12b9c7c3-fb45-4dcc-b6a6-e20c772d30ff",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "dfd7b129-0d1f-4ae2-90e9-b66a17f25812",
+    "competitionId": "addb2ff5-4973-4ec9-9e23-32bd986a4a3f",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7e81d93c-f879-46d0-8904-bcb0cdcf6293",
+    "competitionId": "102f3892-784e-4f02-a292-2991ebc20b66",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1ca94f2d-2ab3-4e0c-9e53-873482f39606",
+    "competitionId": "cfd8b1f8-36ae-4f3a-9f09-7ecbba5143a8",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "competitionId": "73643d19-4ee6-4e53-8281-752ab9d933c1",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "92d9e332-b5bb-4ae3-b32a-eb0ee957d490",
+    "competitionId": "c5a22eff-342e-4ea7-8731-0a2f78a6d218",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a82133ec-4ca0-4024-b2cf-f3ce50ba604c",
+    "competitionId": "f000907a-bda2-48aa-a4c5-4f37e739bc11",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d15d525e-b51a-4fef-8142-aaef9834b877",
+    "competitionId": "caef6972-ab3f-47f7-9ae9-dd96932178bf",
+    "name": "Turneul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "218dffd3-0db4-471e-a158-5185854b8fcb",
+    "competitionId": "12b9c7c3-fb45-4dcc-b6a6-e20c772d30ff",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3f0e6cd7-12e3-4631-b3bb-01a034b6e28b",
+    "competitionId": "addb2ff5-4973-4ec9-9e23-32bd986a4a3f",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c9ac7b78-24c6-4950-8a61-834466c102f7",
+    "competitionId": "102f3892-784e-4f02-a292-2991ebc20b66",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c313d9c3-7a5b-4a95-925c-7b43c501cda7",
+    "competitionId": "cfd8b1f8-36ae-4f3a-9f09-7ecbba5143a8",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d0b9c92b-9336-4171-90ed-0147d48b20b1",
+    "competitionId": "c5a22eff-342e-4ea7-8731-0a2f78a6d218",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "competitionId": "73643d19-4ee6-4e53-8281-752ab9d933c1",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7cc1db38-5079-4720-a904-189dd55a5636",
+    "competitionId": "f000907a-bda2-48aa-a4c5-4f37e739bc11",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "ca993684-0209-4054-a85f-4581a898042f",
+    "competitionId": "caef6972-ab3f-47f7-9ae9-dd96932178bf",
+    "name": "Turneu 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "dff808d6-1948-471c-94e1-814b034ab7c5",
+    "competitionId": "c5a22eff-342e-4ea7-8731-0a2f78a6d218",
+    "name": "Turneul 4",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "competitionId": "73643d19-4ee6-4e53-8281-752ab9d933c1",
+    "name": "Turneu 4",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8ebca92f-2675-4747-b885-f0a8e5cf7ca0",
+    "competitionId": "f000907a-bda2-48aa-a4c5-4f37e739bc11",
+    "name": "Turneu 4",
+    "isCurrent": false
+  },
+  {
+    "stageId": "c64772cc-265a-4a0d-8297-a8e76d4b1d94",
+    "competitionId": "caef6972-ab3f-47f7-9ae9-dd96932178bf",
+    "name": "Turneu 4",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6407a2ab-8691-484a-9388-91c12498f27e",
+    "competitionId": "12b9c7c3-fb45-4dcc-b6a6-e20c772d30ff",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "96621802-403e-4dee-a792-57f43ab6e834",
+    "competitionId": "addb2ff5-4973-4ec9-9e23-32bd986a4a3f",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "f266cb5e-b365-48ae-93c9-e06de4441b43",
+    "competitionId": "102f3892-784e-4f02-a292-2991ebc20b66",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "65c67116-5324-4d49-9836-b2c3d2ff5ad2",
+    "competitionId": "cfd8b1f8-36ae-4f3a-9f09-7ecbba5143a8",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b1ddca00-ce30-40ae-a76b-796cb772bd10",
+    "competitionId": "8ef2e5e8-a857-4c07-be8d-bf6437102839",
+    "name": "Turneul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "5eaf3298-e9cb-4fc8-9dac-c2d4102c9c47",
+    "competitionId": "c5a22eff-342e-4ea7-8731-0a2f78a6d218",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "e78d8800-a4d1-4c7a-b230-4b6b56b58968",
+    "competitionId": "f000907a-bda2-48aa-a4c5-4f37e739bc11",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "25e7d30a-ff55-409d-a893-0301c22d037f",
+    "competitionId": "caef6972-ab3f-47f7-9ae9-dd96932178bf",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "competitionId": "73643d19-4ee6-4e53-8281-752ab9d933c1",
+    "name": "Turneul 5",
+    "isCurrent": false
+  },
+  {
+    "stageId": "7a26c716-9c7d-408f-84ef-dd9eb52f86d1",
+    "competitionId": "cfd8b1f8-36ae-4f3a-9f09-7ecbba5143a8",
+    "name": "Turneul 6",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6ed55f2b-9c75-482c-9bf5-3b2a6c569cf8",
+    "competitionId": "102f3892-784e-4f02-a292-2991ebc20b66",
+    "name": "Turneul 6",
+    "isCurrent": false
+  },
+  {
+    "stageId": "27a1dfe8-eddc-4d06-8e2b-0b6c5fff182b",
+    "competitionId": "addb2ff5-4973-4ec9-9e23-32bd986a4a3f",
+    "name": "Turneul 6",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fe313053-d68c-41d1-abb7-245192566ca8",
+    "competitionId": "12b9c7c3-fb45-4dcc-b6a6-e20c772d30ff",
+    "name": "Turneul 6",
+    "isCurrent": false
+  },
+  {
+    "stageId": "e467c474-05fd-4d6d-af55-e6797ec953d1",
+    "competitionId": "8ef2e5e8-a857-4c07-be8d-bf6437102839",
+    "name": "Turneul 4",
+    "isCurrent": false
+  },
+  {
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "competitionId": "73643d19-4ee6-4e53-8281-752ab9d933c1",
+    "name": "Turneul 6",
+    "isCurrent": true
+  },
+  {
+    "stageId": "35e11e5a-470e-4a7b-bc93-5561db466638",
+    "competitionId": "c5a22eff-342e-4ea7-8731-0a2f78a6d218",
+    "name": "Turneul 6",
+    "isCurrent": true
+  },
+  {
+    "stageId": "b264d78a-bbee-44d5-8120-e2ea61bb82c8",
+    "competitionId": "f000907a-bda2-48aa-a4c5-4f37e739bc11",
+    "name": "Turneul 6",
+    "isCurrent": true
+  },
+  {
+    "stageId": "5a25a21d-5d67-4b14-9a7b-5d406ee2dd4b",
+    "competitionId": "caef6972-ab3f-47f7-9ae9-dd96932178bf",
+    "name": "Turneul 6",
+    "isCurrent": true
+  },
+  {
+    "stageId": "0d27c668-7514-4c95-82b7-4183ed772c3d",
+    "competitionId": "a430be08-163c-4571-894b-c4c5045b7de4",
+    "name": "Faza 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f01b35fa-d1c7-42a8-a132-6438dd284d01",
+    "competitionId": "69c44d7b-0bc9-4b3e-8c1e-4dd23170f697",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "dd71079e-26f7-4ae9-8178-93499bfa1392",
+    "competitionId": "8ef2e5e8-a857-4c07-be8d-bf6437102839",
+    "name": "Turneul 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "01dd7860-4466-4530-adca-e402748b159d",
+    "competitionId": "9595d6fa-3beb-40eb-9c5d-4a4d0868d93c",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "fd2f88de-ab14-4c5a-97f1-76bf54f24fb5",
+    "competitionId": "ec0b1ea1-bc61-48ff-b24a-05480d78d53d",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "ec44b53f-a8d3-4e95-872e-13e01b98dbda",
+    "competitionId": "3d57ce90-a90d-4110-9cb3-62fc56ac3901",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "3dfe17b5-3a4e-4d1e-82df-e7e1f774609a",
+    "competitionId": "d1df6790-9db8-46d0-8c1c-8e663054c5cf",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "03f837a4-77d4-4642-8f4e-0a6a957116ac",
+    "competitionId": "6a60cdce-cb2c-4464-87a5-0e07bb90be4b",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "9c22ce08-6586-48c1-ae0c-e14735ef8884",
+    "competitionId": "60ca433f-4265-4891-80ba-56f6fe9bcd7e",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "5149ece4-5d37-4594-bead-8c17f09b96a1",
+    "competitionId": "a67a0351-5c8c-4aeb-86e6-917c1e6e5114",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "2939d6d4-e44f-404f-8038-607b92c107cb",
+    "competitionId": "af7ace0b-f7bb-4b71-88f1-0fe59c4d3e77",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "b5d7b7bf-974b-4c82-a0e3-8cbe65eca7df",
+    "competitionId": "9e3ae512-a6cf-40da-bbb6-d904049f768a",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e294a8fc-0680-474b-8488-745dcd238c43",
+    "competitionId": "5326079f-1dfe-421e-837f-52c1ec197343",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "c529980a-9edf-4c84-8099-ebec999247bf",
+    "competitionId": "29ad9a4f-f481-4227-a216-39649aee6afd",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "40f5d10d-d103-46e4-9fa4-ed3443e807cf",
+    "competitionId": "a65c6732-f7fa-4d61-801c-1086839d9b78",
+    "name": "Liga 4 Juniori Consiliul Județean Sălaj",
+    "isCurrent": true
+  },
+  {
+    "stageId": "431d5c15-7143-4045-beb3-95c413b64ed9",
+    "competitionId": "94ff16c3-ecaa-471b-a71b-cd82a91b913b",
+    "name": "Liga 4 Seniori Consiliul Județean Sălaj",
+    "isCurrent": true
+  },
+  {
+    "stageId": "2695b708-1cfb-42a7-a034-c7a997e21b0a",
+    "competitionId": "a710b310-9d1e-448e-bc0d-e35995066c59",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "3538bb17-03b2-4b64-8598-f6d3427352a3",
+    "competitionId": "0bccb248-3752-47a1-8408-b60f22eb853a",
+    "name": "Liga a Prahova",
+    "isCurrent": false
+  },
+  {
+    "stageId": "ef053812-98df-4366-8618-3ffe8750f185",
+    "competitionId": "06ef999a-cd95-444d-bbdc-870addf1a1c3",
+    "name": "Liga a 4-a",
+    "isCurrent": false
+  },
+  {
+    "stageId": "b655840f-5f5b-43db-b237-a42db5a177b0",
+    "competitionId": "6384a5b6-f14d-4a43-a7d7-5d806965b01f",
+    "name": "Turul I",
+    "isCurrent": false
+  },
+  {
+    "stageId": "074e0636-fce9-46b0-988a-db9162f28147",
+    "competitionId": "ee8b8aa7-3460-4810-9a20-8becc2ad7e3f",
+    "name": "Liga a 5-a",
+    "isCurrent": true
+  },
+  {
+    "stageId": "babe8aa0-f2f9-4b76-ae5a-8234aceec967",
+    "competitionId": "29f81551-5d38-430e-8fea-9bb088687823",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "611d09fb-610a-43ce-b235-4e6716c7e43c",
+    "competitionId": "2b3231ac-131a-41ec-b06a-b1df5c0d203d",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "859ea124-842a-4bed-9054-c26a69db6de9",
+    "competitionId": "d947a773-ef2c-4cca-a9c5-c6746cff6981",
+    "name": "sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "98a82534-3bd1-47b6-8e61-3fec99396b8b",
+    "competitionId": "aa88d20b-d0f1-4586-b18f-8bdaa2607c77",
+    "name": "Liga 4 - Play Off",
+    "isCurrent": false
+  },
+  {
+    "stageId": "13903cda-6d46-499e-8ce0-985fc6e46e8e",
+    "competitionId": "34c34df8-4a91-46d8-94a6-4a12fc7bbff0",
+    "name": "Sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "6f5b2b6b-6f13-4cb5-a96b-456254fb389f",
+    "competitionId": "2540634e-b5f7-424a-8442-9615c38cd2a7",
+    "name": "Grupe",
+    "isCurrent": false
+  },
+  {
+    "stageId": "4ea467a0-6821-4185-b9c3-5fa682526b8e",
+    "competitionId": "c858fc93-1668-4032-a2d3-e2068da92358",
+    "name": "Sezon regular - toamnă",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f6428ee4-a99b-409d-8cc7-93c2cb43c2d0",
+    "competitionId": "1d5f7d3e-c192-4afb-b50d-1fd04f4ffc6c",
+    "name": "Sezon regular - toamnă",
+    "isCurrent": true
+  },
+  {
+    "stageId": "0a61b85b-46c3-4575-bafa-cdfb13c34cac",
+    "competitionId": "41803954-5206-497c-b4bc-04ff220bed25",
+    "name": "Sezon regular - toamnă",
+    "isCurrent": true
+  },
+  {
+    "stageId": "99a235fb-657e-41ab-a409-ac329c40a8f5",
+    "competitionId": "8eb26165-5b9c-4f2d-bc11-0dc6f3782f80",
+    "name": "Sezon regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "10108160-b446-41ee-be9f-e6cd7d111b70",
+    "competitionId": "90fcfeac-cadf-4059-9321-b5e165a72ef0",
+    "name": "Sezon regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f4bd11df-6b7d-45b6-a945-f1918b79d9ef",
+    "competitionId": "221f0021-2d61-401b-be26-9661cc59a4b2",
+    "name": "Sezon regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "b5769c28-d066-4a8b-86b6-f8e5e87a6ae5",
+    "competitionId": "36f52eaa-7c17-4d32-a367-be380a55f92b",
+    "name": "Faza 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "fb0e5dbf-c4b9-44e6-94ec-72a20143dccf",
+    "competitionId": "75cddbef-1e7c-4c17-a7a8-522a94bb4c5e",
+    "name": "Sezon regular ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "b30c0fca-ca9d-4239-921a-44e51258a450",
+    "competitionId": "24f59c36-227d-4f22-b57f-f35ed2a8e78d",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "964ca878-c871-4e13-9d0c-da9f072f17e9",
+    "competitionId": "1c112e08-199d-446f-b4a6-9e444b807095",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "60ff4ed1-d67f-472f-a1ea-6cb83c3294dd",
+    "competitionId": "16f5adeb-210b-4464-b080-9686c377f970",
+    "name": "Campionat",
+    "isCurrent": true
+  },
+  {
+    "stageId": "279bd92c-4cc5-4142-9a80-b3778c14ae99",
+    "competitionId": "317cdc01-810d-4a2f-8666-8d9ee1ac9e1d",
+    "name": "Turneu",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f4538640-f158-4606-927b-b29d48706c14",
+    "competitionId": "740af799-760f-4666-b293-15e0f64675dd",
+    "name": "Turneu",
+    "isCurrent": true
+  },
+  {
+    "stageId": "4c519e86-d2fc-4bd5-8bf6-2bbbbca6173e",
+    "competitionId": "c4d09e33-2bc5-4afb-ac3f-390622910fe0",
+    "name": "Turneu",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7f31b014-6a86-4e70-82e3-9f55c5423398",
+    "competitionId": "75e98192-bd09-4978-9bdc-be389dd24fb9",
+    "name": "Campionat",
+    "isCurrent": true
+  },
+  {
+    "stageId": "cadd17f7-b0b9-446e-bdc2-45f89cc03d0e",
+    "competitionId": "54d58757-d811-4644-b3cd-ac0af3ea7af9",
+    "name": "Turneu ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "bbd3d1b1-4a0b-4330-a0f0-f4e004072bc6",
+    "competitionId": "84274482-69f0-40ce-b64c-20cee213f564",
+    "name": "Turneu",
+    "isCurrent": true
+  },
+  {
+    "stageId": "d6ecbaeb-1a51-485f-93a3-b83cc2c46b0c",
+    "competitionId": "d919ff87-4d30-4705-9dc7-920b08457a09",
+    "name": "Turneu",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7ab4ac4a-d8ff-4d9f-9b6f-b208059b0a3a",
+    "competitionId": "aa88d20b-d0f1-4586-b18f-8bdaa2607c77",
+    "name": "Sezon regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "2b1835f6-2208-4986-96c3-5f00e944b205",
+    "competitionId": "1b17ad66-8917-42e8-a1bd-f4fd794a5833",
+    "name": "Liga 4 - Galați",
+    "isCurrent": true
+  },
+  {
+    "stageId": "57b167f6-ccaf-4cf3-a283-8b406518d446",
+    "competitionId": "1b17ad66-8917-42e8-a1bd-f4fd794a5833",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "9919466b-ba96-48a1-9428-4161c5adea8b",
+    "competitionId": "a31fd329-e0b5-4fc4-bfd6-dd841d48c253",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e81df224-53f7-4757-b8b3-55d4e378fd45",
+    "competitionId": "028107cd-5835-4117-b9bd-5dc1be78f99e",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "74af869b-9ebf-4f2d-aa20-b5e7f2f353b2",
+    "competitionId": "028107cd-5835-4117-b9bd-5dc1be78f99e",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "c7e71b96-90e2-4ed9-9b5f-d0d87f8153e2",
+    "competitionId": "b20ec616-544d-4f97-8e14-f7a9047e61f6",
+    "name": "Liga 4 ",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f2662223-17d9-47d6-bcf3-c9d14d610652",
+    "competitionId": "34c34259-4c49-4f09-8b96-718c5b309dac",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "4adad2f3-d10f-424e-9a5a-3e7bfde884e4",
+    "competitionId": "afd1151f-2533-4c0e-8cc0-cdc74410a3ae",
+    "name": "Turul 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "fb77664e-3b45-460a-b7e2-0d1c63394384",
+    "competitionId": "306bae04-ce3e-4ceb-95b1-7a7ca8f79fb1",
+    "name": "Turul 3",
+    "isCurrent": true
+  },
+  {
+    "stageId": "50490ec2-f3b0-4276-a8a1-09c5411f9ad7",
+    "competitionId": "a85b089b-1c30-4f08-a311-df7f48094fc6",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "42f8914f-108a-427f-9ad0-569756eb07e6",
+    "competitionId": "1d7d2451-d3c0-439a-8071-387f32512444",
+    "name": "Turul 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "130765c7-0a28-41d8-a8fb-1837a297ffe6",
+    "competitionId": "afd1151f-2533-4c0e-8cc0-cdc74410a3ae",
+    "name": "Turul 2",
+    "isCurrent": true
+  },
+  {
+    "stageId": "79a501ad-75a8-4706-9591-e4a89df88931",
+    "competitionId": "306bae04-ce3e-4ceb-95b1-7a7ca8f79fb1",
+    "name": "Turul 2",
+    "isCurrent": true
+  },
+  {
+    "stageId": "af750a73-0864-4001-9b27-fe1823d99442",
+    "competitionId": "306bae04-ce3e-4ceb-95b1-7a7ca8f79fb1",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "1ca6c571-705c-4c5c-a1db-a052eee6358a",
+    "competitionId": "a85b089b-1c30-4f08-a311-df7f48094fc6",
+    "name": "Turul 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "d561154d-a3c9-471e-9ebb-dec9d39d6f1d",
+    "competitionId": "afd1151f-2533-4c0e-8cc0-cdc74410a3ae",
+    "name": "Turul 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "0d8279d1-6a98-427e-b0da-bfe4de5a69c7",
+    "competitionId": "fccdca74-3205-401e-8dbb-0f70b614c7f5",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "9e1ced6a-d9c9-4f6b-aa01-92b5fccd0e93",
+    "competitionId": "413dc540-1405-4daa-88ae-9b26e6278da7",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "ffbbfb2e-02bd-4524-9faf-04a9d799bbfd",
+    "competitionId": "9f248148-58f4-4e84-bde9-5ba133d533c6",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "2c893388-3935-48bf-9ef9-717c21cc8ac0",
+    "competitionId": "f6f8e52c-94f9-43ac-99b0-bf6ad850c8a4",
+    "name": "TEST DELETE",
+    "isCurrent": true
+  },
+  {
+    "stageId": "35bbfefc-5544-406e-aeb6-023d3708272c",
+    "competitionId": "346877ea-ec37-4410-9e5d-026a5c243136",
+    "name": "Cupa Romaniei Faza Finala",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d207338c-6428-4adb-9840-cce15d5b3350",
+    "competitionId": "f293ae88-c672-4b0d-8912-701b0d62c8ef",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "29d8428f-d51c-4abf-95d7-60e7a121a90b",
+    "competitionId": "2f0f64c3-d716-4215-83ad-6ae99235c516",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "13873219-05c0-4990-a0a1-ae4744c5a565",
+    "competitionId": "1d7d2451-d3c0-439a-8071-387f32512444",
+    "name": "Turul 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "91e0e1f8-a2d1-4ea3-8c45-23f962fc4780",
+    "competitionId": "7802997a-e1b3-493a-a051-cbe6401f3ba2",
+    "name": "Turul 1",
+    "isCurrent": true
+  },
+  {
+    "stageId": "0b9c8a7f-c827-478c-b865-ffb2edf0c6dd",
+    "competitionId": "e2cd034b-df01-4ce9-82c8-db818d37c206",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "342ce462-28d2-42cb-b88f-4c66c2a26a05",
+    "competitionId": "e23bb272-e77b-434f-8ef8-5ebab53443b3",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "51d9053b-e552-4b8b-9530-575519e1dd03",
+    "competitionId": "894b221b-4993-4be5-9c3f-8b0e7e70f870",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "14107faa-f7bd-425b-bdff-03b6afc23287",
+    "competitionId": "bdf08829-76c0-45b7-9077-07877b01e91b",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "30af1824-f43e-4d5f-a096-a846d248a78f",
+    "competitionId": "2e9af799-f0b9-4806-adb6-65d5146d67bd",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "96b3766a-afb7-4c35-9fc4-2df1127ff3f3",
+    "competitionId": "0361b70f-28cd-4f15-80a5-248298801cb7",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "d5174454-1751-47cd-a999-7a797e201daa",
+    "competitionId": "a419c7e1-04f2-4402-b501-f6740de3e17f",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e5e9e836-2786-4053-b33f-d6e989091027",
+    "competitionId": "d2baa63a-e2ad-4848-81ad-666ffddfd520",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "9afca0a9-c95a-44ee-a70c-a6449d32969e",
+    "competitionId": "76271ae2-e232-466a-aeda-5571e1189f63",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "4e4e4eed-ebc1-490b-893a-cab0d64f5838",
+    "competitionId": "1ad57bdc-cf38-4684-9554-d6ff11ad1849",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "64d2ee7f-4b1f-4e6f-9322-70e38ff502cd",
+    "competitionId": "01e49c34-6b57-4fee-9932-2280932f51df",
+    "name": "Cupa României - faza județeană TUR I ",
+    "isCurrent": false
+  },
+  {
+    "stageId": "232d861a-c797-4fe0-8aeb-b2db5fc05bd8",
+    "competitionId": "ff155c98-a589-41d8-8de3-1432bd511d1d",
+    "name": "Campionat Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7eb7b306-8beb-4f3e-b36f-2e80fe1443b5",
+    "competitionId": "fcfd0c85-d6c1-4d30-8ee6-f20c585a05ce",
+    "name": "Sistem regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "a909a6de-32cf-43b8-b102-abc33c1742c4",
+    "competitionId": "874a57e8-af1c-4f0c-850a-1c53638053c3",
+    "name": "Liga 4",
+    "isCurrent": true
+  },
+  {
+    "stageId": "c53f9bf6-8811-4e31-aa4d-2f72918fa867",
+    "competitionId": "bd3e11dd-8405-4c43-a9ce-6317cccf54e8",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "ba5072ad-ef85-4e0d-8b66-2d5b1f246d53",
+    "competitionId": "0d308668-52bf-4378-806c-7b95e7a106c5",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "1ed38fd6-eae7-4ca3-b573-d04bee7e5f89",
+    "competitionId": "f72f6f50-ee4c-4723-a764-a30cb676dbee",
+    "name": "LIGA  IV",
+    "isCurrent": true
+  },
+  {
+    "stageId": "6f35d991-e1b6-4853-8940-87c83380a360",
+    "competitionId": "f72f6f50-ee4c-4723-a764-a30cb676dbee",
+    "name": "Liga 4",
+    "isCurrent": true
+  },
+  {
+    "stageId": "1913438c-f7a6-4c95-bd65-57ae64b4d93c",
+    "competitionId": "750d0a56-a84d-4033-9c8b-be0b8d051f97",
+    "name": "Turu 3",
+    "isCurrent": false
+  },
+  {
+    "stageId": "8122203f-1ab3-4013-adfd-5c543ad4c70c",
+    "competitionId": "750d0a56-a84d-4033-9c8b-be0b8d051f97",
+    "name": "Turu 2",
+    "isCurrent": false
+  },
+  {
+    "stageId": "95108cfb-0d15-4d6f-af4c-5ca0f55712b9",
+    "competitionId": "b1af7fc0-0a69-4ceb-ba8d-1705d7e5b73d",
+    "name": "Liga 4 Sezon Regular",
+    "isCurrent": false
+  },
+  {
+    "stageId": "41b077e0-1c29-411a-afae-54535aad09a5",
+    "competitionId": "750d0a56-a84d-4033-9c8b-be0b8d051f97",
+    "name": "Turul 1",
+    "isCurrent": false
+  },
+  {
+    "stageId": "d9a61acb-e305-4797-aa91-a8b11d3ef8dc",
+    "competitionId": "caca392e-b442-4aef-a0f6-c05451bbcb67",
+    "name": "Sezon regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e91d5f01-b38e-43a0-b5b9-5f203e35682d",
+    "competitionId": "7c459990-1843-4501-abb3-b9e50a860b51",
+    "name": "Juniori U19",
+    "isCurrent": true
+  },
+  {
+    "stageId": "6e561680-dbec-43e1-943e-d8093e024e2b",
+    "competitionId": "061ee11a-936c-49c1-90fc-ac81b812bcce",
+    "name": "Juniori U17",
+    "isCurrent": true
+  },
+  {
+    "stageId": "b32be0ea-901d-4827-96eb-8d11bdd11994",
+    "competitionId": "9cdfee7e-1912-449a-ac9e-610f5bceea8d",
+    "name": "Juniori U15",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7adffe0f-7276-4217-a72a-c33a12c07517",
+    "competitionId": "0c1d6379-0e2d-42e9-aa3d-0632185e1f00",
+    "name": "Juniori U12",
+    "isCurrent": true
+  },
+  {
+    "stageId": "f6d23bdc-eb35-4802-9f9a-806178337c02",
+    "competitionId": "ea7d28bb-cac7-4e72-abff-4dd38f07e664",
+    "name": "Liga 5",
+    "isCurrent": true
+  },
+  {
+    "stageId": "11f9b364-c98a-4bfb-bfaf-6f746f405031",
+    "competitionId": "7a6230bd-e1ad-4ed0-9c67-a5c51082c544",
+    "name": "Juniori U14 Flash Detail",
+    "isCurrent": true
+  },
+  {
+    "stageId": "11a22648-79d9-44da-8bc7-e532aa6dc5a3",
+    "competitionId": "bb06cb88-143c-4bf3-a9a4-32b623f9f262",
+    "name": "Juniori U13",
+    "isCurrent": true
+  },
+  {
+    "stageId": "e6d1f79d-0b0d-448a-ac06-95f189005fc5",
+    "competitionId": "af354ffe-4ff6-4209-8ef8-223c3236b213",
+    "name": "Juniori U11",
+    "isCurrent": true
+  },
+  {
+    "stageId": "b0b0d9d4-3fb6-4b20-b778-9ba8c7ae6987",
+    "competitionId": "8bee403f-cce5-4d16-a454-6526cb10b685",
+    "name": "Juniori U10",
+    "isCurrent": true
+  },
+  {
+    "stageId": "bad7dca9-507e-4d50-bce9-71caf255183b",
+    "competitionId": "f8e950af-e288-471d-9ce6-1eefa99e3c17",
+    "name": "Juniori U9",
+    "isCurrent": true
+  },
+  {
+    "stageId": "a1b47fc3-d324-4e23-abf1-527bf53f3055",
+    "competitionId": "ea7d28bb-cac7-4e72-abff-4dd38f07e664",
+    "name": "Liga 5 inactiv",
+    "isCurrent": true
+  },
+  {
+    "stageId": "cd0b94c8-dda6-4b33-a32e-945ffb21f4b8",
+    "competitionId": "785d6e21-813c-4c9c-9080-d3e7ebc0fc54",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "7e0e09aa-988c-4b1c-be8d-b50b11f38019",
+    "competitionId": "4f6c569a-aa5b-436b-8542-02ae8add78fa",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  },
+  {
+    "stageId": "45f3b9be-0f00-4937-9f55-066d73a227a6",
+    "competitionId": "64515604-83ad-4af0-8abe-4557b25e90b0",
+    "name": "Sezon Regular",
+    "isCurrent": true
+  }
+]

@@ -1,0 +1,8 @@
+.env
+.vscode/
+.scratch/
+__pycache__/
+*.pyc
+data/raw/
+data/auth_cache.json
+data/*.db

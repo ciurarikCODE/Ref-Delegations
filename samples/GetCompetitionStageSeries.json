@@ -1,0 +1,7156 @@
+[
+  {
+    "seriesId": "0ab955f0-0cbc-4637-e360-08de79032312",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "",
+    "orderNo": 0,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bfe666e3-3309-44a5-b70f-08df3a7b9839",
+    "stageId": "607a8d1a-8286-4d5e-ade5-7e0d6659f859",
+    "name": "1",
+    "orderNo": 0,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "88c1a381-9aed-4cea-9193-3afcf400895d",
+    "stageId": "f266cb5e-b365-48ae-93c9-e06de4441b43",
+    "name": "Serie 1",
+    "orderNo": 0,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23046e59-2301-44a3-b252-3c1f4e61fd61",
+    "stageId": "30da5c28-55e6-4a5d-bd4a-e17a45fc39ab",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "314b13be-c573-4f48-8c27-3c7ecbf5f0b0",
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "810b7741-3be8-4c38-bc61-380f09792987",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "33047346-b62c-45f7-8575-39c60f568139",
+    "stageId": "b0341be9-0d48-4511-a1cf-bbc09c4404ad",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e58b6c41-6f23-44f8-a9a5-3a7f5e372094",
+    "stageId": "7ab4ac4a-d8ff-4d9f-9b6f-b208059b0a3a",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9711710c-aa4c-453c-bd2a-3d4570600201",
+    "stageId": "b0b0d9d4-3fb6-4b20-b778-9ba8c7ae6987",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "17684a89-da9c-4515-aff7-3d4899279b2c",
+    "stageId": "175b14df-56c2-45c9-b9f7-598f2bacd4c1",
+    "name": "Grupa A - EST",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2967f043-5a06-4da0-b339-3e17df4f0679",
+    "stageId": "b2ccc0fb-d8a1-4f98-9183-6bdc0d4a7388",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ad048c30-ff76-48f0-8df0-3ade0ed58970",
+    "stageId": "1c0dd024-7ed6-4aeb-9ac1-b7bdc7625404",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "03470573-ae68-4db9-97f1-3e6419bc6d71",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a0ee3559-5c05-42cc-93d4-3f14cc82b058",
+    "stageId": "2cf2e1e5-1bd8-48ac-9e13-fb02d343f648",
+    "name": "Semifinale",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7dbb29af-7a7f-4ba4-9700-3f38c5eeaa4c",
+    "stageId": "13873219-05c0-4990-a0a1-ae4744c5a565",
+    "name": "Turul 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b698b3c2-f188-4581-8cf8-3ff385bb7714",
+    "stageId": "b35ae577-1501-4e2f-b450-4aab095ebbf8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e7d425a3-a974-4956-a85f-40146bae6ff9",
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4577a0e9-234a-4a16-9f86-408cf949617b",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 1 - Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "216fa9cd-9fde-4f60-9022-411f257f78df",
+    "stageId": "794e1d0f-1578-45b7-81a7-bf2fc70757e9",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4bd6544a-8038-453d-947f-414878b95d8f",
+    "stageId": "14107faa-f7bd-425b-bdff-03b6afc23287",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8a750ce3-8a2b-4695-8cd8-42ca524dfd08",
+    "stageId": "1e20cc25-9c8a-4f95-891b-30cfc1399ae3",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1f172283-9347-4b49-8d64-43232b6d6733",
+    "stageId": "243a7c67-d6b2-44a1-ae67-745ae6ef2ee0",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "16aeafcf-b013-4761-aef9-43a7bdb2954d",
+    "stageId": "a3c39cbb-7d7e-4d1c-ae78-c51cc4884953",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e95a2f28-61e4-4bdf-9641-43bf3a46ff6b",
+    "stageId": "8b3d5c4b-b51b-4a63-ad2f-22cb54726e00",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b95b132a-1629-4dc0-ac7a-4468c8940183",
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "15b145df-40a2-455f-ad6a-44fa78915413",
+    "stageId": "4adad2f3-d10f-424e-9a5a-3e7bfde884e4",
+    "name": "Grupa 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "515e199b-9622-4585-a13c-451e4b8d2016",
+    "stageId": "5f576402-4567-4a20-a108-5a1b831fa4b6",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0cd378a9-7d02-4b9e-8bda-456d9a6a609f",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "586c306c-0132-4376-a7fd-478734a81b44",
+    "stageId": "3f0e6cd7-12e3-4631-b3bb-01a034b6e28b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2828a2d0-823b-4c93-8bf1-479808548904",
+    "stageId": "155747a9-ef14-4e85-a38b-5be8698c4220",
+    "name": "Grupa A - EST",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "58160993-43fa-4c95-8786-47e2f049a7d5",
+    "stageId": "42332f3f-648f-4f72-b2d0-e34cf52834d8",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cd39f03d-f41e-4235-98b8-47f6abfb70f5",
+    "stageId": "5a25a21d-5d67-4b14-9a7b-5d406ee2dd4b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "274ee2a4-2671-483f-b0e6-476b3d7f9ca6",
+    "stageId": "38086398-e6b5-4a71-871e-177c58759fa4",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5badea62-5c84-46f4-932a-484bc4a59e7f",
+    "stageId": "909db411-18aa-4902-8927-49316d076035",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b2aa2396-7eec-43ec-82d3-4ad2da1d71c4",
+    "stageId": "e287a989-c02d-42e9-adee-79f0da823fe7",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "aab0c497-92eb-48b2-84d2-4b2329e6f7b7",
+    "stageId": "48c709b0-4198-401e-8c70-ce4f59f90038",
+    "name": "Sferturi",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b560a242-d54e-4174-be6b-4b4158bf52f3",
+    "stageId": "cadd17f7-b0b9-446e-bdc2-45f89cc03d0e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8d630850-e1a3-47b8-bb42-4cabd7b83d2c",
+    "stageId": "2f33ba11-f06e-4feb-9bef-d270629a1ea6",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e78f77af-cabf-4e8b-ab51-4d198c6eb188",
+    "stageId": "96621802-403e-4dee-a792-57f43ab6e834",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2502c423-5f22-4ce5-9c0a-4d3729b67ba3",
+    "stageId": "5149ece4-5d37-4594-bead-8c17f09b96a1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5f179cbf-5a31-4f7e-9cde-4e00ed2b98c6",
+    "stageId": "96475f71-f63d-4c32-b2a1-ebfc2a102f74",
+    "name": "Baraj",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "26ff6897-96e9-486a-bf1b-4e29bf27c2ff",
+    "stageId": "03f837a4-77d4-4642-8f4e-0a6a957116ac",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a97f692e-0395-401d-8a99-4ef27eb77d02",
+    "stageId": "f01b35fa-d1c7-42a8-a132-6438dd284d01",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6f0298b5-de6c-40d0-94b1-501bbfede3d9",
+    "stageId": "f5c529c4-1ae4-4cdc-90f1-130d90f24d83",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3615ba2c-59b0-4256-ba91-5041c0d1d443",
+    "stageId": "578bfbd2-037c-4a50-ab73-ae8efd3aa3b2",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "524e33d1-fd28-4b88-aece-50a86187a963",
+    "stageId": "2ecb92d3-5fce-4767-bec9-9a196ad41112",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e86c7900-1049-42a5-ae6f-515eeb36b231",
+    "stageId": "fef58b64-5906-445f-b91a-1f67de929f58",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b5de0c46-0332-429c-996f-51b48e5c52b1",
+    "stageId": "65c67116-5324-4d49-9836-b2c3d2ff5ad2",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9a276ffc-109c-4779-87ea-51ea5d5b4b77",
+    "stageId": "7eb7b306-8beb-4f3e-b36f-2e80fe1443b5",
+    "name": "Sistem regular",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "55234cdc-4d87-408f-bada-5257701dd649",
+    "stageId": "29d8428f-d51c-4abf-95d7-60e7a121a90b",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1a045edd-37e6-4031-af90-52dce7018f50",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6422238c-796a-4673-9a1b-53db2b8175c2",
+    "stageId": "7adffe0f-7276-4217-a72a-c33a12c07517",
+    "name": "Serie 1 Elite",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6e92135a-4e55-49ac-8f6f-5437d6427a0f",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0c91ef10-ed49-4ae3-934f-548e0ca03fc0",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S1 - Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d04a6a7a-3ed9-49c2-9ccb-55878081a96e",
+    "stageId": "3134dd36-b9cf-4e4f-b285-f1007395f407",
+    "name": "Serie Sibiu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9db47058-dd34-4ed3-a290-55a6ea61ce30",
+    "stageId": "35e11e5a-470e-4a7b-bc93-5561db466638",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "528a82f9-fe0b-4070-8c8f-5625354f6858",
+    "stageId": "0a61b85b-46c3-4575-bafa-cdfb13c34cac",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ed95dd98-62ea-43f4-b8ef-57bedc059156",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c8e8ebe6-cf2f-46fa-b174-592088cb4a93",
+    "stageId": "2c552586-34ba-4a7f-8bfa-ea6208f51a73",
+    "name": "Turul 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "66f70edd-bfca-42f1-962d-59792b3eced9",
+    "stageId": "f8bce955-fb32-427b-a473-aba8b8de1629",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "285bdc03-85a1-4c86-9518-5a9ea04bb4d5",
+    "stageId": "a4fc8500-0bee-41c8-8d7c-0b67957e7e45",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d25b81f6-14d7-41de-8385-5b57980dabdf",
+    "stageId": "d5174454-1751-47cd-a999-7a797e201daa",
+    "name": "Grupa 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8f9ac847-58c9-49b4-a799-5bdf25b2d035",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 1, Nord-Est, Grupa 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6e9b2b7c-4436-473a-8a65-5cc1e320ddc5",
+    "stageId": "989026d0-e59e-46b8-b159-5f0d93a7bb7f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "99e05795-ba18-495a-9279-5ce1f5812389",
+    "stageId": "cda28587-2d55-4fe8-8a33-61cb46b1fe64",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "59065c62-0dcb-4510-a4e0-5d1a9bcc8260",
+    "stageId": "943aca43-128a-44d3-8328-af2dc0d538c6",
+    "name": "Play-Out Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "91e5da84-f4cf-4424-8904-59f91185358b",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7934c13e-beba-49d9-803d-5f66e86de967",
+    "stageId": "0214449a-6249-44cd-aefa-bc8a68f226cb",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b78b30c5-a806-4172-a57d-5fba1dc82490",
+    "stageId": "9ad9fbf3-a066-4003-be84-0d627bc5ad6c",
+    "name": "Turul 3",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cbe06f21-041b-4ba9-a941-5ffa83dfcfed",
+    "stageId": "0153b241-188e-4f32-acf8-9a574220fe87",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43ccfdc3-e153-4b13-b955-604b660cd2a4",
+    "stageId": "24d0d577-0276-40be-8cf5-166968e466ca",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "82689c45-8822-4f5e-af04-606aa01401b9",
+    "stageId": "fb77664e-3b45-460a-b7e2-0d1c63394384",
+    "name": "Turul 3",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "85b56055-6cbf-4554-8f1f-60d2f5e8df11",
+    "stageId": "7056a62e-ff21-4ab4-9c10-1c7cfb7e90be",
+    "name": "Play-Out Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "04834a13-233f-4ed9-8f6e-61b180e11afc",
+    "stageId": "05839501-56f8-408d-be15-d4426d64ea42",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "85fd337e-f70b-4eed-9a6f-62a434eb4576",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S1 - Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "809d369e-0f98-44be-b39e-630be83529f5",
+    "stageId": "09733f98-3845-4ef8-8379-cfdb8484a62c",
+    "name": "Grupa A - Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f78bf13b-bfac-440e-878b-632e626c9c15",
+    "stageId": "de399455-b25f-4d48-ab4a-d78e4f0fa65f",
+    "name": "Seriea1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "205253fd-41a1-4f35-9325-633efe643dca",
+    "stageId": "425acc74-0c22-48d8-b44d-216a7042003b",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a2ff1087-d154-40bc-a466-640f77264577",
+    "stageId": "abfb205c-f031-45d1-a80e-adc72e28456e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f81618a4-eb9f-4383-8daf-645f7badb868",
+    "stageId": "5aedc0e8-c06b-4f9d-8437-d895c6ce0a64",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "75ec80eb-d860-411e-82fd-656f8c228d1d",
+    "stageId": "28aa10d1-fc84-496a-bf87-a78d0a865225",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e3836cd0-1834-4af4-a1b4-663b5e546b3d",
+    "stageId": "2438ac02-48d5-4991-8df9-cc942aa5bb1b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ca15d5d8-b928-4f23-9ff6-664395d175f1",
+    "stageId": "89438a1a-ddd8-4674-9767-5e6ad65354c6",
+    "name": "Baraj SuperLiga",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7e5b8226-2b80-41cb-a73c-674f66cbbf89",
+    "stageId": "438568ab-1b74-4a24-a45a-80c352552de2",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "69f02771-19d3-4529-acfc-679c5a1038f1",
+    "stageId": "11a22648-79d9-44da-8bc7-e532aa6dc5a3",
+    "name": "Serie 1 Elite",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cf2477f6-4d69-4df5-8df0-66ce6ddd2a90",
+    "stageId": "78f10736-bec2-48b5-aa1c-b9db6caba0d8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2b9f89cb-93cf-4be3-91b9-68857bbde6bc",
+    "stageId": "053d326b-d2eb-4430-bb20-3f297e880076",
+    "name": "Turul 3",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9be5edb8-1fa8-4c81-ac35-69c90e2ace13",
+    "stageId": "50490ec2-f3b0-4276-a8a1-09c5411f9ad7",
+    "name": "Grupa 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1761fd6d-a0d0-496c-a00e-6a0c497dca92",
+    "stageId": "b32be0ea-901d-4827-96eb-8d11bdd11994",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0062cb3a-969e-4fe6-a138-6b79ff0ce30c",
+    "stageId": "9b5032b3-1fa3-49b6-be50-b6ea5f5b0bb1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "87bde033-de44-4dcc-9c97-6c03d5e5690d",
+    "stageId": "b2f6eba8-0a57-4dd4-861a-ef5caaa37045",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5a243826-319e-4e0f-85e6-6d40f6a02276",
+    "stageId": "96726c7b-68a8-4855-981e-a45c0836c27b",
+    "name": "Grupa A - EST",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "03dd16aa-fe1f-47a9-a973-6d6a399e6574",
+    "stageId": "e76bd8c8-ea76-416c-a546-129ef47efca8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cc8bc79f-da23-436c-aefa-6e075f338034",
+    "stageId": "7af87f92-b73e-4355-ada4-0e423e757966",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ff529f92-fa6a-4790-9f1c-6e6821a2d033",
+    "stageId": "98e7bdcc-7ff6-4a1f-a9f4-07d72720a9f6",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "80f72085-0c2e-4d00-97d1-6eaf9aa97fe7",
+    "stageId": "1fd80d94-ba0c-49fc-9084-da9eaa4d7f49",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0d6f8d2a-d891-4d7e-bb19-6fef88285577",
+    "stageId": "30af1824-f43e-4d5f-a096-a846d248a78f",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5fabcbd4-a068-4e53-a1b0-70f6304fc210",
+    "stageId": "b6e86602-7e2b-4e17-8204-6dfe09710f5a",
+    "name": "Sferturi",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ac89c4a3-8157-494c-a82e-739483c5bd4b",
+    "stageId": "eedf0a1d-827b-4fa1-bbda-b8a9fc233dc8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "20436030-18e3-49de-9798-740c60e7a384",
+    "stageId": "321afa27-a8dc-42c1-9fa3-bf34807a135e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "36b19a1e-d17d-4a8f-b8b8-755585db9696",
+    "stageId": "babe8aa0-f2f9-4b76-ae5a-8234aceec967",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7e589857-aa48-4e44-b2a9-75dd10c1ab11",
+    "stageId": "7f31b014-6a86-4e70-82e3-9f55c5423398",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e440302d-8e39-412a-9339-77e138b728ec",
+    "stageId": "99cdd11a-2f1d-44da-9d7a-b472ed4f9bc7",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6382da47-b2ea-496f-a30f-7975ccd4b2d1",
+    "stageId": "7e0e09aa-988c-4b1c-be8d-b50b11f38019",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b28f3dc4-e606-4810-a907-79b6448903a9",
+    "stageId": "08a6c98d-127b-4f06-995d-607a6a48de56",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f615cf49-6d7b-4091-97ba-7a40a261179f",
+    "stageId": "db4c351e-7ebe-464d-928d-0128813d8d40",
+    "name": "Play-Out Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c7fa53b9-380a-4b5a-91e1-74b8126ce557",
+    "stageId": "fb0e5dbf-c4b9-44e6-94ec-72a20143dccf",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e3ca7929-e938-4846-a088-7b2029fe3b56",
+    "stageId": "6407a2ab-8691-484a-9388-91c12498f27e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "51ccb104-d659-4353-8d19-7bb4727900c8",
+    "stageId": "706d37b1-88f7-4962-ae72-1b724a5ed7ce",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eef96990-c83c-4ccd-acf4-7bfd76770ddd",
+    "stageId": "b8ab7b76-22bd-45a4-a215-b8307b8628c0",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c679d298-dd67-47a7-ac07-7d72354c4cbe",
+    "stageId": "6ed55f2b-9c75-482c-9bf5-3b2a6c569cf8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6146f20b-6498-4bc2-89c5-7ddd76c1c983",
+    "stageId": "d18900da-4e68-45dc-a557-bafa1db73289",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2a0ac601-c1c8-44e6-b5aa-7e69ba75abcb",
+    "stageId": "a4efc490-153c-4cb9-83c0-c71438948a59",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "65a9a372-081d-4572-9b36-801e1f810182",
+    "stageId": "aead0ce9-6af6-4091-b92f-161c14f7d153",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "316a1a22-b46d-403c-ac9b-808fb84ece22",
+    "stageId": "7eed4133-4c23-4aa9-b40e-9a24f5139c10",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "709ebab0-59b0-4f2e-a819-80ccf4e9914e",
+    "stageId": "29aef6e1-f874-476e-9b74-1992e7bb828c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cc5edaa1-e6b8-4afe-ae0f-80e90c90a467",
+    "stageId": "fd99d8d0-72af-4ea1-bed8-38e1eb6b791d",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6bbe45d8-a4a1-4b5a-b766-80f5e5fa619e",
+    "stageId": "b0e3c932-fc53-4c4a-bd7c-0fb408190dec",
+    "name": "Finala",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6cee68d4-9147-402d-9297-80fc3fdc7d59",
+    "stageId": "f4538640-f158-4606-927b-b29d48706c14",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b4e5fcfb-ba72-4d49-8677-8137fee14785",
+    "stageId": "a02390fa-2696-4535-8f77-cec8faaf45f7",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "853f45ed-8a0b-4920-97e5-816ca83b6a34",
+    "stageId": "84eecb1b-c446-41ae-9fa9-d756c835cbb3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "11754b95-fda9-4ff9-9fa7-822579a35791",
+    "stageId": "c4c4cda7-7c71-46e6-acac-f014a020a76f",
+    "name": "Seria Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0cc4e0ba-6286-45d4-bfe5-82307b5c222c",
+    "stageId": "fa55c910-7037-4b63-8d91-6a28f3efdb2e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6afbbe62-3be6-4afa-88a6-830bd9d6ff75",
+    "stageId": "e5c8d078-5773-4115-96c1-46b32784ad8a",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "209e777a-11f3-44af-a1bb-0bb8df33d925",
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3c86cd5b-e1e2-496f-8e23-0c01abbce162",
+    "stageId": "42824fe4-2492-4852-b577-99179266e64c",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d2b61c33-02f8-4519-5d20-08df1364ec61",
+    "stageId": "79a501ad-75a8-4706-9591-e4a89df88931",
+    "name": "Turul 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fe25675b-e129-4bfb-d2d0-08df14e3f3f0",
+    "stageId": "e81df224-53f7-4757-b8b3-55d4e378fd45",
+    "name": "Liga 5 - Galați",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "71280535-5ea8-4862-cda2-08df30f7ffe1",
+    "stageId": "e78d8800-a4d1-4c7a-b230-4b6b56b58968",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0b87ceca-61fd-49d8-4fa4-08df34416cfe",
+    "stageId": "ba5072ad-ef85-4e0d-8b66-2d5b1f246d53",
+    "name": "Liga 4",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b7f45178-0430-4df2-dcc8-08df36c136db",
+    "stageId": "431d5c15-7143-4045-beb3-95c413b64ed9",
+    "name": "Liga 4",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bc41f745-bd59-4e62-00c5-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 1, Nord-Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "22e467c8-6382-42c5-5747-08defc427c0a",
+    "stageId": "d9a61acb-e305-4797-aa91-a8b11d3ef8dc",
+    "name": "Tur preliminar",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23d64329-e05d-4dd1-2cca-08df01ea32b8",
+    "stageId": "b655840f-5f5b-43db-b237-a42db5a177b0",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c42d2185-1f10-4aa0-1789-08df0294a5db",
+    "stageId": "d561154d-a3c9-471e-9ebb-dec9d39d6f1d",
+    "name": "Grupa 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6194041d-167b-4397-accf-08df053a7b98",
+    "stageId": "41b077e0-1c29-411a-afae-54535aad09a5",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23c88e9e-572b-46fb-acd0-08df053a7b98",
+    "stageId": "f6d23bdc-eb35-4802-9f9a-806178337c02",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c9d1914d-0cd9-43c1-e2ee-08df05e78c60",
+    "stageId": "232d861a-c797-4fe0-8aeb-b2db5fc05bd8",
+    "name": "Liga a 4-a",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e6ac038a-4885-448b-c762-08df06092223",
+    "stageId": "e5e9e836-2786-4053-b33f-d6e989091027",
+    "name": "Grupa 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cd491610-a541-4bc9-57d6-08df0664543c",
+    "stageId": "cd0b94c8-dda6-4b33-a32e-945ffb21f4b8",
+    "name": "1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e32baa68-9e5a-4d3e-e613-08df076ad827",
+    "stageId": "dd71079e-26f7-4ae9-8178-93499bfa1392",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3339da7e-1cd9-4787-3d36-08defa9bc708",
+    "stageId": "27cf30a8-fd59-4f70-942c-2db03beb0474",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9835809d-584c-49aa-4fef-08df09e36c53",
+    "stageId": "9e1ced6a-d9c9-4f6b-aa01-92b5fccd0e93",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "325347da-b9dd-411c-aebe-0cef5b42c728",
+    "stageId": "41ea5673-d4b5-4835-a843-2facdae6aee6",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3e073ea1-0aa6-49e0-8586-0cefa0da1bcf",
+    "stageId": "bad7dca9-507e-4d50-bce9-71caf255183b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1942683f-77c4-4a90-9fd4-0e02b6b1be09",
+    "stageId": "b84d26d8-b012-46ce-b848-12134435a6fd",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a2888b6d-3073-4c20-bada-0ef3166d5823",
+    "stageId": "d63f492a-bd56-41be-911b-e7fc9cb90de7",
+    "name": "Semifinale",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ac30878b-0a25-497d-a8eb-0efcf5d7a01f",
+    "stageId": "342df66c-12ea-436b-a6ef-ff10bc2bc1db",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0d53c592-b7b0-4a18-9990-0f6cc9c3ec86",
+    "stageId": "293f9ebc-d6d5-4d32-849b-1af804fe311e",
+    "name": "Baraj evitarea retrogradării",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7536e25c-ab94-4e3e-8b2d-0f77df0cd7d6",
+    "stageId": "208bf959-767e-4d03-aaf8-32185813ba92",
+    "name": "Finala",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "07e2a26b-0c24-478c-91ed-0fd5fcb6a8d9",
+    "stageId": "45f3b9be-0f00-4937-9f55-066d73a227a6",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6a9451ab-daf5-4a3a-a891-1057f9fad3fa",
+    "stageId": "58cd4e46-c555-4f85-b52a-c5abf48b9c37",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1fceeb27-406a-420b-96e6-1087c16ce7fe",
+    "stageId": "466771d4-87f1-4893-b4dd-4811eed02269",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9dcfc52a-f479-46e6-bbeb-10d59ca3d055",
+    "stageId": "342ce462-28d2-42cb-b88f-4c66c2a26a05",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fa2a0397-f9d9-4a22-bb3f-11f758923237",
+    "stageId": "d15d525e-b51a-4fef-8142-aaef9834b877",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7becba9a-a656-451b-95b2-123107c0f342",
+    "stageId": "dfd7b129-0d1f-4ae2-90e9-b66a17f25812",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eb90695a-4ba5-4db0-b9b0-12955b8da022",
+    "stageId": "2b2b96ad-4282-4a1d-a71d-7430b24c99be",
+    "name": "Finala",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "19bb24be-46d8-4eb2-a434-130fa62450af",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7c3161e8-c789-4da8-8552-1360b6f2707b",
+    "stageId": "7e081ce1-b573-44fc-9cc5-c5d8ba672889",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b78b45d6-1d8d-4e75-8a06-14588de1877e",
+    "stageId": "f41fec28-753b-4b3a-9760-5a2dfa6b4f20",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d928b44b-0985-4145-8cbb-07dcc8cb4438",
+    "stageId": "4ab3cfe8-0e75-465b-a1d9-9a3e195d6ebc",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f161d30e-4be3-4169-d720-08de883f4fad",
+    "stageId": "c1e9f11a-3837-4d3f-9c62-a4d1975758e8",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5b011985-9a4b-4c13-33b8-08ddefc21645",
+    "stageId": "db8a2eb7-157a-43ef-9e44-a82b2e8d23a1",
+    "name": "Sezon Regular",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "edc29ed7-81d4-43ba-33b9-08ddefc21645",
+    "stageId": "cb6e3107-e2d5-452d-9bc0-c64b6c513b91",
+    "name": "Liga 4",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c8cee74b-6d8a-4b06-fc40-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 1 - Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9f481b59-02c7-446e-8983-08dd6eb31a90",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "176b944c-05df-467e-5186-08dd769a3505",
+    "stageId": "63345f53-0ec2-48b7-91cc-efaae4e5440a",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43fc279f-0f4d-4c92-44c2-08ddd103aed4",
+    "stageId": "0032970f-d229-464a-8759-9b47c6ac980b",
+    "name": "Seria Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3972102f-b96c-4e28-bf50-08dde679c567",
+    "stageId": "1856d7c6-091e-421d-83bd-1006423c453e",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2fb5bd95-86ef-47ff-3a91-08dde721af4d",
+    "stageId": "e838b744-8bad-445d-a4b2-8cfe46211467",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "29c9be49-df89-4001-b66f-0006057b6e0e",
+    "stageId": "af5f00bd-cea2-4ed6-9e6e-ada7a5417a97",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3fb45ae4-fbcd-4915-af56-00dc78ea8148",
+    "stageId": "a95425f4-241e-4baa-9501-f0e0f46190d8",
+    "name": "Semifinale",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6b062040-f76f-49d9-b195-012de5d778ba",
+    "stageId": "687cd4e5-474b-4dd8-9ab5-737a53fc956e",
+    "name": "Seria Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9a5d4b91-6afe-4959-926f-0177b4cc89aa",
+    "stageId": "2c052f49-0cd6-4edc-9d03-f66bdef4581a",
+    "name": "SuperCupa",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a6d00c6f-30fc-4d36-894e-02a294295d9e",
+    "stageId": "f702c20b-bc4f-4145-9482-14d31ca027e9",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6432b7d1-e88e-418a-9fce-036364a0a506",
+    "stageId": "1ca6c571-705c-4c5c-a1db-a052eee6358a",
+    "name": "Grupa 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6394ba87-5c10-45e6-abd7-03b05fba7ae1",
+    "stageId": "232d861a-c797-4fe0-8aeb-b2db5fc05bd8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "65df0acc-f940-44b7-b098-03b675ba50ea",
+    "stageId": "4390729a-01de-4f25-839c-5f2a32a88e41",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "15edf86b-4105-414a-94c4-03e92f97b5d6",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "775eee9c-2ef7-4f01-88af-0477da8ffa4d",
+    "stageId": "469b1efc-56e2-4904-a96c-f585c0900d9c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "57879d4f-6731-4cdb-b239-04cf2e204a3b",
+    "stageId": "4b68de23-88e0-4578-9a06-faa9e2442b73",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f0f6f1a8-e596-46bf-994a-04f76dd596d1",
+    "stageId": "f0129fbb-b0de-4dc8-9bb2-b4287f1f162e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d65fa57f-0ad3-4a5f-b361-05473d0fad4e",
+    "stageId": "c950c1df-a4fb-4b08-9fac-3eae640a616b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "aa590089-510e-4f94-9cb6-05e2a10d4700",
+    "stageId": "fbda1f79-247d-451d-ab4e-ee86cb9f8f09",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e40195cd-a0f5-4b6f-9531-064f6d6a2181",
+    "stageId": "866afa19-eddb-4b91-bbe8-ba94967a829d",
+    "name": "Play-Off Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "300b331d-3933-4b67-867a-068e00e781f5",
+    "stageId": "4b3f45b2-6ae8-41a7-8a0c-7833c3cdb2a4",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4502679a-078a-4ad6-bca8-06a55bace40d",
+    "stageId": "4184bc93-7df8-4b97-921b-50ebce219076",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e21db957-32c6-4857-2931-08dd473e7efc",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "54da4ef7-51ca-4c14-06c5-08dd52a20998",
+    "stageId": "3538bb17-03b2-4b64-8598-f6d3427352a3",
+    "name": "Liga a Prahova",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "66b1b439-e227-4371-b173-14c73346f19f",
+    "stageId": "bbd3d1b1-4a0b-4330-a0f0-f4e004072bc6",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "448722a9-7a31-4658-bbc0-159ac17eb491",
+    "stageId": "4a710c45-a74e-4fa3-8ad2-54f7cc64243c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a4e18818-9c40-479f-a88f-159f707e9b34",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e0983c13-3f31-4b9c-87e8-15a3d8e8ce9f",
+    "stageId": "10108160-b446-41ee-be9f-e6cd7d111b70",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23724f84-af85-4fe3-8dce-165120f88f86",
+    "stageId": "1ca94f2d-2ab3-4e0c-9e53-873482f39606",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ea47a88d-24c3-4fa8-9d6a-1726e7f50028",
+    "stageId": "51d9053b-e552-4b8b-9530-575519e1dd03",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "628e62af-9a9c-489b-bb53-172a58887017",
+    "stageId": "f3019216-cf7e-43f5-a8d3-22db753c1c86",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "730c5bd3-6f86-4eef-8cfb-178a1039bf26",
+    "stageId": "44b0bd45-1ff3-4c4a-99e1-c9472a8a9225",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "56b4c10c-a519-4ce4-99a4-17c24b61bdec",
+    "stageId": "e294a8fc-0680-474b-8488-745dcd238c43",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "af2c0983-3734-4cf2-9799-183ace53d9d6",
+    "stageId": "662ad2bc-020c-47e0-a310-884331c912ae",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fc30a193-11b6-4519-9e65-184b5874f6b4",
+    "stageId": "682f94f0-338d-4780-84ac-7a0ed38b6025",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "15cbeb6b-70b3-4762-9eb2-167fa040828d",
+    "stageId": "c28ffbe2-eb12-4353-95e2-3296bbb094ff",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3ff69d47-3955-4301-acc9-16c75159e936",
+    "stageId": "5adb28c8-ebf6-4120-a6e7-e22c63166d99",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9c4c729f-7277-4f61-bbdf-18bc84b511e8",
+    "stageId": "4a351f1a-4334-43c6-a144-badc21712eff",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "79b2ff44-f0af-4f96-9e76-18e748071b9c",
+    "stageId": "9919466b-ba96-48a1-9428-4161c5adea8b",
+    "name": "Liga 4 - Galați",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "699d8622-33b8-4814-90f5-1937d3e3cf5a",
+    "stageId": "a82133ec-4ca0-4024-b2cf-f3ce50ba604c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fde1c5e3-1af2-4685-a329-19eee3994504",
+    "stageId": "33f8263a-843e-46e8-9467-b49c0982c2dd",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f9b5a3e9-10d2-4bbc-8e56-1aa3d403da17",
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "03fd616a-877d-4ffe-80dc-1b9384315104",
+    "stageId": "e6d1f79d-0b0d-448a-ac06-95f189005fc5",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5aa6eb4a-06b2-4773-9f88-1bae502b669a",
+    "stageId": "93803ef6-a110-48ed-b0da-38bdbed92959",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7f5ae55a-4d81-49b1-a9b5-1cbe7c94147b",
+    "stageId": "5b9bbfc6-1a89-471b-bf9f-9ca3b7af749a",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9d4384b8-9423-4fbd-b69f-1d2a078265c3",
+    "stageId": "8616b07f-18e2-4ac6-9ab7-01f6c4f136c3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "543aa0f5-ce3e-4653-8475-1d780af3c17e",
+    "stageId": "42eb2734-c2dd-47cd-9859-d10e927c205a",
+    "name": "Play-Off Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2796f9c2-4a39-4c4a-87ee-1d9c8ad220d2",
+    "stageId": "332e0c6f-ff59-4c3b-a90e-896013524474",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6b80c485-1e9d-4228-9464-1f7b24ea9e84",
+    "stageId": "57b167f6-ccaf-4cf3-a283-8b406518d446",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3b734414-8436-4ab8-adc8-203372637a04",
+    "stageId": "0b9c8a7f-c827-478c-b865-ffb2edf0c6dd",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "232a7098-865e-4076-baf8-1f156acf2932",
+    "stageId": "3f3fa60b-4fe6-4a8c-9216-324c32a322be",
+    "name": "Play-Out Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c90668d9-8df8-4e01-ba8f-206a1bdfdd45",
+    "stageId": "4016772e-c1b7-4de6-a984-2545112b38d4",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fe9b12c3-f2fe-45ad-aa67-223c2ae66656",
+    "stageId": "b30c0fca-ca9d-4239-921a-44e51258a450",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0b39d38a-93f4-4248-b9de-22afadc452c1",
+    "stageId": "a12e7228-a010-4d44-9e2f-5751f6edc78d",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7c412d5e-7f28-4837-8eab-22f569f94191",
+    "stageId": "61d6b0ab-a6b8-4059-9e51-c19ef6e8257f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4786612b-58cc-4407-b6fb-2335a6b4b48a",
+    "stageId": "2c04daf6-53aa-4314-8c46-0a81003f01f1",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0e359b09-f5f1-4eab-aca2-23b3dad2f406",
+    "stageId": "11f9b364-c98a-4bfb-bfaf-6f746f405031",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4d9b14db-ef1f-4f80-a7fa-266e11f850d4",
+    "stageId": "af750a73-0864-4001-9b27-fe1823d99442",
+    "name": "Turul 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c934c377-5511-4b97-9027-2684100039c4",
+    "stageId": "b9e8b29b-35dc-421b-bb39-3b423c0950dc",
+    "name": "Grupa A - EST",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ef41ac17-de50-43f7-b3ad-26dec18c371f",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "611b0d61-7215-4a13-8a58-27adaf99073b",
+    "stageId": "7e81d93c-f879-46d0-8904-bcb0cdcf6293",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "828b3a10-beea-40fa-938f-281196834dd5",
+    "stageId": "51e77c05-130e-41c6-b47d-d9fd68c2537c",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "174f3811-9dac-4bd8-ae43-28e686bc5c77",
+    "stageId": "318ddaf2-8f4d-4f95-9a19-f9ac14101732",
+    "name": "Finala",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da28fcd6-fb5b-43af-8650-299195447efb",
+    "stageId": "9150da14-891a-4a33-a2f9-8557ffa756e2",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d86d6dc3-abd1-4001-8c7a-29af8875f260",
+    "stageId": "7cc1db38-5079-4720-a904-189dd55a5636",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9cfe745a-80c4-48a8-aa58-29c72b339665",
+    "stageId": "64d2ee7f-4b1f-4e6f-9322-70e38ff502cd",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6d4eb321-7998-461f-beff-28ae1b939e2f",
+    "stageId": "7a26c716-9c7d-408f-84ef-dd9eb52f86d1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9384b55c-fa13-4caf-be2e-2aef18abcb60",
+    "stageId": "cf69f578-7733-4e9d-aa81-252c03e106b2",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5e1b3f79-081f-42b0-86a4-2af5c450c5ad",
+    "stageId": "9c22ce08-6586-48c1-ae0c-e14735ef8884",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2f327b8c-953a-447e-a573-2b10cda4e3a5",
+    "stageId": "a5d0cba6-a0f0-4c55-9780-efd20f777e64",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7a941188-e06a-4e56-9f49-2aa319bc4fd8",
+    "stageId": "fc172e40-aa51-4837-84f7-5fcc1fa1a69d",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d25eda9e-7c14-4e44-a492-2bc170438e5e",
+    "stageId": "804ced3f-0612-4412-89ea-17d6d833c152",
+    "name": "Semifinale",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bbfab6f3-9151-4a03-8dbd-2c7ac0cca68e",
+    "stageId": "1c8db7ce-4b30-4cbd-93f4-051142347e51",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6db6855e-3fbf-4384-aa70-2d8ed2d794bf",
+    "stageId": "a909a6de-32cf-43b8-b102-abc33c1742c4",
+    "name": "Liga 4",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9f2e2a09-8663-4101-a797-2dbd16479417",
+    "stageId": "93180ed8-c990-40a9-95a3-3a0262df1ec3",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "58d474d1-9f92-45aa-9dfc-2e3eab978919",
+    "stageId": "35518e96-98fb-4903-b826-7bebe9b74bb3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fa63992e-8a42-48b3-9f06-2f067b24a31d",
+    "stageId": "eef0574e-6c94-43e4-a873-4fecc421b095",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c7b63361-0b85-48a2-9402-2f760bfe350d",
+    "stageId": "b025c572-4ab2-4fca-8b69-07eb2d2e1002",
+    "name": "Play-Out Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f699e129-16bd-4fae-b982-2f8798c7f46a",
+    "stageId": "9a0dfb1a-ea26-4941-b703-478893e62af6",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7eda57c1-ab76-471a-9fb6-30434f1f9f95",
+    "stageId": "1c1b2eaa-662f-4847-a264-c5e91d74bf80",
+    "name": "Turul 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ae2829c4-bb1a-4c31-9c83-315958e2f0e5",
+    "stageId": "2939d6d4-e44f-404f-8038-607b92c107cb",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e0118688-5644-4103-a45c-3262df9e117e",
+    "stageId": "3c11a433-a007-4e80-a36a-82480dc675fa",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b80688ff-025e-4c0f-81ba-35525c8a49b2",
+    "stageId": "a18ac872-3b56-4a92-9175-c76093b273f3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6d7df599-13a4-4921-9dfe-365678fb478e",
+    "stageId": "964ca878-c871-4e13-9d0c-da9f072f17e9",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "78b61bb6-5ebb-417d-a683-85d5743ca5dd",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1df691bd-98ac-4804-9f5d-84e6b8795acc",
+    "stageId": "44c5b26c-c8fa-4ffc-bce6-131388888cb9",
+    "name": "Sezon Regular",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "27baf975-76f9-4c80-a8d9-85507b7d8200",
+    "stageId": "c529980a-9edf-4c84-8099-ebec999247bf",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "29642167-951a-4c12-bf75-87c717e46f66",
+    "stageId": "9c1a8a5a-59ad-4158-a422-dc8449425fef",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1261a7fc-6a93-4894-b7db-87dd7110e6e7",
+    "stageId": "5c7a732f-dd9a-4397-b4b5-a4dcb6859a44",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6aa6cfe7-e0b4-4331-beec-886b76cbeda4",
+    "stageId": "6e561680-dbec-43e1-943e-d8093e024e2b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "592bf4ce-9ae1-4372-bfbe-88cafcf944fc",
+    "stageId": "9a07f3ec-638e-4823-8109-e7dbfb57644e",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c68546ec-5cc6-4093-a172-88e771b6d58b",
+    "stageId": "56097f52-50ac-458b-9fab-958dd936303d",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "81ac5b4a-236b-4c13-8ce1-8aba6b1524f8",
+    "stageId": "9606c0b7-fbcb-4e2f-bcc8-6c91c92b7bd0",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a0966354-dc26-409d-b916-8ad63e79c673",
+    "stageId": "dff808d6-1948-471c-94e1-814b034ab7c5",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3e89c88a-a488-4cba-8014-8bd34e076a03",
+    "stageId": "aacc835b-0a85-4f4f-b6d9-f0c71583bc2d",
+    "name": "Grupa A - Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eca6de5a-47b0-49e6-a4f3-8cdf50643338",
+    "stageId": "881a6d17-1a7f-4c25-8e63-47fee15799bb",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6fb4f458-f3fd-4ec5-a41c-8cf775471092",
+    "stageId": "44f8a212-66c9-47ab-a46b-0bf2799ce82c",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "82d500c4-fc51-48f1-843b-8a41d2ea554a",
+    "stageId": "447e723c-9703-4d5b-ac2f-9691d9db9c08",
+    "name": "Semifinale",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7c14b2d0-4f22-4a04-8a2a-8df950fcabe6",
+    "stageId": "1ed38fd6-eae7-4ca3-b573-d04bee7e5f89",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7d4f986a-f9e8-41b1-8adc-904ee2d509d4",
+    "stageId": "97e5c5e3-6577-49e2-90bf-64be373f69bd",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "41de7495-431b-4c96-9ab8-93a83e2f3b8e",
+    "stageId": "a6ab1250-122a-4eae-83c3-50f0462b95bb",
+    "name": "Play-Out Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b8ea180c-0ba3-4de9-9d3e-93f814f286ea",
+    "stageId": "6174c0d6-4378-4ac9-9544-31d330a6f3dd",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "27789c3d-9e52-4e79-a832-94456bd0828e",
+    "stageId": "1913438c-f7a6-4c95-bd65-57ae64b4d93c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1990b615-2d98-4eef-abf4-935103f1d486",
+    "stageId": "b5d7b7bf-974b-4c82-a0e3-8cbe65eca7df",
+    "name": "Serie Sibiu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3469c20b-5334-45a7-9856-95a5bd7f0bb4",
+    "stageId": "30133085-4a62-4388-8085-b0a00fab1a7f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e965c5d9-2dbd-4c7b-93f4-96165390b01e",
+    "stageId": "4cdaa1d6-506f-4ad5-a968-78b25b683c7b",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40eff604-111c-4312-94d5-968f25fee211",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S1 - Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "84a94ae6-7465-4016-86b7-96b5505b75c7",
+    "stageId": "4efdc0fa-6cb2-4850-921b-5ed8b158fbb5",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40183569-fc23-48bd-b490-9762a23e799d",
+    "stageId": "c8f123b0-555d-4c12-8522-fdc7b514df10",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "863ab597-a9ee-4d93-9e97-977d1de26dbf",
+    "stageId": "cdba4fb0-691e-4f7b-b6b6-885467e9f8a5",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "68e4bb56-435a-444e-9ffb-98d481563cd8",
+    "stageId": "c269a2fb-17cd-4658-9e8f-4ece6772245e",
+    "name": "Baraj SuperLiga",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "652c02a4-4e5f-4899-bfa4-999642d48a95",
+    "stageId": "01dd7860-4466-4530-adca-e402748b159d",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "93359ca0-5343-4b5c-9801-9b25094a08b4",
+    "stageId": "91e0e1f8-a2d1-4ea3-8c45-23f962fc4780",
+    "name": "Turul 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fec66ad8-93fa-44a1-b2f9-9b3c57ee09ca",
+    "stageId": "3dfe17b5-3a4e-4d1e-82df-e7e1f774609a",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "233c47ec-dae0-417b-8e6d-9bc462fa0d94",
+    "stageId": "7bb49c82-06f9-4be7-b31d-4d3383666b72",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1ff3e699-4714-4808-8e86-9c07c74add01",
+    "stageId": "0ca601ec-6ec2-4e4e-ba73-6216f73d6a66",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "df4e5af5-f4a4-4ecb-b0eb-9c1d7384fb71",
+    "stageId": "ec44b53f-a8d3-4e95-872e-13e01b98dbda",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6a692f2a-ba35-4876-b533-9c475b78fa5c",
+    "stageId": "b264d78a-bbee-44d5-8120-e2ea61bb82c8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0942bb22-8c09-42e0-a449-9cc82cc0a866",
+    "stageId": "6c541f45-b438-462d-ba9f-d87e4a18d3a4",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0d9b20a2-eec4-448a-a518-9d1fc0c860fd",
+    "stageId": "218dffd3-0db4-471e-a158-5185854b8fcb",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "64d218ae-a653-4cc8-a223-9d72227ef47d",
+    "stageId": "4e4e4eed-ebc1-490b-893a-cab0d64f5838",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2520f6cb-f890-4af1-af61-a142d7d76e86",
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e040f351-74ed-475c-826e-a192f9ecd8f3",
+    "stageId": "ca993684-0209-4054-a85f-4581a898042f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3840bd3c-fafb-4027-8d74-a1c8395c0ad1",
+    "stageId": "3c254429-7ff6-4126-bed6-01173b6212d4",
+    "name": "Finala  Mare",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d9f197d0-a6c5-4e48-a280-a00d87bac2ee",
+    "stageId": "479af5f5-ed01-468a-a788-cbd0f6727aea",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7b5702dc-36f5-4f57-80f0-a35450c8c7ac",
+    "stageId": "6a6b5564-b4d3-4512-a645-c190bbfa9bc4",
+    "name": "Finala",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2c89877d-6a02-4d6b-a3cf-a35775857a3e",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "960418ac-269c-4ad6-8113-a363fbbe7eb3",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "83143428-ffcd-4481-8ca1-a39db2a59b69",
+    "stageId": "f91a78f6-9c21-4f6a-a4e6-dd8f5488b813",
+    "name": "Play-Off Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "443464f6-7777-404d-b356-a449626fdb66",
+    "stageId": "4c519e86-d2fc-4bd5-8bf6-2bbbbca6173e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "64959130-857d-495a-9e06-a4559b3ef1bf",
+    "stageId": "8ebca92f-2675-4747-b885-f0a8e5cf7ca0",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6416932c-aed1-47ce-8de2-a5268867dcbe",
+    "stageId": "99096549-2691-4d49-a3f7-aeb6b634d9ca",
+    "name": "Sferturi",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e72eefdc-b119-441a-9887-a529ef37e695",
+    "stageId": "09ebc1a7-52a2-446d-ac6c-88a791cb861a",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0bbd9e15-4dd6-4b43-9edd-a5b0839c9070",
+    "stageId": "180ae287-01db-4cd8-953f-8b62dfda1f21",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b0796f2e-d954-44a4-b1ad-a6681e06d9f4",
+    "stageId": "f6428ee4-a99b-409d-8cc7-93c2cb43c2d0",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b3788d15-a1e8-4328-a868-a6e7a123298e",
+    "stageId": "3b8323cc-8dd4-4dde-b817-529760e507c0",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1f1088bd-9c4c-48a3-a2c6-a733f99053e2",
+    "stageId": "4e5b038a-e5db-40b7-8ea6-6a1556bc1a4e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e3f624a1-37b2-454b-8def-a7579a615dbe",
+    "stageId": "f1c06204-08c8-4d01-a733-28aa9c8841a6",
+    "name": "Play-off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8987536d-9664-43ad-9688-a76062e7f9de",
+    "stageId": "0b3a40ea-92d2-4f94-8eaa-87e31ab1c73c",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b8debbfb-a330-4df1-8edb-a857328c4b04",
+    "stageId": "c950a608-36b2-4033-88ae-9a9ca0c9893a",
+    "name": "Semifinale Baraj Liga 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b28c8426-0b7f-4558-bc44-a8818865426f",
+    "stageId": "f9503519-90b0-4e16-96be-feed87ed0735",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0e042d31-3f21-4ff9-bf58-a7b3c91bcd13",
+    "stageId": "35bbfefc-5544-406e-aeb6-023d3708272c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d85145f9-9a69-4c74-9b22-a9b30f5a2cf3",
+    "stageId": "5bbfa065-91c7-419c-aa16-bba13feb7728",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c102339d-91a3-4c24-b9fc-ac003932416e",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e01ea683-f0aa-404b-a640-ac52cc3579bd",
+    "stageId": "7fc5a9c8-7424-4601-b0ca-7e80e0b49ca9",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c329ef95-e15d-472e-8dbe-ad2d74c80ebb",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "622cd4b3-da7b-4bd3-a28e-ad59cfa1d075",
+    "stageId": "8984b272-d58c-47d9-8c53-6f24c4a627ac",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43b52528-bfd0-4a52-aa80-af34d56c0195",
+    "stageId": "2d1cd5d1-01af-417c-83c4-682c547ff09b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b708e59d-d02d-4f30-aa4d-b096c90628db",
+    "stageId": "2a94a127-3682-471f-adf3-5ab7f873fa2b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "81945468-81f3-4d28-9ed0-b0a6fe24d0ec",
+    "stageId": "9afca0a9-c95a-44ee-a70c-a6449d32969e",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "df7e9ba8-b01d-46d6-9a95-b0ae593344fd",
+    "stageId": "c9ac7b78-24c6-4950-8a61-834466c102f7",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "152ac0bb-923c-4558-b9e7-b122879d0465",
+    "stageId": "67b22138-80e4-4ced-9f07-08a43991e9dc",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3fe8ef09-7bdd-4a16-a7c4-afa5609df68a",
+    "stageId": "b1ddca00-ce30-40ae-a76b-796cb772bd10",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3dc11fbf-3c60-476a-8d87-b154311d28fb",
+    "stageId": "1966a30c-8a54-4db0-a366-3bfe2db4b5ab",
+    "name": "Finala",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "84844379-07d5-4a3b-80ce-b2bfaa7cbee7",
+    "stageId": "f53c05c9-c652-4a21-b20b-9034fc39cedb",
+    "name": "Play-Off Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a0b29290-fb90-4028-9ddc-b320b574689f",
+    "stageId": "4ea467a0-6821-4185-b9c3-5fa682526b8e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "52609845-439c-46d2-b2a3-b3a91e35a5d6",
+    "stageId": "f7c8f70f-1fee-48a1-9c94-5c4704b6b821",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "782b9621-d157-43a8-b1c1-b3d1e199af78",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "42610e45-f6f6-47ce-a4e2-b44b7d693513",
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "55e205f9-2ae7-4cf9-8af5-b71b941969de",
+    "stageId": "970ea04b-fb98-42d2-9c4d-66218621a9bf",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "65a3fa3d-239b-4308-a5b6-b72730d436bb",
+    "stageId": "60ff4ed1-d67f-472f-a1ea-6cb83c3294dd",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d0fd4e83-ab54-442d-9aee-b76bf8d8083f",
+    "stageId": "96b3766a-afb7-4c35-9fc4-2df1127ff3f3",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e1191f3e-4da5-4f8e-831a-b7b12d80f30e",
+    "stageId": "3e56d9f8-9841-426f-ac59-e3f27602ee62",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "609afda6-eccb-4575-8067-b7bbde5bcd9b",
+    "stageId": "c64772cc-265a-4a0d-8297-a8e76d4b1d94",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "370b6356-36ef-4d79-b812-b91a5cd30e1d",
+    "stageId": "25e7d30a-ff55-409d-a893-0301c22d037f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "12e59cc8-d0e8-4a55-abb5-b9a91337b8c2",
+    "stageId": "ffbbfb2e-02bd-4524-9faf-04a9d799bbfd",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b38319e5-033d-4758-adae-b9f04978e1e5",
+    "stageId": "9361322d-2506-461d-a3c7-3adf1245c84c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "764eccd8-e60f-483a-9d53-b67c62207235",
+    "stageId": "868c7b22-072b-4d51-836c-c42253309730",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "214d3986-36f5-423c-8b2a-b68cc27f61bc",
+    "stageId": "094ed55f-7f56-4a8d-aacc-c925d1c07bf3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0ee00fcd-e497-435f-9c80-bbe8b72eef22",
+    "stageId": "64a6a0d0-b05e-4efc-b451-433930a3062c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a11274d8-004c-48e5-b77a-bdf7e2945936",
+    "stageId": "5859ad93-b071-4a92-aba1-1b7aa9f9013d",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b228e9af-5a3b-4488-abb5-bea59a3da286",
+    "stageId": "92d9e332-b5bb-4ae3-b32a-eb0ee957d490",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ebda0e06-fa7f-44a6-a32f-bf10a46fd787",
+    "stageId": "2d61a4e7-e584-4cbd-b69b-f2ec47f1026e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3f2e72e8-415f-4943-b3d3-bf49ebaa6af7",
+    "stageId": "e91d5f01-b38e-43a0-b5b9-5f203e35682d",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c434e1a9-31c5-4e05-9b34-c0329e41348f",
+    "stageId": "d6ecbaeb-1a51-485f-93a3-b83cc2c46b0c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fad128ce-cda0-4477-92dc-c0791ff46a29",
+    "stageId": "b5791b04-e761-4a83-b418-019b680b3caa",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a5699bf2-e246-4e70-9616-c0b7fb2b09f0",
+    "stageId": "717cd27c-1170-4f09-be75-f0d15f722365",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "25cce9c3-933b-4806-91da-c0d260742d42",
+    "stageId": "2ca5ad3d-dec7-49fa-a5f2-bd722627fa41",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "59760d82-f77d-4440-9fc4-c146aa961d1b",
+    "stageId": "6095e554-5d51-48dc-8a6e-017f9c5f7e6a",
+    "name": "Seria Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bdcad047-6d70-4d59-9c3a-c1848d01659e",
+    "stageId": "b9abccc2-2e6f-4ab9-b7cf-63dd243e3ec2",
+    "name": "Sezon Regular",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "84841a11-5ebf-441c-8844-c1e03980759f",
+    "stageId": "001f55e2-1229-4cd8-ad3b-378d9ff0595e",
+    "name": "Semifinale",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "988fc61a-8fc4-46f7-a252-c202b5f79b8a",
+    "stageId": "7d669a8c-dd38-4215-b97a-5e65c4b573e6",
+    "name": "Eliminatoriu",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "18f3a064-3e54-4dd4-b41e-c2551a7ecd0c",
+    "stageId": "dfe756fd-f8d0-43ad-9edf-e8cb2fdc2d6f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "520321bc-d626-4e94-af48-c30df556516f",
+    "stageId": "b2f3f199-1c6e-4297-bbdd-737513527850",
+    "name": "Play-Off",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f0122c4a-dfa8-4e0d-8283-c3e343e15614",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f515a394-9dd7-490f-998c-c69d2bd16580",
+    "stageId": "859ea124-842a-4bed-9054-c26a69db6de9",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ab5d55a3-e2d0-4c79-9235-c6a4b239e926",
+    "stageId": "e467c474-05fd-4d6d-af55-e6797ec953d1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bd587ed2-32cc-4771-b164-c6a853710be5",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "61c04fb7-a17a-4883-b618-c4825584070e",
+    "stageId": "fd2f88de-ab14-4c5a-97f1-76bf54f24fb5",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1b5286c9-ad79-4a76-b2ef-c9824a8c3933",
+    "stageId": "07f2aac4-76f7-45fd-869a-8032fda1fe82",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "108fa462-e549-481f-8fa1-cb88f002f22b",
+    "stageId": "09d76a54-5769-41b3-a614-925b964d6d1e",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5b6066dc-2d07-4b8b-baf5-cc72823716f4",
+    "stageId": "bbef3c0c-812d-43ce-94fc-2cf15a5064d3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fd797356-3969-47b9-87d1-ccf0b11dc174",
+    "stageId": "51fe5cd2-b611-4950-9fb0-5d586953e450",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a2d91b19-54e3-4011-b8d3-ccfb27201227",
+    "stageId": "24cfa996-1240-48ac-b652-04bffc612cad",
+    "name": "Finala Mică",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "28682c2c-f022-485e-bfdc-cdb75594946c",
+    "stageId": "5cddf825-798e-4fa4-80fc-5e6e28039537",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "938fe415-88db-4f46-bd19-cf57207f684b",
+    "stageId": "dbb33feb-16e2-44d0-93d7-181d210aa2de",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a8446292-9054-4bde-8f39-d0d6a9572852",
+    "stageId": "ca344f5c-fa27-4017-9ab1-781fc9771410",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da92b426-828c-4984-a7fc-d112f41a3576",
+    "stageId": "f2662223-17d9-47d6-bcf3-c9d14d610652",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6ebb35f1-45f4-4d89-a702-d198a6456f4c",
+    "stageId": "be03824b-9ef7-4d94-a0c4-eabdc4b1b436",
+    "name": "Play-Off Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2f54f33a-1a46-4c00-98b9-d1f9ea445925",
+    "stageId": "d7efdae7-aaf7-4041-8787-3a7ce039d751",
+    "name": "Play-Out Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f9332d92-1c95-4007-a01e-d20f2b22999b",
+    "stageId": "e1fb89ed-0645-4d52-a35b-cddb98674d96",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d538dbff-b72a-418e-8464-d28de05da9d5",
+    "stageId": "54125040-51e5-4c65-ad31-31b328deb0db",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cc0a8ca1-534a-44b3-9a01-d2c66caf9b13",
+    "stageId": "d207338c-6428-4adb-9840-cce15d5b3350",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8f46fa75-7f8a-433b-81b6-d30b7d4bd42e",
+    "stageId": "9e466b4a-7dfc-4baf-afea-2ff95e6288d4",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a1059516-2d79-4512-8d51-d09d62597907",
+    "stageId": "9f4e6fc4-f218-49a5-8fc4-54687c85a0fb",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "26c5758d-e3d4-4ac5-b915-d3e8c2736497",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Serie 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1e297248-52cd-4003-885d-d471413e69fd",
+    "stageId": "a5211411-ded7-441c-85c1-4f1d62027505",
+    "name": "Turul 2",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "81eee8c5-d231-4cdb-b1f4-d570a48c3c74",
+    "stageId": "dada5e29-ed5e-475f-a12c-bd69a8dbef9b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3ccd03d5-962c-44e8-8a0b-d5b17ddaf2ec",
+    "stageId": "611d09fb-610a-43ce-b235-4e6716c7e43c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fba89f4f-e2b6-437f-9c8c-d609f9c4c832",
+    "stageId": "19785b29-de9f-490a-af29-d81aa641e22c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bc225cd9-8320-48fb-b23d-d77bbff6b789",
+    "stageId": "99a235fb-657e-41ab-a409-ac329c40a8f5",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "26f1ed78-3efa-454b-96fc-d7940ed711c2",
+    "stageId": "2670b194-4382-4843-b715-909e053993f4",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "88ca9a03-c071-4d91-9054-d7c4661c089f",
+    "stageId": "b92bbe21-ce2c-412e-8d4f-6846fc1e0ef1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c2e1b751-c8b0-42eb-8de4-d7cd8ec32548",
+    "stageId": "682b2156-ff15-494f-b886-c0f3b2addc72",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "916a7444-e5b2-461c-b7b1-d864063b78f7",
+    "stageId": "0cd117ce-6fff-4fbc-bbdc-e53a51a202db",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "77bbd4e3-c13e-4706-b8f7-d90ff0529378",
+    "stageId": "84c85863-5e81-46a8-91cc-472586b0749b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d38380e5-04d4-4417-81eb-d9dc610df6e7",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c423aeaf-9761-4e7e-ad87-da4f5de1b721",
+    "stageId": "1949ae74-7135-4e66-bb81-3a98ed378c5c",
+    "name": "Play-Out Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "aa8ed59c-9159-45b3-a322-db004d20123e",
+    "stageId": "8122203f-1ab3-4013-adfd-5c543ad4c70c",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "391578b9-bcad-4811-9833-db0dc5085477",
+    "stageId": "f5f67254-6213-4caa-bb79-2d8106357814",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2aa0f80e-29ab-4351-91ee-dc3c0692257c",
+    "stageId": "279bd92c-4cc5-4142-9a80-b3778c14ae99",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "184e22ed-dd6f-4b07-866e-dc87754aab7e",
+    "stageId": "937018b2-9870-4e4b-8afa-aa42017e7c6e",
+    "name": "Play-Out Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "804b9810-c204-424a-85a7-df0176c5dea5",
+    "stageId": "8ec9c187-3e50-4e1c-be18-d7a84fd622e2",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "91baed89-1078-44a0-b524-df032681bd8c",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S1 - Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "49ca08d1-e4eb-4a3c-a64d-df74df9ac582",
+    "stageId": "f946b19a-72fd-46a2-865f-b32c1c63fa2f",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4e060cc2-00a1-4bbc-beae-df7d26d2ad0b",
+    "stageId": "c53f9bf6-8811-4e31-aa4d-2f72918fa867",
+    "name": "L5 S 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "342d4c36-6ee5-4714-b9af-e0618da3eb81",
+    "stageId": "95108cfb-0d15-4d6f-af4c-5ca0f55712b9",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3e4af27d-7598-4fb3-acbb-e127494c659d",
+    "stageId": "b5769c28-d066-4a8b-86b6-f8e5e87a6ae5",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9ec377f8-901d-41b6-8f8e-de83ca5ae739",
+    "stageId": "8f822609-ed21-4972-8c38-ccdaece3cf73",
+    "name": "Play-Out Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0771a7ca-88d2-4038-866e-e174b7ec90a8",
+    "stageId": "8a140946-e2d2-4cc0-bbb7-d0bc233493f5",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "842bdbba-df39-4acd-b8bc-e202ca7bc50e",
+    "stageId": "16a1c5a8-fd9a-4543-bbcd-a87c4b369682",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "850cf505-89ff-42e7-bf3d-e2c48fe2541b",
+    "stageId": "6f5b2b6b-6f13-4cb5-a96b-456254fb389f",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "27647bb0-f56a-4b12-84da-e2e83b1fc1c8",
+    "stageId": "6168e8f8-7fcd-499c-aa73-81b8c005c766",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8961ac05-560c-49e7-a3a3-e37e0f513964",
+    "stageId": "d0b65451-61c0-435a-9b98-ff587b778aeb",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a43e2965-c1fc-4881-85f3-e3d48a3e6629",
+    "stageId": "dd4ba63f-226a-4267-a68f-337ee1c50909",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40119cf1-12e2-4d56-ae1e-e49dcb8ff257",
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e0944f0d-3b4e-48b4-91af-e4c865cbe0d5",
+    "stageId": "3a0bb4c5-f592-4bd1-a02e-8b9c00f7be09",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3a883072-700c-4cc6-a57f-e5f3de7f7483",
+    "stageId": "996b1f02-e23f-42f6-b757-5edffce7f897",
+    "name": "Play-out",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5585e6d3-1e19-4c44-89df-e60fc7854c55",
+    "stageId": "80c98c0e-a183-4ec0-a583-262205a14c6d",
+    "name": "Play-Off Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "198cfb86-1377-467f-b89d-e672de200aa1",
+    "stageId": "c313d9c3-7a5b-4a95-925c-7b43c501cda7",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "66cc894b-7e11-4c3c-8d32-e6eceaf2b171",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8b32556c-8d5c-435f-be47-e744ef1d245e",
+    "stageId": "cfa9ce23-dc7f-4571-b4bc-f35b4e36c238",
+    "name": "Sezon Regular ",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4acc8cef-f48c-4df9-9715-e843607f1aba",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0fde50a0-31da-4e63-ac5c-e9b0eb0b5c6b",
+    "stageId": "11d5db76-8eb3-4fd9-b8d5-e584cc9d9ee1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2fd59425-7f41-4180-bf7e-eb4e893b46e7",
+    "stageId": "27a1dfe8-eddc-4d06-8e2b-0b6c5fff182b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d3c13b12-23d9-4745-81b0-ec6b35be778b",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b94a348b-55b8-44a2-8f54-ecf2f7bd5064",
+    "stageId": "42f8914f-108a-427f-9ad0-569756eb07e6",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9482ab7c-009a-4588-a95a-ed83f94726a4",
+    "stageId": "b1542685-ab95-4381-8394-bfba4c66a5d5",
+    "name": "Baraj promovare SuperScore Liga 3",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9cec2dd6-d097-4888-9c27-ee50387b23a5",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e07a99f2-8eba-4a7f-91d7-ee719dbb56e3",
+    "stageId": "0d8279d1-6a98-427e-b0da-bfe4de5a69c7",
+    "name": "Grupa A",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cd8c590e-481d-49b5-ba66-efa8f15f621b",
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fd4cf384-08b6-407b-afb7-f128259dbabd",
+    "stageId": "98a82534-3bd1-47b6-8e61-3fec99396b8b",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fa727711-eea9-410d-8a6a-f24654b6177a",
+    "stageId": "c8bb9310-420f-4de5-8f32-41c1c551742f",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "656e606f-293e-4a92-b2c9-f5503d8cb444",
+    "stageId": "79bcd1ec-6737-41ae-bde1-619e8ba04f23",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4083a068-1bfc-43d6-8bc5-f602921be75f",
+    "stageId": "074e0636-fce9-46b0-988a-db9162f28147",
+    "name": "Serie VEST",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9d654304-c5bd-48d6-8e3b-f6544ed27183",
+    "stageId": "d0983371-0163-4d6a-aecf-f73ae5957fe7",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "de0d816c-301d-47ca-9f07-f7da377dd237",
+    "stageId": "f4bd11df-6b7d-45b6-a945-f1918b79d9ef",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "13e4f729-33d3-49a9-83ca-f9643a9039ef",
+    "stageId": "d67e877a-74e9-484d-b80f-6cf8e07a608d",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0bd29c1d-62a0-4623-8c79-f97185afcfb7",
+    "stageId": "1d618df3-568b-4e10-9c02-a7b3448918ea",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ec1c50ea-97f5-4d85-9f1c-facf1d959b5e",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d2772fd4-12b2-444c-8f95-fbc34a80f197",
+    "stageId": "cf002e4b-3fd4-4064-ad49-b35568b927f0",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "33ca52e8-7017-41bc-8288-fc2528cd7fd7",
+    "stageId": "bee38695-a680-4b0f-8117-1ea8c822b491",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f218f39c-71ff-40e2-8413-fce728ef6032",
+    "stageId": "1601fb24-abc9-4318-979a-0cd34a7fa96c",
+    "name": "Play-Out Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "73b2c275-08c0-4210-b4fd-fdf1b18e6dc7",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "47df06e9-ba50-4b24-b072-fe1af3215573",
+    "stageId": "d0b9c92b-9336-4171-90ed-0147d48b20b1",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e7999c9a-5222-4115-bf05-fdaad3e1a2dd",
+    "stageId": "5eaf3298-e9cb-4fc8-9dac-c2d4102c9c47",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4d823eeb-0204-4c16-bb49-febe47f34d7e",
+    "stageId": "fe313053-d68c-41d1-abb7-245192566ca8",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c338cedb-3735-4867-a9ea-ff8e3c5e9bde",
+    "stageId": "141438b2-c156-437e-9c1b-d87d7822fe1a",
+    "name": "Play-Out Est",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1c11bac8-3b8a-42a2-b1ed-ffa90ca20cf6",
+    "stageId": "0d27c668-7514-4c95-82b7-4183ed772c3d",
+    "name": "Serie 1",
+    "orderNo": 1,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fae7472a-9041-4f48-8a89-fde96eaeb6e8",
+    "stageId": "4016772e-c1b7-4de6-a984-2545112b38d4",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a1c70f98-02b7-44d6-9560-fa3013448809",
+    "stageId": "40f5d10d-d103-46e4-9fa4-ed3443e807cf",
+    "name": "Liga 4 Juniori Consiliul Județean Sălaj",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "333df9c9-4ed1-4997-b4f8-fe38ebf66a2e",
+    "stageId": "24d0d577-0276-40be-8cf5-166968e466ca",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4f2cf66d-1dae-46fd-bc8e-fd340878996e",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eb0a2d1f-d138-4b9f-bba6-f85f97f8cc10",
+    "stageId": "687cd4e5-474b-4dd8-9ab5-737a53fc956e",
+    "name": "Seria Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a85fd62d-9f8f-48dc-8514-f880cd1236dd",
+    "stageId": "fbda1f79-247d-451d-ab4e-ee86cb9f8f09",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0eb91f37-6b10-4745-9e0a-f734b1a81143",
+    "stageId": "a3c39cbb-7d7e-4d1c-ae78-c51cc4884953",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "861da0df-a7a2-4720-ac4c-f7baec2a585b",
+    "stageId": "fe313053-d68c-41d1-abb7-245192566ca8",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "368f34f0-6e55-4ec8-9c38-f5874e9cacef",
+    "stageId": "07f2aac4-76f7-45fd-869a-8032fda1fe82",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "63dc07c2-d882-42d1-809e-f1dfc81f3d34",
+    "stageId": "6b3930c5-d854-4193-8d40-304d5b2aba59",
+    "name": "Turul 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "908e9939-9153-4ed4-8263-f5436958131d",
+    "stageId": "fd99d8d0-72af-4ea1-bed8-38e1eb6b791d",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "12b6445f-54fa-422a-a658-f14a2edc340d",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f6bda4f3-5d91-4913-8e5d-f4795ed48d8f",
+    "stageId": "3f0e6cd7-12e3-4631-b3bb-01a034b6e28b",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3c7257c6-19ab-4a71-8115-f4cb8ec9debf",
+    "stageId": "80c98c0e-a183-4ec0-a583-262205a14c6d",
+    "name": "Play-Off Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f6e0b2af-c070-4cd7-b4f3-f0738a50f1f1",
+    "stageId": "be03824b-9ef7-4d94-a0c4-eabdc4b1b436",
+    "name": "Play-Off Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "34e51fa0-e32d-48ea-9a99-f10b0787909a",
+    "stageId": "9b5032b3-1fa3-49b6-be50-b6ea5f5b0bb1",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8d298add-16fd-44e4-9ab4-ee50fdda7558",
+    "stageId": "7cc1db38-5079-4720-a904-189dd55a5636",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5c178d0c-909a-4272-8d61-ed9a28074b56",
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "adfb99d0-589e-4bb0-9b1a-ecc66d04906f",
+    "stageId": "943aca43-128a-44d3-8328-af2dc0d538c6",
+    "name": "Play-Out Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9ba59e38-5972-4bb0-934f-ded1c4535a72",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "09e1e65d-a0d6-411d-9606-e8b73491c526",
+    "stageId": "eef0574e-6c94-43e4-a873-4fecc421b095",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4de1e104-7244-49e2-9322-e935c25af329",
+    "stageId": "01dd7860-4466-4530-adca-e402748b159d",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2ae01196-0768-4ea8-a021-e95de081dee4",
+    "stageId": "db4c351e-7ebe-464d-928d-0128813d8d40",
+    "name": "Play-Out Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9d343504-0a30-4661-95fc-e7f7b843ca63",
+    "stageId": "e6d1f79d-0b0d-448a-ac06-95f189005fc5",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f82a60b1-b0de-47d3-8d3d-e67511a9391d",
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d2353916-77a5-4cf7-88ac-e199453a65e5",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S1 - Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "92c0daff-fbe8-4ca3-9ad6-e1a6da10f894",
+    "stageId": "ca344f5c-fa27-4017-9ab1-781fc9771410",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "83477cd8-082f-45d7-8318-dd7f82ad1ca6",
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cbbe0992-ff92-44bf-86db-dc2b38c91266",
+    "stageId": "c9ac7b78-24c6-4950-8a61-834466c102f7",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23b42f35-5849-48bd-9ada-db492b80b46c",
+    "stageId": "28aa10d1-fc84-496a-bf87-a78d0a865225",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3b0a8908-9678-47a7-bdb8-db508e3c8337",
+    "stageId": "d207338c-6428-4adb-9840-cce15d5b3350",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "69d697a8-09e7-4201-937c-c90b02655f8a",
+    "stageId": "dfd7b129-0d1f-4ae2-90e9-b66a17f25812",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0baea74a-5241-494f-b650-daf363de7623",
+    "stageId": "54125040-51e5-4c65-ad31-31b328deb0db",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b0570de8-3ff6-44b4-b3c5-d60b41a28163",
+    "stageId": "5aedc0e8-c06b-4f9d-8437-d895c6ce0a64",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7dd7f133-39ff-4b83-961f-d44160238fdd",
+    "stageId": "fb0e5dbf-c4b9-44e6-94ec-72a20143dccf",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ba01adea-89a1-41b4-93ee-d12a0bb9efe7",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "382c6adc-31a5-47cb-98e2-cea7c176265f",
+    "stageId": "c4c4cda7-7c71-46e6-acac-f014a020a76f",
+    "name": "Seria Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6216e033-51a8-4a5c-a582-c9ec2bc0d7a6",
+    "stageId": "8984b272-d58c-47d9-8c53-6f24c4a627ac",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "08aa8cce-5696-4a0c-a95c-cacb755604c4",
+    "stageId": "f5c529c4-1ae4-4cdc-90f1-130d90f24d83",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6a5d4919-eca5-4edb-a58e-c9ac9053f370",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fad1dec1-e134-4ee8-b186-c6eb6b336a88",
+    "stageId": "5b9bbfc6-1a89-471b-bf9f-9ca3b7af749a",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2981df5a-9a29-41dc-b942-c70258df962e",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S1 - Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b0b9904e-4b9d-4b10-9a06-c47a790dc3a5",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da822d5e-261c-48fc-8917-c1665fc20af0",
+    "stageId": "0032970f-d229-464a-8759-9b47c6ac980b",
+    "name": "Seria Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e613358d-c16b-492a-9fd5-c0531b22000c",
+    "stageId": "11a22648-79d9-44da-8bc7-e532aa6dc5a3",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7e7f7542-5a0b-45cd-a3ce-bab5919e9f76",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "15ff8995-023e-4582-b7e1-bb5b0eb95b83",
+    "stageId": "5149ece4-5d37-4594-bead-8c17f09b96a1",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b3fdc321-77f0-4de0-aa32-b5e889029290",
+    "stageId": "c313d9c3-7a5b-4a95-925c-7b43c501cda7",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "17095211-7e4b-4e9d-b74c-b6440db19e95",
+    "stageId": "65c67116-5324-4d49-9836-b2c3d2ff5ad2",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "582227a6-7950-4dc3-b3cd-b3e27e9ed7af",
+    "stageId": "8b3d5c4b-b51b-4a63-ad2f-22cb54726e00",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "83cd8ba7-85cb-453a-8c1f-b2a893e6573f",
+    "stageId": "332e0c6f-ff59-4c3b-a90e-896013524474",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ec1ae80a-0ad8-45fd-987f-b14b37523ef0",
+    "stageId": "6407a2ab-8691-484a-9388-91c12498f27e",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "980c7f9e-93ff-421a-90cf-ae2759eca685",
+    "stageId": "d0b9c92b-9336-4171-90ed-0147d48b20b1",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4939aadd-6281-4c36-92d3-a9e27883c6e5",
+    "stageId": "4e5b038a-e5db-40b7-8ea6-6a1556bc1a4e",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c8cbc41d-880c-4f3d-9945-ab3f111f3849",
+    "stageId": "9361322d-2506-461d-a3c7-3adf1245c84c",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "dbae5311-4735-4fb3-bf92-a6603c7e93a1",
+    "stageId": "aacc835b-0a85-4f4f-b6d9-f0c71583bc2d",
+    "name": "Grupa B - Est",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0ac94aa0-d9a5-4c0d-84dd-a91219fd352a",
+    "stageId": "b5d7b7bf-974b-4c82-a0e3-8cbe65eca7df",
+    "name": "Serie Mediaș",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5ba449cc-2172-4f21-b337-a54ef353c1c2",
+    "stageId": "92d9e332-b5bb-4ae3-b32a-eb0ee957d490",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b1117a2e-f637-41cd-ae36-a2fd7048fdd7",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S1 - Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "96edb3f1-fbc4-4f50-8719-a294f458e345",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "34a9fa67-b57b-496d-8ef3-9d37a25ebb17",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S1 - Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da0b6477-7be4-46f8-ab45-9d048a41904e",
+    "stageId": "f4bd11df-6b7d-45b6-a945-f1918b79d9ef",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7a811799-ff8f-43e4-91b2-9b3554c30970",
+    "stageId": "14107faa-f7bd-425b-bdff-03b6afc23287",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b9504e17-4b67-4d19-9f99-987027141163",
+    "stageId": "1ca94f2d-2ab3-4e0c-9e53-873482f39606",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4b4b91fb-70cc-45e4-8303-96c29e3306cc",
+    "stageId": "438568ab-1b74-4a24-a45a-80c352552de2",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e55f1c3b-4a07-4629-a13a-95ecc013805b",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "52c37abf-1925-4585-8a8f-935a4ed91ad2",
+    "stageId": "866afa19-eddb-4b91-bbe8-ba94967a829d",
+    "name": "Play-Off Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "42adbc2c-c614-4c4d-aa04-93027fc2b04c",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c29a8118-ef9a-4429-a7e1-9348198c2057",
+    "stageId": "074e0636-fce9-46b0-988a-db9162f28147",
+    "name": "Serie EST",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b9edb10d-d770-4e46-8ed2-8a573ad11a06",
+    "stageId": "42eb2734-c2dd-47cd-9859-d10e927c205a",
+    "name": "Play-Off Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c1b8fda6-575a-44e2-b4ac-8d88bf0ccce0",
+    "stageId": "f91a78f6-9c21-4f6a-a4e6-dd8f5488b813",
+    "name": "Play-Off Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23a03163-42fc-4b14-a77e-8f3fb4ad2fde",
+    "stageId": "d7efdae7-aaf7-4041-8787-3a7ce039d751",
+    "name": "Play-Out Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "77d208d8-5732-4dd8-8a37-9015b3d0867f",
+    "stageId": "0b9c8a7f-c827-478c-b865-ffb2edf0c6dd",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1ad50f1f-6e25-4814-bb6c-902240bf1b59",
+    "stageId": "27a1dfe8-eddc-4d06-8e2b-0b6c5fff182b",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "417e145d-1b70-47ed-acd5-890a8348e390",
+    "stageId": "1601fb24-abc9-4318-979a-0cd34a7fa96c",
+    "name": "Play-Out Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f3702091-39ff-4c17-9b34-8797e0cafd02",
+    "stageId": "5bbfa065-91c7-419c-aa16-bba13feb7728",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f74137dd-a1a0-4eff-9218-862950019cbe",
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "10c5291e-d00a-43a4-b562-874131c1653c",
+    "stageId": "868c7b22-072b-4d51-836c-c42253309730",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "72aef672-829c-4106-883f-84361f07b0ef",
+    "stageId": "3134dd36-b9cf-4e4f-b285-f1007395f407",
+    "name": "Serie Mediaș",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "829e5f16-710d-4530-8180-369b9716a860",
+    "stageId": "717cd27c-1170-4f09-be75-f0d15f722365",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "279d9a2f-5838-42f1-a6e7-338ec52f1d29",
+    "stageId": "141438b2-c156-437e-9c1b-d87d7822fe1a",
+    "name": "Play-Out Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "944bcc83-b8f5-47a8-8b4a-33d3b93618c0",
+    "stageId": "155747a9-ef14-4e85-a38b-5be8698c4220",
+    "name": "Grupa B - EST",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a12988e4-e978-46e0-95fa-2f48203df97d",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fcc1383b-0969-42bb-b138-2e9e203169be",
+    "stageId": "30da5c28-55e6-4a5d-bd4a-e17a45fc39ab",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9b8ab425-7997-453e-8ed2-2c8036a8495c",
+    "stageId": "970ea04b-fb98-42d2-9c4d-66218621a9bf",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fd587c71-1be1-4800-8364-2ccbff9e3339",
+    "stageId": "f266cb5e-b365-48ae-93c9-e06de4441b43",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5dfa4489-6b2b-4bcb-884b-2be4ff90b736",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f877e758-ad1b-41ce-ab99-2c560ed0d552",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1d1da1f0-883b-4413-a70e-287e18053ef9",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "916028ef-6ee5-4f09-a950-2b1ef4ba8740",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "88f06b16-db8b-4b95-9fb1-29dfdb45a56f",
+    "stageId": "b025c572-4ab2-4fca-8b69-07eb2d2e1002",
+    "name": "Play-Out Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "10e9b701-d274-4c3d-b1b1-2a374268541f",
+    "stageId": "b9e8b29b-35dc-421b-bb39-3b423c0950dc",
+    "name": "Grupa B - EST",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b3a62a7c-6f0e-4694-aa1b-26f1373e23ab",
+    "stageId": "6f5b2b6b-6f13-4cb5-a96b-456254fb389f",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "548001b6-3c61-45e6-ab41-2706be2b1015",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "37821407-00ab-44bf-b0eb-258e1819657a",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5864af7b-23b5-432a-82fc-2601d89e7c5a",
+    "stageId": "175b14df-56c2-45c9-b9f7-598f2bacd4c1",
+    "name": "Grupa B - EST",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "608be248-a832-4c88-b1aa-2662de36ba05",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 1 - Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b942b0a2-bafc-40f7-bf02-24350b25fddd",
+    "stageId": "41ea5673-d4b5-4835-a843-2facdae6aee6",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8232ccbd-817e-42b5-abdc-1b51ceb19bf2",
+    "stageId": "3dfe17b5-3a4e-4d1e-82df-e7e1f774609a",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "47ad21f8-44e3-47cc-9b7f-21a51a0b074c",
+    "stageId": "51e77c05-130e-41c6-b47d-d9fd68c2537c",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f8e68de2-eb48-4ea6-8a68-222eb08ac286",
+    "stageId": "fa55c910-7037-4b63-8d91-6a28f3efdb2e",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "55192abe-08e0-403d-91b3-23185e8c56dc",
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d5b5d9eb-cec6-4770-9f52-1ee35a9090dc",
+    "stageId": "96621802-403e-4dee-a792-57f43ab6e834",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e34b44fa-ebbb-47d2-945c-1ee8b747570d",
+    "stageId": "a82133ec-4ca0-4024-b2cf-f3ce50ba604c",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "27d7e938-2605-40a3-816c-1d31c7cd7566",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d86a3c2b-ad5a-45ea-8830-1c40dfb9f3f7",
+    "stageId": "99a235fb-657e-41ab-a409-ac329c40a8f5",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "dd332cb4-9741-4bc3-af8a-1b9cdf7aa1ab",
+    "stageId": "7e81d93c-f879-46d0-8904-bcb0cdcf6293",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a22dc05c-2632-441b-85ac-13eb0641f97b",
+    "stageId": "45f3b9be-0f00-4937-9f55-066d73a227a6",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f7f66207-599d-4b83-990b-166468c85fc1",
+    "stageId": "8f822609-ed21-4972-8c38-ccdaece3cf73",
+    "name": "Play-Out Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a59c8ebf-5ded-49a8-e79d-08dd5bbf009d",
+    "stageId": "44b0bd45-1ff3-4c4a-99e1-c9472a8a9225",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eff29b5e-2bcc-4e0e-b21f-02646ca013a4",
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9fb80c98-a837-4ce2-9d80-0552976ff4ac",
+    "stageId": "b264d78a-bbee-44d5-8120-e2ea61bb82c8",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0e1dd411-736f-491e-3a92-08dde721af4d",
+    "stageId": "e838b744-8bad-445d-a4b2-8cfe46211467",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ca8cd4bf-f791-401a-bf51-08dde679c567",
+    "stageId": "1856d7c6-091e-421d-83bd-1006423c453e",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8071fbab-45ff-4c8a-fc41-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 1 - Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "95eb6c61-e6cf-43ed-d721-08de883f4fad",
+    "stageId": "c1e9f11a-3837-4d3f-9c62-a4d1975758e8",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0d0143cb-a641-46c3-a9a9-08dd4646826d",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4aef4a1d-1349-4b48-e361-08de79032312",
+    "stageId": "44c5b26c-c8fa-4ffc-bce6-131388888cb9",
+    "name": "Play off",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "778f3a05-1264-4894-9d79-12518d1fcef2",
+    "stageId": "7a26c716-9c7d-408f-84ef-dd9eb52f86d1",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5269e75c-8ef6-4786-b035-11abf0f3e3f9",
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e13081f0-940a-4966-aa40-0f6442855109",
+    "stageId": "6ed55f2b-9c75-482c-9bf5-3b2a6c569cf8",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7a5d7159-09a3-4c71-98fc-0e40cece1df2",
+    "stageId": "6095e554-5d51-48dc-8a6e-017f9c5f7e6a",
+    "name": "Seria  Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d572abe8-7703-43d0-a6fb-0d2efe93d573",
+    "stageId": "09733f98-3845-4ef8-8379-cfdb8484a62c",
+    "name": "Grupa B - Est",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "daab5058-a266-4aeb-8502-0d4f88025743",
+    "stageId": "1949ae74-7135-4e66-bb81-3a98ed378c5c",
+    "name": "Play-Out Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e5c8303a-7d96-4b16-3d37-08defa9bc708",
+    "stageId": "27cf30a8-fd59-4f70-942c-2db03beb0474",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f12b11ab-84c5-4eb4-acd1-08df053a7b98",
+    "stageId": "f6d23bdc-eb35-4802-9f9a-806178337c02",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "31d1a73d-08c9-4762-00c6-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 2, Nord-Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bfe7d09c-84c8-40a8-9e2f-05d93fc06dd0",
+    "stageId": "c53f9bf6-8811-4e31-aa4d-2f72918fa867",
+    "name": "L5 S2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "75d757cd-8ad5-4c03-8768-08df2a1630f2",
+    "stageId": "2695b708-1cfb-42a7-a034-c7a997e21b0a",
+    "name": "Seria Nord",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "61a8e6fc-e681-4fa1-9622-831442008a93",
+    "stageId": "dfe756fd-f8d0-43ad-9edf-e8cb2fdc2d6f",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "41554323-b4fa-41bc-81cb-7ad1af54d20c",
+    "stageId": "3f3fa60b-4fe6-4a8c-9216-324c32a322be",
+    "name": "Play-Out Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cd28411e-b439-4691-b74f-7895e3c53571",
+    "stageId": "67b22138-80e4-4ced-9f07-08a43991e9dc",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0ff09ed7-4259-4902-acb1-79135d7b5d5d",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "60a49d19-c3c0-4dfa-97f3-7678303087b0",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "02f1b47f-dcdc-433d-8eea-7696295ed3aa",
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f737be8e-f8d6-49c3-b643-744f6c62043d",
+    "stageId": "479af5f5-ed01-468a-a788-cbd0f6727aea",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b38a8fdc-c18b-4625-85c7-707a0ddef3cb",
+    "stageId": "5eaf3298-e9cb-4fc8-9dac-c2d4102c9c47",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7a45c9b5-247d-4c10-8b1d-6b0c02feee7f",
+    "stageId": "218dffd3-0db4-471e-a158-5185854b8fcb",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b2a8915a-1ead-4764-b977-70d8d225a2fe",
+    "stageId": "b2f6eba8-0a57-4dd4-861a-ef5caaa37045",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0fcdb0a8-d4c6-4f7c-a098-6d2570eef7d7",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6237b85f-a07c-4005-8bf0-673e4e33b99a",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7eec8a83-b6d0-43fb-b76a-6614c94c2d07",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e1f491e4-4efc-4346-9f85-6856a5638660",
+    "stageId": "e294a8fc-0680-474b-8488-745dcd238c43",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7a99091c-c5f0-4f62-919e-67d413be6eab",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4613391e-9c79-4c15-9222-665d623df323",
+    "stageId": "937018b2-9870-4e4b-8afa-aa42017e7c6e",
+    "name": "Play-Out Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2d974053-9af9-4730-89ae-60a37d2a87f2",
+    "stageId": "7056a62e-ff21-4ab4-9c10-1c7cfb7e90be",
+    "name": "Play-Out Vest",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e58b48bf-3f30-41a8-a1f4-62714153078d",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43c66c9d-6687-4207-8abe-617463e03080",
+    "stageId": "f2662223-17d9-47d6-bcf3-c9d14d610652",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "632bad26-07dd-4e16-9460-6198ea0eb5ab",
+    "stageId": "b0b0d9d4-3fb6-4b20-b778-9ba8c7ae6987",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1ed35e50-8f1f-4391-b591-5d7a6ea28293",
+    "stageId": "f3019216-cf7e-43f5-a8d3-22db753c1c86",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e95d8e89-9bde-46ff-af0c-5e49541feab3",
+    "stageId": "9afca0a9-c95a-44ee-a70c-a6449d32969e",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8c5806a2-2967-4744-9cf6-5e7f37e2cc44",
+    "stageId": "6174c0d6-4378-4ac9-9544-31d330a6f3dd",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6e4651d1-8d98-4ffe-8c91-5f0d1bc8e384",
+    "stageId": "909db411-18aa-4902-8927-49316d076035",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9a603dd5-3c6b-4504-b100-5b6cd476ad30",
+    "stageId": "7adffe0f-7276-4217-a72a-c33a12c07517",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1317f745-2462-47b6-8a6f-5b75f19b60e3",
+    "stageId": "4b68de23-88e0-4578-9a06-faa9e2442b73",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1977718d-b9e2-42ee-8994-597d6e60a2b0",
+    "stageId": "7e0e09aa-988c-4b1c-be8d-b50b11f38019",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9ebedd00-6002-45c0-9f3f-57f8c947da27",
+    "stageId": "1fd80d94-ba0c-49fc-9084-da9eaa4d7f49",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3215d180-b84b-497e-890d-57b079038cb1",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2d3f75e0-708c-4d3c-8b54-59036a799750",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Serie 8",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6fc78dd1-b662-46fd-929e-574e491e5ee8",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 1, Nord-Est, Grupa 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6b0c8b0e-e363-4725-8685-5005dd913cd0",
+    "stageId": "35e11e5a-470e-4a7b-bc93-5561db466638",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a8c0a650-908a-444a-9b6a-52479d5f1302",
+    "stageId": "9606c0b7-fbcb-4e2f-bcc8-6c91c92b7bd0",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7f13f455-1172-4b1d-935c-514e99e894b5",
+    "stageId": "f53c05c9-c652-4a21-b20b-9034fc39cedb",
+    "name": "Play-Off Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e6159d71-c617-4937-8146-4ecb53087cce",
+    "stageId": "10108160-b446-41ee-be9f-e6cd7d111b70",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "811735f8-10e7-40f2-a2ac-4de3c5a0e0e1",
+    "stageId": "dff808d6-1948-471c-94e1-814b034ab7c5",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8b2edb01-ea2f-4934-a7c2-4b303e4b9562",
+    "stageId": "96726c7b-68a8-4855-981e-a45c0836c27b",
+    "name": "Grupa B - EST",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2b1c9de4-16d1-4451-9117-48986cfc42d8",
+    "stageId": "8ebca92f-2675-4747-b885-f0a8e5cf7ca0",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "917e2b44-cc1c-4ebf-a666-497f498e9751",
+    "stageId": "c950c1df-a4fb-4b08-9fac-3eae640a616b",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cc4f0e2b-fbbb-4900-8eee-481dcb56d4a7",
+    "stageId": "881a6d17-1a7f-4c25-8e63-47fee15799bb",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "28535cfb-03bd-423f-bd65-46463d873bdc",
+    "stageId": "4e4e4eed-ebc1-490b-893a-cab0d64f5838",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "abbc6545-d468-4fbe-8707-433dc8ad006f",
+    "stageId": "60ff4ed1-d67f-472f-a1ea-6cb83c3294dd",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fa14b1fc-8abf-4bc5-9710-405db50534f0",
+    "stageId": "e78d8800-a4d1-4c7a-b230-4b6b56b58968",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1aa59a2f-1ac2-4b9c-9420-3e5a81db41c1",
+    "stageId": "e1fb89ed-0645-4d52-a35b-cddb98674d96",
+    "name": "Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "674a6c62-4fc4-48b3-8528-38630ffa3d7d",
+    "stageId": "a6ab1250-122a-4eae-83c3-50f0462b95bb",
+    "name": "Play-Out Seria 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "79f9f955-765b-4d31-a22c-386d87a07a5c",
+    "stageId": "1e20cc25-9c8a-4f95-891b-30cfc1399ae3",
+    "name": "Grupa B",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0f04d727-b571-4f41-8d64-3258e9de8860",
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "name": "Serie 2",
+    "orderNo": 2,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e4121b2f-deb4-4049-a3f0-3981216f3efb",
+    "stageId": "35e11e5a-470e-4a7b-bc93-5561db466638",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "80dc8868-ce41-4ff2-ac3c-3ebbd1413650",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9b71e565-49fe-4814-83e8-3bd4878625a3",
+    "stageId": "b9e8b29b-35dc-421b-bb39-3b423c0950dc",
+    "name": "Grupa A - VEST",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da9159f5-e925-4f5d-aacb-3f78e1773822",
+    "stageId": "07f2aac4-76f7-45fd-869a-8032fda1fe82",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9bb66a43-e0a5-4241-b267-3f8df6749d47",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "74fdb6ee-61fe-4642-a03b-44961cca5ec2",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S2 - Grupa A",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4faf2d30-cd7a-4c06-bf0b-44e88cbcf6b8",
+    "stageId": "5aedc0e8-c06b-4f9d-8437-d895c6ce0a64",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "718c31b8-724a-4088-a8b3-48ae193b17d5",
+    "stageId": "09733f98-3845-4ef8-8379-cfdb8484a62c",
+    "name": "Grupa A - Vest",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "93563a5e-2c82-4903-939f-4be5e66a7289",
+    "stageId": "dff808d6-1948-471c-94e1-814b034ab7c5",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d13ff4c7-9faf-4cd0-93c7-4ee7fc782e87",
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3207ce61-c4c5-41fd-91d0-504480d45a24",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9abf85e2-3a70-4821-8d58-4eff04a7ebba",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "51af4e86-8afa-454a-ae3e-4c23793239d0",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4029c42c-ea49-4730-b6c4-5460db3ac366",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9d25e917-b6f9-4e57-bf22-5345670ba88e",
+    "stageId": "e6d1f79d-0b0d-448a-ac06-95f189005fc5",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8be23367-acf2-47b3-9a4a-527a1c86c4e2",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a9fa03fd-d6ed-465c-b19b-584fbd36ba6b",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S2 - Grupa A",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "05be42ff-2ce1-463a-b16c-55e9663aac6b",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "02518d59-9e45-43e7-a887-602c7be908a1",
+    "stageId": "5b9bbfc6-1a89-471b-bf9f-9ca3b7af749a",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f4fab577-2de7-490f-8024-59fc6aa01068",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S2 - Grupa A",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ecd23a7f-6ec0-4830-9922-5a9e1800e3e9",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6df3210c-1cda-47e0-baab-607d7d9e32fe",
+    "stageId": "e1fb89ed-0645-4d52-a35b-cddb98674d96",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e5ded049-8271-436b-9544-61f540b9b353",
+    "stageId": "6f5b2b6b-6f13-4cb5-a96b-456254fb389f",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2b5de59e-0f0b-4f28-9fc7-62ee68372a01",
+    "stageId": "14107faa-f7bd-425b-bdff-03b6afc23287",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6001fcf2-7efe-4c71-9a15-65feb945e02c",
+    "stageId": "9606c0b7-fbcb-4e2f-bcc8-6c91c92b7bd0",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8b672a23-4a03-40cd-9633-681451d798e7",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f40d42cc-657d-4aa8-b7f5-6dfe55d5302c",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a0ff5cf0-510a-452d-99c5-73d1b3c51751",
+    "stageId": "479af5f5-ed01-468a-a788-cbd0f6727aea",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b2524ef5-495b-411d-9508-7645d433bf38",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ae079e32-c47b-480c-8927-793eda6f085d",
+    "stageId": "8f822609-ed21-4972-8c38-ccdaece3cf73",
+    "name": "Play-Out Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "580f63c6-657c-47cf-9a40-7a46d414b197",
+    "stageId": "6174c0d6-4378-4ac9-9544-31d330a6f3dd",
+    "name": "Grila C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "dfca5ea2-3e0d-42a2-9295-823448516d21",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "891642ad-49f9-462b-ac72-816425f77500",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "336e849e-3bf5-478c-9137-7dce43159fde",
+    "stageId": "a82133ec-4ca0-4024-b2cf-f3ce50ba604c",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a0201dee-c851-4c9f-959c-8049b8b765aa",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "af2efb3f-d254-4c96-a3b5-7e4cbeccb51d",
+    "stageId": "155747a9-ef14-4e85-a38b-5be8698c4220",
+    "name": "Grupa A - VEST",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "88ad3117-bdcc-4722-a468-7c401009d14a",
+    "stageId": "7cc1db38-5079-4720-a904-189dd55a5636",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6df58ab3-ffd8-44a6-97c4-7c79c2361454",
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6efe3f3f-7466-47c9-b936-09fc1d37b8ff",
+    "stageId": "943aca43-128a-44d3-8328-af2dc0d538c6",
+    "name": "Play-Out Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "53fffcfa-cdc6-41c7-86c9-08df0d8ebe5f",
+    "stageId": "0b9c8a7f-c827-478c-b865-ffb2edf0c6dd",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4a5038d0-6059-41b3-c159-08df31218d3f",
+    "stageId": "e78d8800-a4d1-4c7a-b230-4b6b56b58968",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9b2ca164-fa47-481b-00c7-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 3, Centru",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f56dc3e8-66b3-46ba-8552-11b6defd882c",
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d12f41ef-4d24-4e8f-d722-08de883f4fad",
+    "stageId": "c1e9f11a-3837-4d3f-9c62-a4d1975758e8",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4a444759-26ba-4ca8-fc42-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 2 - Grupa A",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fe0f7dbc-40e9-4621-3a93-08dde721af4d",
+    "stageId": "e838b744-8bad-445d-a4b2-8cfe46211467",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "58ed7c74-d848-48aa-8984-08dd6eb31a90",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "73f90bee-76e6-4058-8137-016bcad4dc8b",
+    "stageId": "5eaf3298-e9cb-4fc8-9dac-c2d4102c9c47",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "115e098d-6cc3-43f6-b147-003fff130d76",
+    "stageId": "30da5c28-55e6-4a5d-bd4a-e17a45fc39ab",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b6400a01-ddaf-47d6-8fdc-06fe23fb8a82",
+    "stageId": "175b14df-56c2-45c9-b9f7-598f2bacd4c1",
+    "name": "Grupa A - VEST",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ae0c050f-f3bc-4f50-b351-0734df9536df",
+    "stageId": "67b22138-80e4-4ced-9f07-08a43991e9dc",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e61682ae-674a-4c86-aaca-1709fdaf3aa9",
+    "stageId": "1fd80d94-ba0c-49fc-9084-da9eaa4d7f49",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b9bf93a8-44f2-4fd0-bacb-19ce2d08c2a1",
+    "stageId": "1949ae74-7135-4e66-bb81-3a98ed378c5c",
+    "name": "Play-Out Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "97e74c7a-656e-43a1-8e82-255831516214",
+    "stageId": "fd99d8d0-72af-4ea1-bed8-38e1eb6b791d",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cdc653da-f469-4b30-a458-2c76dc8c9da6",
+    "stageId": "51e77c05-130e-41c6-b47d-d9fd68c2537c",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "00a12bd7-0874-4baa-b97e-2ea1446f9f47",
+    "stageId": "54125040-51e5-4c65-ad31-31b328deb0db",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "93ca3355-402c-4c3d-a468-302c10dcf264",
+    "stageId": "a6ab1250-122a-4eae-83c3-50f0462b95bb",
+    "name": "Play-Out Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e9d85698-c5eb-47f3-bea8-81c5640bdbe9",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b8eefedb-8bc7-4bde-ab00-903ad5959b8f",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2c58e6c3-423e-4b5f-b226-93403f862d7d",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "48172b0f-c395-48c2-b93b-947b5e8f5c61",
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "38d3c3ca-02ed-4ac2-b1e1-9092396fddf0",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S2 - Grupa A",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0e8f4717-5961-495a-8e81-90b20cf2fd77",
+    "stageId": "eef0574e-6c94-43e4-a873-4fecc421b095",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0c102ea1-27ce-4e95-817d-91547d9f2f9a",
+    "stageId": "db4c351e-7ebe-464d-928d-0128813d8d40",
+    "name": "Play-Out Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "61386533-2e95-4082-b310-9af58dabc0d6",
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "92eb7003-912a-4e6c-a5e2-a09807d47445",
+    "stageId": "24d0d577-0276-40be-8cf5-166968e466ca",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e928eab8-53e6-45ee-a302-9f99bf34a468",
+    "stageId": "8ebca92f-2675-4747-b885-f0a8e5cf7ca0",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e60ed90b-8190-4a53-8a2b-a8e038cf42de",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "59b1dfc3-d748-4d6b-9f50-a8e9441b4bb6",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "770bb879-b4b5-446b-9962-ab4e24d8d672",
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "19df2287-b833-407c-8393-add7674dabfe",
+    "stageId": "aacc835b-0a85-4f4f-b6d9-f0c71583bc2d",
+    "name": "Grupa A - Vest",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "863dac91-2bbd-4b0d-909e-b1ddbd1ef979",
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0355ff10-59ba-4f38-baab-b6614b7999ee",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "385ca47f-9ace-401a-a8b7-b6da20be1334",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "92faf6be-9721-4209-ab8b-b8f192084c67",
+    "stageId": "970ea04b-fb98-42d2-9c4d-66218621a9bf",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4df8c84f-27a4-49fb-b730-ba4432f3a6d9",
+    "stageId": "f2662223-17d9-47d6-bcf3-c9d14d610652",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8f5ba489-b5be-489d-ab50-c0a965d09a64",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a88a8962-5594-4d71-9ac0-bdb94b87f69c",
+    "stageId": "d7efdae7-aaf7-4041-8787-3a7ce039d751",
+    "name": "Play-Out Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c437d830-167a-42be-b061-c9cea19c8578",
+    "stageId": "5bbfa065-91c7-419c-aa16-bba13feb7728",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "90fb1bdf-a1cc-4dc5-bbae-cf49595ed2fa",
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c2a8e932-be2d-4228-a704-d8b469a4099d",
+    "stageId": "28aa10d1-fc84-496a-bf87-a78d0a865225",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "129a0207-07c2-473e-a395-d856e3e0f2ed",
+    "stageId": "92d9e332-b5bb-4ae3-b32a-eb0ee957d490",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bacbe478-23e5-42c5-a4bc-dc7c91bf253f",
+    "stageId": "96726c7b-68a8-4855-981e-a45c0836c27b",
+    "name": "Grupa A - VEST",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d828b447-ee77-4727-8fb8-dd998f91e760",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 2 - Grupa A",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0f8e3a4f-f71d-4231-8b5b-dea5f235d638",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8d977a8c-5537-4542-a357-ebc79918cea5",
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a76c1bee-2493-4cef-aecd-ec3a9c8a735b",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "590a1dd7-422c-4173-bd6e-f0f43a29b880",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23e7e738-df21-4452-b984-eea34156387c",
+    "stageId": "b264d78a-bbee-44d5-8120-e2ea61bb82c8",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4e4f0d07-6b77-40ce-98ae-f2794651ebe1",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d8bc334d-dc34-428d-99e2-f5d46e811995",
+    "stageId": "d0b9c92b-9336-4171-90ed-0147d48b20b1",
+    "name": "Serie 3",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8168e29c-93d9-4d0d-a3ce-f9fc421a70e1",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 2, Nord-Vest, Grupa 1",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "529c7c0e-2db6-418e-be6c-fd811ec290a0",
+    "stageId": "9afca0a9-c95a-44ee-a70c-a6449d32969e",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "acf81354-5465-4daa-b94d-fe3529a69eec",
+    "stageId": "f5c529c4-1ae4-4cdc-90f1-130d90f24d83",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9401655a-c418-4710-88e2-fe38ebc656af",
+    "stageId": "332e0c6f-ff59-4c3b-a90e-896013524474",
+    "name": "Grupa C",
+    "orderNo": 3,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1ea4f39e-537a-47ed-a408-f6b8b2c01889",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7065d5e5-19a6-4420-85c4-f485c5cae01f",
+    "stageId": "5eaf3298-e9cb-4fc8-9dac-c2d4102c9c47",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9a399cb1-aaba-40d7-ac84-f4865bd25f67",
+    "stageId": "d7efdae7-aaf7-4041-8787-3a7ce039d751",
+    "name": "Play-Out Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "23619943-9fcc-479b-9676-e6cf7da1b402",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "287d9c93-5c87-45d2-8da0-e62c2c614b3f",
+    "stageId": "9afca0a9-c95a-44ee-a70c-a6449d32969e",
+    "name": "Grupa D",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3c5e7e2f-8a74-4d31-8471-de75e52354fe",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S2 - Grupa B",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b419d831-7976-4033-8b98-daaebe67c2ff",
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0df7f0ba-c05e-4755-b458-d7520f9516d2",
+    "stageId": "5bbfa065-91c7-419c-aa16-bba13feb7728",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9444f59b-4a22-4527-9038-cf8f22d269e3",
+    "stageId": "943aca43-128a-44d3-8328-af2dc0d538c6",
+    "name": "Play-Out Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b2d0f834-81aa-4407-900c-cf9b60f1c7a0",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cb35bf02-6d3d-4d02-a510-cb71b312ee96",
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4850ab30-cf63-45e5-b5f9-c88437d9e665",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e568f66c-39d3-4f58-9175-c37a2c0fe55b",
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "name": "Grupa D",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "15a49003-f843-4746-85d0-bd4dce6833e4",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "48c8ec27-f0fe-4be1-bba3-be29d14a4936",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "64c6b7bf-78d8-4904-afa9-ba2cf7c47b5a",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 2 - Grupa B",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c229b3b4-7f17-4438-84a9-b26639786050",
+    "stageId": "1949ae74-7135-4e66-bb81-3a98ed378c5c",
+    "name": "Play-Out Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ec3c705f-ecf1-4b35-ae0b-b1857057dcab",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b1c57c0b-44a6-41b3-b941-ae323f832d9d",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f2c28dfe-a311-48b8-8ad3-abb81a5a95fb",
+    "stageId": "332e0c6f-ff59-4c3b-a90e-896013524474",
+    "name": "Grupa D",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "efa49683-6a3b-4cb0-ad48-aa963e9580d2",
+    "stageId": "155747a9-ef14-4e85-a38b-5be8698c4220",
+    "name": "Grupa B - VEST",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "abcff5c2-a8a6-45d9-a3c1-a4060ba9184c",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d48482bf-87c7-4f40-9fee-9d98a06557a0",
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1e5cba8c-71fe-4045-88d9-9ea8f8b8a60a",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5c79fb45-625c-4ff2-9b12-9f151b3ce3b7",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6f2c7bb9-26ee-4d1a-ba41-a2f6cca78d57",
+    "stageId": "09733f98-3845-4ef8-8379-cfdb8484a62c",
+    "name": "Grupa B - Vest",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2c7cc9a7-a9b9-4785-b001-9ba4ba8164c8",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ca2ba7f7-a02f-4c8e-bce6-90842d54d153",
+    "stageId": "a6ab1250-122a-4eae-83c3-50f0462b95bb",
+    "name": "Play-Out Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c098986f-e4f6-4605-bedd-8e0a0a08d43e",
+    "stageId": "6f5b2b6b-6f13-4cb5-a96b-456254fb389f",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b41744bf-12a5-4edb-850e-951760a942c5",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0f68d287-8f60-428e-83d9-8de9f78dbf3d",
+    "stageId": "8f822609-ed21-4972-8c38-ccdaece3cf73",
+    "name": "Play-Out Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d4a53a9d-7a7c-4554-b132-8b4afaec6ffe",
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cf87c35b-4fb1-4f97-ab20-8b6f80cf57b8",
+    "stageId": "96726c7b-68a8-4855-981e-a45c0836c27b",
+    "name": "Grupa B - VEST",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3667f665-cdbd-4149-9097-85c369f97bd4",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "426cdcf8-b596-482d-946d-3212aaf5ca6d",
+    "stageId": "24d0d577-0276-40be-8cf5-166968e466ca",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6434dac5-e682-4fee-ae84-34c1a02533e5",
+    "stageId": "30da5c28-55e6-4a5d-bd4a-e17a45fc39ab",
+    "name": "Grupa D",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4893bdc7-a794-44f9-bb69-2d847ba01bad",
+    "stageId": "d0b9c92b-9336-4171-90ed-0147d48b20b1",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5a326bed-0818-4abf-ae13-2573222e3907",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S2 - Grupa B",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2c0aa01d-25b5-4c64-b268-274ab50a47ae",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7a22b360-0325-458d-8dd3-27516b70079f",
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6572a375-5c10-4e5f-a3ca-28bbc512bf8d",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b918590c-850b-4111-a51a-1b3e4cbaa57c",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "673ddd8c-588d-450b-b7e2-1c551664d96d",
+    "stageId": "175b14df-56c2-45c9-b9f7-598f2bacd4c1",
+    "name": "Grupa B - VEST",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8e2c6e67-339d-430e-92e3-1d3fbb133235",
+    "stageId": "92d9e332-b5bb-4ae3-b32a-eb0ee957d490",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6ba73b56-5c43-4221-a4db-18bb98bb497a",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "95c16f24-7d35-40a6-84cd-1ee48aa5823c",
+    "stageId": "f5c529c4-1ae4-4cdc-90f1-130d90f24d83",
+    "name": "Grupa C",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "925807a8-a516-4eea-825f-1f1bf33730c7",
+    "stageId": "fd99d8d0-72af-4ea1-bed8-38e1eb6b791d",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "043b89b2-c775-4853-8c4f-203c2e151f68",
+    "stageId": "5aedc0e8-c06b-4f9d-8437-d895c6ce0a64",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4ca73b59-ced1-441f-8da2-230b2ecd7dbd",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "287a082f-bfc6-4404-a989-251a9bc5744d",
+    "stageId": "9606c0b7-fbcb-4e2f-bcc8-6c91c92b7bd0",
+    "name": "Grupa D",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6c4be769-5ce1-4a57-7cd0-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "90809514-4ee7-4f36-8985-08dd6eb31a90",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3e3492f4-7b4f-4828-3a94-08dde721af4d",
+    "stageId": "e838b744-8bad-445d-a4b2-8cfe46211467",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cdde7292-8424-47f7-fc43-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 2 - Grupa B",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ae161670-ad83-42b9-d723-08de883f4fad",
+    "stageId": "c1e9f11a-3837-4d3f-9c62-a4d1975758e8",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9bb69d21-1ef0-4053-9e2b-1286a16fa3c9",
+    "stageId": "07f2aac4-76f7-45fd-869a-8032fda1fe82",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9c657a9c-ce22-4d94-989c-0f2e87cdb0a6",
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a1b5a7ae-39df-484f-00c8-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 4, Vest",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "68f0b050-49a2-4136-b911-0c3f5bf1508b",
+    "stageId": "e1fb89ed-0645-4d52-a35b-cddb98674d96",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0f4639dc-23e3-4af5-8b85-7c97bbecee55",
+    "stageId": "aacc835b-0a85-4f4f-b6d9-f0c71583bc2d",
+    "name": "Grupa B - Vest",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "455d481d-dc7a-4a2a-8be5-7e601d6a49a5",
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "20cd3a34-60bf-4826-9e11-81711a124bd1",
+    "stageId": "54125040-51e5-4c65-ad31-31b328deb0db",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f73d539e-9a10-4673-9003-83b345eaafa6",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8663a753-3eaf-44ba-bd67-83bfb8186aeb",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0388de72-1fec-4786-84b1-750faaff97c5",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "132ef86d-5627-4d76-961d-7674b5b139be",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S2 - Grupa B",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eb3511ab-816b-4922-89ed-740c44d6dc9f",
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2fcce8a6-2e8f-47f9-ae83-70407482d2fe",
+    "stageId": "28aa10d1-fc84-496a-bf87-a78d0a865225",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5278bb96-fe91-4cc1-bb24-630888ffed97",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cdc5dc0f-f206-470b-987d-61bb3df826b8",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1845401e-19ea-47e9-abec-582d6d328d34",
+    "stageId": "35e11e5a-470e-4a7b-bc93-5561db466638",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "81ccb77b-39d0-44cb-97dc-58f413c2c7ae",
+    "stageId": "51e77c05-130e-41c6-b47d-d9fd68c2537c",
+    "name": "Grupa D",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4ab9ff46-1288-4ab8-8b5b-554906b62620",
+    "stageId": "67b22138-80e4-4ced-9f07-08a43991e9dc",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d04e7608-687f-41e7-84fd-55d8931422e6",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7bb95c70-3031-4379-9b8f-56ab416d07b9",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 2, Nord-Vest, Grupa 2",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "887f9289-24b0-4800-b248-4c3ca51c86d3",
+    "stageId": "b9e8b29b-35dc-421b-bb39-3b423c0950dc",
+    "name": "Grupa B - VEST",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "18cd34bc-cf5e-492e-97ca-4be92c6e4541",
+    "stageId": "eef0574e-6c94-43e4-a873-4fecc421b095",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f53a237d-40aa-4017-a6a2-4a050943fe0e",
+    "stageId": "db4c351e-7ebe-464d-928d-0128813d8d40",
+    "name": "Play-Out Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3ce3d662-f2ba-454f-b116-446bd55b8da6",
+    "stageId": "dff808d6-1948-471c-94e1-814b034ab7c5",
+    "name": "Serie 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "35e82cee-96f0-4a70-bbd6-444aaf14665f",
+    "stageId": "1fd80d94-ba0c-49fc-9084-da9eaa4d7f49",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fde65411-4c6b-41cf-a438-3aa5062fc269",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S2 - Grupa B",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "76f439ad-51f9-416c-a818-3cac443118e3",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 4",
+    "orderNo": 4,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "59ede97f-26bd-4221-983c-4066910488d0",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S3 - Grupa A",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7336c13f-22c8-45c6-912b-406a3a977c32",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d4a3d7dc-ed7a-4206-8e2e-47802b165db9",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "014900db-7ff5-4d33-807b-4bb05041e329",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "373fcbf7-70f4-485e-a417-63c5271b1ca5",
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da38c2b4-99a6-4d45-a3a0-7d92e1f073a1",
+    "stageId": "79a69401-6c9b-4be6-838f-1abc7325f58b",
+    "name": "Finale Baraj Liga 2",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "796d3c64-d85c-4919-b565-7ccaafca6c46",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e444326c-a298-4b71-00c9-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 5, Sud-Vest",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c245d6c0-3ff3-47bd-fefd-08df0bf84171",
+    "stageId": "9afca0a9-c95a-44ee-a70c-a6449d32969e",
+    "name": "Grupa E",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ea4504aa-3fe5-4865-9a46-1305ed95a740",
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0fd2054a-38a6-4207-fc44-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 3 - Grupa A",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d2629233-8015-40b4-8986-08dd6eb31a90",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0f6faaa3-3e00-4e39-7cd7-08dd66132062",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cb4474a6-634e-44d0-7cd1-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "448daa66-3304-48b0-a375-0699c1fb40d0",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9a939def-848a-446d-8052-05c008bcaa29",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 3 - Grupa A",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "dee30273-b205-4cd6-9dac-0022e8ebf899",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b88d199c-33ee-4600-8bd2-20f2ea513a20",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "25f4e233-9734-4e04-b1f2-1ee6eae7fe5d",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "22e78998-bca3-4acd-a6dd-1e18d43bb1dc",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6fd0fdd5-a3c5-4d4f-8135-1e7fdf9bc5b5",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "779a5b46-4045-41e0-997e-186c6e7ef705",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c2600706-ffb3-48f4-a6f2-1d2bbdadd897",
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "148d104c-a69e-481f-83d5-195c0d1161f9",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "74a9134b-69ad-438e-b7e2-2ba930ffd779",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S3 - Grupa A",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "32e16d93-0f63-4dce-a044-2ad0e7b241f0",
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0fd956a8-323a-44a4-b461-3599ae192148",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "62b89863-0ca8-4a4c-83ec-329f815c9f3c",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5deb2b13-e106-4dbc-8141-857fb1ebb117",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9b125c7c-2742-4a84-b905-874e9af33ff9",
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "30e68f3d-c136-49d9-b10c-96b95a13680f",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S3 - Grupa A",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "55ffccd6-7337-4bad-975a-9fb72ad3961f",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S3 - Grupa A",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b365c076-71a0-44cf-9368-a9bdcb45ea0c",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "68e3fcaa-2135-4584-b25d-a824805eb109",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40d4c57a-e607-4484-95c6-ae39d143337f",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1986fff2-d247-44f2-bd28-b271761e7f98",
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c92a83d0-b44a-4f50-abfa-b5ef0264fa54",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3b90b704-043e-4f1b-bd55-bc00e1376337",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 3, Centru, Grupa 1",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7b7b7b5c-d248-4833-a6f3-c0e7e73a89ad",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ff677166-16ab-4b30-8f47-c8ccd1c5ee6f",
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "name": "Grupa E",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "76fbb5a8-16fa-45e8-9882-ca2f46c7bf47",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "01134c14-523f-4123-b514-cd08e68eff54",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f24dc43c-13ab-46d1-8d22-ce3126d0727a",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b6417d71-45d5-44f7-9f7e-e4468b8e455d",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "317f38af-f926-486f-9e8e-e13445cbe618",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ca010bb6-f2c3-481d-82a6-e842a6ddc512",
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e732c6ef-cc83-429f-94e5-e9355744faef",
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "name": "Serie 5",
+    "orderNo": 5,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "debc95b1-c2c1-4235-a8a5-ea2693d90771",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 3 - Grupa B",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8261f3d1-3509-481e-9b66-e895222805ec",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a32a1dae-750c-4397-9a21-efff17b1fd5c",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c3ea649c-aed2-4290-821c-dc26b605961c",
+    "stageId": "b45bfe56-52f3-48a0-aa31-b184f5aeebe3",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "198d9c18-fba9-4a50-ab6b-f18c61bd975c",
+    "stageId": "b7840d14-142b-440e-8226-4bbccfd9d93f",
+    "name": "Grupa F",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "329519a8-de10-4bbe-8171-c30882756e49",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S3 - Grupa B",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "755cb846-1f48-47db-a530-d2560df58c68",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ee5744c1-91ea-4b84-aee7-bdd32fef07d6",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4bfed3a7-463c-488d-bc9f-ac27aebaf77d",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 3, Centru, Grupa 2",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8a3b5c86-f8e0-43e1-8419-acfe2e6b84f2",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "06bd2811-e06c-4759-9984-af40bce86f4d",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3e93743e-7b98-4ec6-a85c-aab313acc8c5",
+    "stageId": "6d47b6a5-3cb2-46e1-92f3-90ba4e9d0667",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1e99b98d-4dab-4ae3-bb2c-a6e71fa2d039",
+    "stageId": "9eb0130c-c153-493f-9653-12822b18975d",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "47e06d03-bfbb-458b-ab9a-a5dd67f0aa68",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9acfd264-9b9a-45b9-a607-9713dddf771e",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4bdc4812-58c8-4a1b-be45-930a5b8503f0",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7ceeffee-dfd8-4343-9511-954a14e4827a",
+    "stageId": "a22b6968-2d88-49b7-9a68-ecb323780599",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7cdb6359-2e96-4cab-83f3-9554a6aca217",
+    "stageId": "3eb9f510-01e2-42a5-9599-1662cf2e7825",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "32fa7b58-05a8-4f96-b4ae-32b9367213eb",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5be60853-898f-410f-910b-29cf5eb40b32",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7e46d4b5-b9ed-44c6-8908-27149d9ab2bc",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1a341118-cfc7-40d7-b480-26e0736df55e",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "810f980e-ad45-4a46-864a-19cb9c117811",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S3 - Grupa B",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a067f596-d039-42a8-92f3-01ff68754765",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2eabd81a-4e44-49bc-846f-055d69a9bb38",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "280f5d34-9503-4f51-7cd2-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d0368165-4566-4a8f-7cd8-08dd66132062",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c92e8b0c-64d2-45a9-8987-08dd6eb31a90",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "95e1763e-d31e-497c-fc45-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 3 - Grupa B",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1cc4cf18-4825-45c8-a0cc-134ba5c4beb1",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c7be02ea-a463-4cfa-846b-145fbe5b1ab1",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c65acb2a-8e7d-495f-8e5d-10ce5c69cff5",
+    "stageId": "384cc81d-a05d-4d17-941f-6f54b8c16310",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "858f4fce-eb06-42cd-86b8-0de3616f8e1c",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "262cd18b-24bb-480b-00ca-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 6, Sud",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b5d25bf1-de5a-4931-ae4d-0b23dd8d4f04",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b9c3f9bc-4dac-434c-1f3c-08df263998e0",
+    "stageId": "2334a59b-0e8d-43c6-a6c1-859e08fd34cb",
+    "name": "serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9676e080-f372-4735-87c4-7092788cc7b8",
+    "stageId": "c46e640e-3067-4b7a-8f7b-11ce3cbe0aa1",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "efe35907-ce39-4a60-96e0-7ae717d8465f",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S3 - Grupa B",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7c319e7f-8283-4418-9417-76aae7c9f373",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9902092d-4f67-4cc9-85b8-59afe46d8692",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "98acf74c-7946-4b36-90c7-607bf8ba8f1e",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "300411ef-5b07-450a-82f9-6965ccb797ad",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8834ad92-007d-4fb5-a45a-646bf772ee23",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "32b123fa-2e2f-4700-a475-470d85111352",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S3 - Grupa B",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "eeb7a042-2223-4e4a-8350-481d9125a3a3",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 6",
+    "orderNo": 6,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "439ab7ba-2b14-4b41-8003-42ec57e39c14",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1ba104c5-3144-4f60-a357-46c40ffa36e7",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c6007fda-1b8b-42d1-b74c-51dfd983b9a1",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7ff6e245-b5b2-42a9-8512-5bc881d1eace",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5ff37fbe-8438-4270-b932-5bd011d57e9e",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c08c9b99-8509-49e4-9424-655be0d1aedc",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8ca40610-a92e-41f7-00cb-08dee31d8b97",
+    "stageId": "357708dc-d04a-4e58-b0c6-fc09b0bd7334",
+    "name": "Regiunea 7, Sud-Est",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b0293ad8-9bb0-46e7-8d69-0f673cfd094c",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S4 - Grupa A",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8878e77f-1f9f-47a6-9e38-1072854195c3",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 4 - Grupa A",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "54fc097e-0bea-4f49-fc46-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 4 - Grupa A",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "2f87808f-1933-4b66-8988-08dd6eb31a90",
+    "stageId": "5e224d42-5e45-41e1-9fc8-76565bf5a1fe",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c8943387-e6f4-4f5b-7cd9-08dd66132062",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43b7c3b8-c0de-4d70-7cd3-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "320801f9-8249-45b5-8429-046e13d6e4e3",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S4 - Grupa A",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c42e77af-befe-4ea8-b643-008f26e0a3b1",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6650cfec-e356-4d79-8bf5-1959a79b04cc",
+    "stageId": "f644f7b1-25ee-4d3d-8429-afea084b07f2",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "527aadd4-0b61-4879-8443-26c465643e8c",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Serie 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c75140e9-5b00-42f4-a08f-273b694905cf",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "67e9a669-0b82-429a-bf71-2fbe6efb4ac9",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "36a91282-a8a3-49d5-8225-363d8cceffd8",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3319e290-df75-48a8-b385-36d7bca11dcd",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ebbabdfd-3781-4f5c-9213-35452fbd0c2f",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "20ccaa9f-1052-4bc9-869b-89f89f94e6a8",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "65a0bba2-b597-4f9d-bc24-a09bfd27efdf",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1b339a72-7258-4e18-8b95-9c7dd43d319d",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a6f7a1d9-fa09-4955-8569-ac0806ab2cbf",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cd7d7812-ef51-45a2-b6b7-b08ec5c21d0e",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S4 - Grupa A",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cf7d7c94-a56a-4073-b1a0-bf287e5b9210",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "11ffa4aa-8ed7-46aa-babb-bc84aec7ddfd",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 4, Vest, Grupa 1",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f3da3270-1017-49d1-b2ac-d5e5e15c8862",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bc6d5b17-7166-4319-8c9b-d4e931e550a5",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e2d4821b-b4ac-46b9-9e2a-ca558a8ed560",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c1b0aed9-f03c-489d-bb89-f4eaa9a88cdd",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "292949fe-7a49-4cb0-b187-dc7b354a3c5c",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "32091e11-6600-4517-a789-e4958695df1e",
+    "stageId": "f9b40a3d-3a5f-44b9-963b-8026349d8b05",
+    "name": "Seria 7",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1255e850-1375-4b7c-9feb-f0965236fbde",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S4 - Grupa A",
+    "orderNo": 7,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bfa5edf9-6851-4bce-a587-e99f5781dfad",
+    "stageId": "76158f43-fe56-4dad-a84b-9061a7e5b169",
+    "name": "Serie 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "bbeaf33e-e4cb-4fd9-b348-f7d9dca8ed67",
+    "stageId": "c82c48e1-dd3d-4885-bfe9-030a74ab00db",
+    "name": "S4 - Grupa B",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5365fda4-2ef0-4fa9-8212-f7593514a116",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "118ae88d-d71a-46a9-8fa3-ffceef39a3b5",
+    "stageId": "1c77bbdb-2029-4bcf-bdf1-5e25ad1748d1",
+    "name": "S4 - Grupa B",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6ca9a79b-a68b-43dc-ab3b-b7c8626f8207",
+    "stageId": "8bcd91b5-3c93-4e2c-bad3-d265e10e2e53",
+    "name": "Seria 4 - Grupa B",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c813f30a-253c-4752-bf78-a2b8fda688f1",
+    "stageId": "015eb685-ad5a-4afa-af65-5809d8c9d0da",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "81259cf0-009b-495e-a23d-aa06ee8caf0f",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d8f3a1c5-4d39-4ad1-a84a-aa2a630723db",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "da76b43b-ace7-4006-a105-a837bd5c29be",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "95327331-bb27-4184-8a9c-83ffb5849dfc",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b36aa231-eaa4-4aa7-8e4d-33adfe665a0f",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "8323e845-194a-4715-aa5f-2e56780fe5c0",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a2ee32f1-a754-4201-9d02-2b260f974b8e",
+    "stageId": "ef5d42bc-7ab9-4cfb-8c35-cd45687824c7",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ba78215d-8ee1-412a-a0b5-1adff2d7b71b",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c0d6854b-47b0-4b04-8309-2156791a4ea4",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 4, Vest, Grupa 2",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e499c723-6097-4433-a37f-252beee1d018",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "5bdc2553-1869-4d48-7cd4-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 8 ",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "54b65ab1-113c-4b97-7cda-08dd66132062",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d65d7a5c-17b4-4abd-fc47-08ddf7677c21",
+    "stageId": "3fe9f1a5-4019-4d8d-93ce-34a9080a0858",
+    "name": "Seria 4 - Grupa B",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40e40bf5-0fb2-437e-8cb1-13d56e7dc1be",
+    "stageId": "a4cd2136-a695-48ce-bccf-f7fafd137952",
+    "name": "Serie 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7be3652d-0732-45db-ac44-0cec667ccb65",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "89c19b4b-4c40-46c5-8820-6a39ede5f152",
+    "stageId": "4887a13e-5faa-45ad-8e83-bb314a372c88",
+    "name": "S4 - Grupa B",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "46806358-c6f3-4498-95ce-6eaf1bd732fb",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0d8d8cd1-fa91-47fc-92e4-76abda6268aa",
+    "stageId": "8952cd3a-e63b-4b62-b9e3-17fe5a1806ec",
+    "name": "S4 - Grupa B",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6c62264d-f6fc-4527-92f8-7b01902b4c1f",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "fd6e2fb4-57cd-4242-837d-71f2e224d90c",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e26dee21-6f4e-4c5d-8c6b-7293c7410269",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "db8cd0dc-3427-49c7-89e5-819774dd7481",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1f6a8c0f-a5c3-481e-b796-552e34976e30",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ce8b5c57-3a90-43da-b4cd-51b24d94daed",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "09b4ed23-0cbf-4aac-a6c3-49eee455555b",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "4595c283-a7dd-4663-91f4-3856e7024b5a",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 8",
+    "orderNo": 8,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "aef36e46-f69f-4639-ab82-3a94e89ab37f",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "dcf116c4-ba23-4c12-893d-3b6dab05e6cb",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "105dff31-fbac-46c2-ad62-43226fbf0a47",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "68d05762-45ff-4209-a4e3-59ab4b76cf05",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6c80a194-8376-43e0-8a3b-58d0382c0977",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "73300ee2-27bf-4149-8666-80e58042bab9",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Serie 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cf894def-8706-4418-bf86-7c83cfaebca3",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9f2d1ff9-661d-41bf-b129-7312eb501a6a",
+    "stageId": "7678d834-241e-4e80-a47b-275079fcdedc",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e17d5714-8b91-44f5-a9f3-5fbfdcd3730a",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "69685cb8-532e-4bbd-d795-08df08053b15",
+    "stageId": "130765c7-0a28-41d8-a8fb-1837a297ffe6",
+    "name": "Grupa 2",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "50de69bb-7cbb-4ee4-7cdb-08dd66132062",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3c13afef-a18c-4dc9-7cd5-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "770db419-0dc7-465d-a7cd-253fc8735a81",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c551f591-ddcf-45f8-8414-20676abf0357",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "ba9c09ba-b9ee-4eca-8fe7-1ef9cf5a05aa",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "77e0400d-fb44-467f-b8bb-2872d856e982",
+    "stageId": "f67b023f-5da0-4188-968f-35b14689e4a5",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "753398c9-9d0b-4d17-b040-316102c80e3e",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c5a9597c-726e-4d11-9154-9df8ce8e8ac6",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "71f79245-87e6-49ad-9555-9fb4dd29608d",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 5, Sud-Vest, Grupa 1",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a56f0497-d1b7-40a2-a4ab-cf87ee44acdf",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9d97bbe3-51d1-4ab0-8ec5-d0c9c46ba1ac",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f4304bb9-2287-4ee3-8258-f30d3838b932",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "627d7819-4406-4f0f-a126-e6445da0e5ef",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Seria 9",
+    "orderNo": 9,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "447a1e32-0b99-4c24-8ea5-d4e8e7bbbe56",
+    "stageId": "beb36ea6-9131-4000-a1ea-e115c2b75302",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "36914ab9-ae87-4610-97e7-bdad1425aa77",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43bc5f8b-17fa-4c17-a491-9dc521d196a7",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "43252d66-804a-4b67-a1fd-99ac6d4508e5",
+    "stageId": "e4c34f88-d7fa-4b39-9611-20656fb11453",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "c97e0e00-bd56-4fe2-9095-84d7b49299cb",
+    "stageId": "4cb8d1c6-6040-420a-ae9b-428cc7869ab1",
+    "name": "Serie 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "df7458ee-4aef-4aa4-b9a8-8d4fe75a32fb",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "434e23de-43b3-4514-adae-253d03b38256",
+    "stageId": "2d6369d5-fab5-4ddd-826d-f1d0fee406c2",
+    "name": "Serie 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0a9f0000-6579-4e00-7cd6-08dd66132062",
+    "stageId": "1ca64f2f-0b86-44a5-8cfa-9a5807432fec",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "74861e7c-c522-4170-9dc5-064658a83c70",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e9ac17ea-6f21-44d4-7cdc-08dd66132062",
+    "stageId": "00285a23-3c2e-4440-bb5b-8c5933f2999c",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d69e9b36-8b7a-4a29-a119-0ce731fdd3fe",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7d7ae109-cee2-4549-ba83-0fde6aa0160a",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 5, Sud-Vest, Grupa 2",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "785fe09c-16c2-4025-b1c5-7711307e7674",
+    "stageId": "ebfefc3b-5185-4dbd-8d33-26e553291345",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "104fa2b3-41a2-4a46-9f27-7c49e0b71888",
+    "stageId": "c4aa63a2-2b6c-4f8f-af37-deefb717a0d4",
+    "name": "Serie 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "68716b3e-88cc-41b3-83b4-7e931871f1d2",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "67899fbf-7fc3-4ee0-ba5f-4f2675346b4d",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "afdc7659-a73b-4f6c-ad48-5053a620e477",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "12f52665-9667-44f6-b9b7-48b9440107be",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a307766b-be66-4c67-a1c1-3d03a68b3331",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "24aa3946-339e-485a-a72b-3a988672a496",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 10",
+    "orderNo": 10,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40b5b2ed-c17b-4daa-93ea-480c62e30aa9",
+    "stageId": "826db232-f185-4230-bdfe-96b3e14f5fa3",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6f5cd51c-c182-4e18-99d7-804039b3cf4c",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "0e9ce7b8-6773-46cf-a684-796a5025bc02",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f78b29dd-edea-401f-a404-767566779899",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e9771019-e588-4bdd-a700-231bf21d2603",
+    "stageId": "b6e59a57-47ca-483f-8d70-aad1fc983a5d",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b73b352c-fe7b-4241-a9bc-9229e8074884",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "200ccd77-6ecd-4bcd-b006-9242e8e0ba79",
+    "stageId": "231537c9-7a91-4b50-888f-80e4e30d527a",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7f73e4e2-204c-4e92-a1ed-a768108c23f8",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 6, Sud, Grupa 1",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "042e989b-d7d1-46db-ae63-d9e5a0a887f1",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "6736d1c0-a96b-4ba6-a054-c57629465525",
+    "stageId": "8574d286-bb80-45fe-9a9a-1d0bf203c854",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b8f6f006-3835-45d7-b73c-e7b490455f61",
+    "stageId": "97da640a-0db8-4dba-a690-bacbd42213d2",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "aa88fce6-6b9c-471a-8187-f64aeb0322c6",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 11",
+    "orderNo": 11,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "95b5ce1b-9139-4b95-89cc-a4e82ca048ce",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 12",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d99b6d8a-4b27-4875-8bef-9599c4d40179",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 12",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "b44f1321-596c-4711-9785-2450156d3a8c",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 12",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "a74b5c69-4b5f-42ce-9eb0-0feb9ea00ee7",
+    "stageId": "49611c30-e731-4115-b2c0-048d6b190737",
+    "name": "Seria 12",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9c536260-09b9-4d0a-913a-6f1a69dd5bb9",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 12",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "992fc9d9-06b4-42ac-b964-3f59102f93c4",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": " Regiunea 6, Sud, Grupa 2",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "e085e4f8-febd-42d5-9671-4b14daa75549",
+    "stageId": "7e3b6449-5d8a-48aa-add2-98db054bf11e",
+    "name": "Seria 12",
+    "orderNo": 12,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "af93391b-1b73-472a-902e-6baa70711df3",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 7, Sud-Est, Grupa 1",
+    "orderNo": 13,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "536b04fc-6341-47dc-a5cd-7a9e26c62990",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 13",
+    "orderNo": 13,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "f475d3e0-0b00-4015-8689-9f7b2f572266",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 13",
+    "orderNo": 13,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "cfc2532d-84ae-4e69-a71f-ae7ae6a28fc7",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 13",
+    "orderNo": 13,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "7275f8d2-8c29-4359-8cdb-ea18a6a8d28a",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 13",
+    "orderNo": 13,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "1ae5aae2-c898-494f-abef-d4f7c8259e2d",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 14",
+    "orderNo": 14,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "31e2422c-295f-4cca-8c52-d37804c59339",
+    "stageId": "ce7431ca-7d2c-4750-a744-eae135eb230e",
+    "name": "Seria 14",
+    "orderNo": 14,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "289bd1d8-ca65-4383-bd4e-d12c6f6b90b7",
+    "stageId": "c0e4e2d3-9389-4666-975b-a6773da9d5ba",
+    "name": "Regiunea 7, Sud-Est, Grupa 2",
+    "orderNo": 14,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "187a962b-49b1-4b2b-b9f0-620ed0f91c94",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 14",
+    "orderNo": 14,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "9dd73c5e-84ee-47aa-b687-1ccc2fef2b3e",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 14",
+    "orderNo": 14,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "3a11ecc3-2488-471b-a812-83d807ab73e2",
+    "stageId": "56cd3311-8f22-4f0b-aa14-0ddc342707db",
+    "name": "Seria 15",
+    "orderNo": 15,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "d658755a-8c56-417b-8af3-579842e17e69",
+    "stageId": "48ba137b-b825-4822-a0bf-bbce1d49f0d9",
+    "name": "Seria 15",
+    "orderNo": 15,
+    "isCurrent": false
+  },
+  {
+    "seriesId": "40b4cc0d-45ca-401b-a081-982d86ca58a8",
+    "stageId": "ec1517d2-301d-4934-9b29-4248f73bc42e",
+    "name": "Seria 15",
+    "orderNo": 15,
+    "isCurrent": false
+  }
+]

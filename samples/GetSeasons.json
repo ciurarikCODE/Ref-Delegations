@@ -1,0 +1,191 @@
+[
+  {
+    "competitionsSeasonId": 27,
+    "seasonFrfId": 5,
+    "startYear": "10",
+    "endYear": "11",
+    "startDate": "2010-07-01T00:00:00",
+    "endDate": "2011-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 28,
+    "seasonFrfId": 6,
+    "startYear": "11",
+    "endYear": "12",
+    "startDate": "2011-07-01T00:00:00",
+    "endDate": "2012-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 29,
+    "seasonFrfId": 7,
+    "startYear": "12",
+    "endYear": "13",
+    "startDate": "2012-07-01T00:00:00",
+    "endDate": "2013-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 30,
+    "seasonFrfId": 8,
+    "startYear": "13",
+    "endYear": "14",
+    "startDate": "2013-07-01T00:00:00",
+    "endDate": "2014-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 31,
+    "seasonFrfId": 9,
+    "startYear": "14",
+    "endYear": "15",
+    "startDate": "2014-07-01T00:00:00",
+    "endDate": "2015-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 32,
+    "seasonFrfId": 10,
+    "startYear": "15",
+    "endYear": "16",
+    "startDate": "2015-07-01T00:00:00",
+    "endDate": "2016-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 33,
+    "seasonFrfId": 11,
+    "startYear": "16",
+    "endYear": "17",
+    "startDate": "2016-07-01T00:00:00",
+    "endDate": "2017-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 1,
+    "seasonFrfId": 12,
+    "startYear": "17",
+    "endYear": "18",
+    "startDate": "2017-07-01T00:00:00",
+    "endDate": "2018-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 2,
+    "seasonFrfId": 13,
+    "startYear": "18",
+    "endYear": "19",
+    "startDate": "2018-07-01T00:00:00",
+    "endDate": "2019-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 3,
+    "seasonFrfId": 14,
+    "startYear": "19",
+    "endYear": "20",
+    "startDate": "2019-07-01T00:00:00",
+    "endDate": "2020-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 5,
+    "seasonFrfId": 15,
+    "startYear": "20",
+    "endYear": "21",
+    "startDate": "2020-07-01T00:00:00",
+    "endDate": "2021-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 6,
+    "seasonFrfId": 16,
+    "startYear": "21",
+    "endYear": "22",
+    "startDate": "2021-07-01T00:00:00",
+    "endDate": "2022-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 7,
+    "seasonFrfId": 17,
+    "startYear": "22",
+    "endYear": "23",
+    "startDate": "2022-07-01T00:00:00",
+    "endDate": "2023-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 8,
+    "seasonFrfId": 18,
+    "startYear": "23",
+    "endYear": "24",
+    "startDate": "2023-07-01T00:00:00",
+    "endDate": "2024-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 9,
+    "seasonFrfId": 19,
+    "startYear": "24",
+    "endYear": "25",
+    "startDate": "2024-07-01T00:00:00",
+    "endDate": "2025-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 10,
+    "seasonFrfId": 20,
+    "startYear": "25",
+    "endYear": "26",
+    "startDate": "2025-07-01T00:00:00",
+    "endDate": "2026-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 11,
+    "seasonFrfId": 21,
+    "startYear": "26",
+    "endYear": "27",
+    "startDate": "2026-07-01T00:00:00",
+    "endDate": "2027-06-30T23:59:59",
+    "isCurrent": true
+  },
+  {
+    "competitionsSeasonId": 23,
+    "seasonFrfId": 1,
+    "startYear": "06",
+    "endYear": "07",
+    "startDate": "2006-07-01T00:00:00",
+    "endDate": "2007-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 24,
+    "seasonFrfId": 2,
+    "startYear": "07",
+    "endYear": "08",
+    "startDate": "2007-07-01T00:00:00",
+    "endDate": "2008-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 25,
+    "seasonFrfId": 3,
+    "startYear": "08",
+    "endYear": "09",
+    "startDate": "2008-07-01T00:00:00",
+    "endDate": "2009-06-30T23:59:59",
+    "isCurrent": false
+  },
+  {
+    "competitionsSeasonId": 26,
+    "seasonFrfId": 4,
+    "startYear": "09",
+    "endYear": "10",
+    "startDate": "2009-07-01T00:00:00",
+    "endDate": "2010-06-30T23:59:59",
+    "isCurrent": false
+  }
+]

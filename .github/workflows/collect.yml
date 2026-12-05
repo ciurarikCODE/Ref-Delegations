@@ -1,0 +1,80 @@
+name: Colectează delegările
+
+on:
+  schedule:
+    - cron: "17 5 * * *"  # zilnic, ~07:17-08:17 ora României (cron-ul e în UTC)
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Tot sezonul (~480 apeluri, ~25 min), nu doar seriile schimbate"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # commit site/data.js și release-ul cu baza de date
+  actions: write   # pornește pages.yml (push-urile făcute cu GITHUB_TOKEN nu declanșează alte workflow-uri)
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Bucharest  # orele meciurilor din API sunt în ora României, iar crawl.py compară cu datetime.now()
+  DB_RELEASE: baza-de-date
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descarcă baza de date
+        run: |
+          mkdir -p data
+          if gh release view "$DB_RELEASE" > /dev/null 2>&1; then
+            gh release download "$DB_RELEASE" --pattern referees.db --dir data
+          else
+            echo "::warning::Nu există release-ul $DB_RELEASE: pornesc de la o bază goală (se descarcă tot sezonul)."
+          fi
+
+      - name: Colectează și exportă
+        id: crawl
+        run: python collector/crawl.py ${{ inputs.full && '--full' || '' }}
+
+      - name: Salvează baza de date
+        if: always() && steps.crawl.outcome != 'skipped'
+        run: |
+          gh release view "$DB_RELEASE" > /dev/null 2>&1 || gh release create "$DB_RELEASE" --latest=false \
+            --title "Baza de date" --notes "data/referees.db, actualizată automat de collect.yml."
+          gh release upload "$DB_RELEASE" data/referees.db --clobber
+
+      - name: Arhivează răspunsurile brute
+        if: always() && steps.crawl.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-${{ github.run_id }}
+          path: data/raw/
+          retention-days: 90
+          if-no-files-found: ignore
+
+      - name: Commit site/data.js
+        id: commit
+        run: |
+          git add site/data.js
+          if git diff --cached --quiet; then echo "Nicio schimbare în date."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Date actualizate $(date +%Y-%m-%d)"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Publică site-ul
+        if: steps.commit.outputs.changed == 'true'
+        run: gh workflow run pages.yml --ref "$GITHUB_REF_NAME"
